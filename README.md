@@ -117,3 +117,10 @@ python -m http.server 8000     # buka http://localhost:8000
 - Aturan: tren naik (harga > MA50, MA20 > MA50, MA50 menanjak) → struktur higher high/higher low → harga di level kunci (pullback Fibonacci 38,2–61,8%/MA20 atau breakout resistance 60 hari dengan volume ≥ 1,5x) → konfirmasi candle → rasio untung-rugi ≥ 1:2. Hanya posisi beli.
 - Workflow `scan-tradeable.yml` berjalan otomatis setiap kali `data/latest.csv` diperbarui, plus cadangan pukul 19:47 WIB. Hasil: `data/tradeable.json`.
 - Hasilnya daftar kandidat untuk diperiksa manual, **bukan sinyal beli**.
+
+## Tab "Akumulasi" (jejak saham dikoleksi perlahan)
+
+- `scripts/scan_akumulasi.py` memindai saham dengan nilai transaksi rata-rata ≥ Rp1 M/hari (OHLC 6 bulan, Yahoo).
+- Mencari harga menyamping ±4 bulan tetapi OBV & garis A/D naik, CMF 60 hari > 0, volume hari naik > hari turun, plus higher low & volatilitas menyempit. Data janggal (suspensi, harga terkunci, gap >15%) dikeluarkan.
+- Kelompok: **kuat**, **akumulasi**, **sudah naik**. Tanda **tipis** = nilai transaksi < Rp5 M/hari.
+- Berjalan di workflow yang sama dengan pemindai Tradeable. Ini jejak harga & volume, **bukan** data broker summary.
