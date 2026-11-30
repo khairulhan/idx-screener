@@ -1,5 +1,5 @@
 {
- "diperbarui": "30-11-2026 17:21 WIB",
+ "diperbarui": "30-11-2026 21:07 WIB",
  "tanggal_data": "2026-11-30",
  "semesta": 296,
  "data_bersih": 250,
@@ -17,7 +17,7 @@
   {
    "kode": "AYAM",
    "kelompok": "kuat",
-   "skor": 2.03,
+   "skor": 2.04,
    "close": 535.0,
    "ret6": 61.1,
    "ret20": 9.2,
@@ -989,7 +989,7 @@
    "pos": 0.79,
    "obv": 16.0,
    "adl": 1.8,
-   "cmf60": 0.057,
+   "cmf60": 0.055,
    "udr": 1.73,
    "vcp": 1.01,
    "hl": true,

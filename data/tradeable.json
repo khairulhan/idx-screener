@@ -1,5 +1,5 @@
 {
- "diperbarui": "30-11-2026 17:21 WIB",
+ "diperbarui": "30-11-2026 21:07 WIB",
  "tanggal_data": "2026-11-30",
  "semesta": 147,
  "jumlah": {
@@ -337,21 +337,6 @@
    "ma20": 2057,
    "ma50": 2150,
    "res60": 2720,
-   "status": "no trade",
-   "alasan": "Bukan tren naik (harga/MA20 di bawah MA50 atau MA50 menurun)",
-   "pemicu": ""
-  },
-  {
-   "kode": "BUMI",
-   "tanggal": "2026-11-30",
-   "close": 149,
-   "chg": 5.67,
-   "atr_pct": 6.2,
-   "nilai20": 349.7,
-   "vol_x": 1.03,
-   "ma20": 126,
-   "ma50": 145,
-   "res60": 232,
    "status": "no trade",
    "alasan": "Bukan tren naik (harga/MA20 di bawah MA50 atau MA50 menurun)",
    "pemicu": ""
@@ -1912,6 +1897,21 @@
    "ma20": 967,
    "ma50": 1074,
    "res60": 1265,
+   "status": "no trade",
+   "alasan": "Bukan tren naik (harga/MA20 di bawah MA50 atau MA50 menurun)",
+   "pemicu": ""
+  },
+  {
+   "kode": "COCO",
+   "tanggal": "2026-11-30",
+   "close": 74.0,
+   "chg": 1.37,
+   "atr_pct": 9.1,
+   "nilai20": 7.8,
+   "vol_x": 0.48,
+   "ma20": 74.65,
+   "ma50": 93.48,
+   "res60": 151,
    "status": "no trade",
    "alasan": "Bukan tren naik (harga/MA20 di bawah MA50 atau MA50 menurun)",
    "pemicu": ""
