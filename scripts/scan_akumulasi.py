@@ -8,6 +8,7 @@ Indikator (80 hari bursa terakhir, data harian 6 bulan Yahoo Finance):
   - OBV naik walau harga datar (divergensi), dalam satuan volume rata-rata harian
   - Garis A/D (Chaikin) naik dan CMF 60 hari positif
   - Rasio volume hari naik / hari turun > 1
+  - Aliran asing bersih (data/asing_harian.csv dari BEI) sebagai nilai tambah
   - Higher low (low 25 hari > low sebelumnya) dan volatilitas menyempit
 Saham dengan data janggal (banyak candle satu harga, hari tanpa volume, gap > 15%) dikeluarkan.
 
@@ -126,6 +127,28 @@ def ukur(kode, df):
     )
 
 
+def asing():
+    """Aliran asing dari data/asing_harian.csv (≤80 hari terakhir per saham)."""
+    f = DATA / "asing_harian.csv"
+    if not f.exists():
+        return pd.DataFrame()
+    a = pd.read_csv(f, dtype={"tanggal": str})
+    a = a[a.tanggal.isin(sorted(a.tanggal.unique())[-W:])].copy()
+    a["net"] = (a.fb_lbr - a.fs_lbr) * a.close
+    tg20 = sorted(a.tanggal.unique())[-20:]
+    g = a.groupby("kode")
+    out = pd.DataFrame({
+        "asing_hari": g.size(),
+        "asing_net": g.net.sum() / 1e9,                                   # Rp miliar
+        "asing_pct": g.net.sum() / g.nilai.sum().replace(0, np.nan) * 100,  # % dari nilai transaksi
+        "asing_beli": g.net.apply(lambda x: (x > 0).sum() / max((x != 0).sum(), 1)),
+        "asing20": a[a.tanggal.isin(tg20)].groupby("kode").net.sum() / 1e9,
+    })
+    out.attrs["hari"] = int(a.tanggal.nunique())
+    out.attrs["dari"] = min(a.tanggal) if len(a) else ""
+    return out.round(3)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dari-pickle")
@@ -150,10 +173,17 @@ def main():
     r = pd.DataFrame(rows)
     if r.empty:
         log("Tidak ada hasil."); sys.exit(1)
+    fa = asing()
+    r = r.merge(fa, left_on="kode", right_index=True, how="left")
+    for c in ["asing_hari", "asing_net", "asing_pct", "asing_beli", "asing20"]:
+        if c not in r:
+            r[c] = np.nan
     r["udr_"] = r.udr.fillna(1.0)
     z = lambda s: (s - s.mean()) / (s.std() or 1)  # noqa: E731
     r["skor"] = (0.35 * z(r.obv.clip(-40, 40)) + 0.2 * z(r.adl.clip(-40, 40)) + 0.2 * z(r.cmf60)
-                 + 0.15 * z(r.udr_.clip(0, 3)) + 0.1 * r.hl.astype(float) + 0.05 * z(-r.vcp.clip(0, 2))).round(2)
+                 + 0.15 * z(r.udr_.clip(0, 3)) + 0.1 * r.hl.astype(float) + 0.05 * z(-r.vcp.clip(0, 2))
+                  # aliran asing (bila riwayat ≥ 20 hari): nilai tambah bila asing ikut menampung
+                  + 0.15 * z(r.asing_pct.clip(-30, 30)).where(r.asing_hari >= 20, 0).fillna(0)).round(2)
     bersih = (r.flat <= 3) & (r.zero <= 1) & (r.gap15 <= 1)
     datar = r.tren80.between(-15, 15) & (r.range80 <= 70) & (r.ret20 < 25)
     jejak = (r.obv > 0) & (r.adl > 0) & (r.cmf60 > 0) & (r.udr_ > 1.05)
@@ -183,7 +213,8 @@ def main():
     pilih["_u"] = pilih.kelompok.map(urut)
     pilih = pilih.sort_values(["_u", "skor"], ascending=[True, False])
     kol = ["kode", "kelompok", "skor", "close", "ret6", "ret20", "tren80", "base_lo", "base_hi", "range80", "pos",
-           "obv", "adl", "cmf60", "udr", "vcp", "hl", "low25", "ma20", "nilai20", "vol_x", "tipis", "pemicu", "invalid"]
+           "obv", "adl", "cmf60", "udr", "vcp", "hl", "low25", "ma20", "nilai20", "vol_x", "tipis",
+           "asing_hari", "asing_net", "asing_pct", "asing_beli", "asing20", "pemicu", "invalid"]
     items = json.loads(pilih[kol].to_json(orient="records", force_ascii=False))
     out = {
         "diperbarui": dt.datetime.now(WIB).strftime("%d-%m-%Y %H:%M WIB"),
@@ -193,7 +224,9 @@ def main():
         "jumlah": {k: int((pilih.kelompok == k).sum()) for k in urut},
         "metode": "80 hari bursa terakhir: harga menyamping (tren −15%..+15%, range ≤70%) tetapi OBV & garis A/D naik, "
                   "CMF 60 hari > 0, volume hari naik > hari turun; nilai tambah untuk higher low & volatilitas menyempit. "
+                  "Aliran asing bersih (BEI) menambah skor bila asing ikut menampung. "
                   "Saham dengan banyak candle satu harga, hari tanpa volume, atau gap >15% dikeluarkan.",
+        "asing": {"hari": fa.attrs.get("hari", 0), "dari": fa.attrs.get("dari", "")} if len(fa) else None,
         "items": items,
     }
     DATA.mkdir(exist_ok=True)

@@ -10,6 +10,7 @@ Urutan sumber:
 Hasil:
   data/history/YYYYMMDD.csv  arsip harian (disimpan 60 hari terakhir)
   data/latest.csv            data terbaru + MA20 & rata-rata nilai 20 hari
+  data/asing_harian.csv      beli/jual asing harian semesta akumulasi (±6 bulan)
   data/meta.json             tanggal bursa, sumber, waktu pengambilan
 
 Jalankan:  python scripts/fetch_idx.py
@@ -30,6 +31,8 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 HIST = DATA / "history"
 SIMPAN_HARI = 60
+ASING = DATA / "asing_harian.csv"
+ASING_HARI = 130          # ±6 bulan bursa riwayat aliran asing
 
 KOLOM = ["Kode", "Nama", "Sebelumnya", "Open", "Tertinggi", "Terendah", "Penutupan",
          "Volume", "Nilai", "Frekuensi", "Foreign Buy Lbr", "Foreign Sell Lbr", "Net Foreign"]
@@ -202,6 +205,23 @@ def rapikan_arsip():
         fp.unlink()
 
 
+def tambah_asing(tgl: str, rows: list[dict]):
+    """Simpan beli/jual asing harian (lembar) untuk semesta akumulasi ke data/asing_harian.csv."""
+    f = DATA / "universe_akumulasi.txt"
+    semesta = set(f.read_text(encoding="utf-8").split()) if f.exists() else None
+    lama = []
+    if ASING.exists():
+        lama = [r for r in baca_csv(ASING) if r["tanggal"] != tgl]
+    baru = [{"tanggal": tgl, "kode": r["Kode"], "close": r["Penutupan"], "nilai": r["Nilai"],
+             "fb_lbr": r["Foreign Buy Lbr"], "fs_lbr": r["Foreign Sell Lbr"]}
+            for r in rows if (semesta is None or r["Kode"] in semesta) and r.get("Foreign Buy Lbr") is not None]
+    semua = lama + baru
+    simpan = set(sorted({r["tanggal"] for r in semua})[-ASING_HARI:])
+    semua = sorted((r for r in semua if r["tanggal"] in simpan), key=lambda r: (r["tanggal"], r["kode"]))
+    tulis_csv(ASING, semua, ["tanggal", "kode", "close", "nilai", "fb_lbr", "fs_lbr"])
+    log(f"asing_harian: +{len(baru)} baris {tgl}, {len(simpan)} hari tersimpan")
+
+
 def daftar_kode() -> list[str]:
     f = ROOT / "tickers.txt"
     if f.exists():
@@ -303,6 +323,8 @@ def main():
 
     tulis_csv(HIST / f"{tgl_bursa}.csv", rows, KOLOM)
     rapikan_arsip()
+    if sumber.startswith("Ringkasan Saham BEI"):
+        tambah_asing(tgl_bursa, rows)
     rows = hitung_rata2(rows)
     tulis_csv(DATA / "latest.csv", rows, KOLOM + ["MA20", "AvgNilai20"])
     t = dt.datetime.strptime(tgl_bursa, "%Y%m%d")

@@ -124,3 +124,12 @@ python -m http.server 8000     # buka http://localhost:8000
 - Mencari harga menyamping ±4 bulan tetapi OBV & garis A/D naik, CMF 60 hari > 0, volume hari naik > hari turun, plus higher low & volatilitas menyempit. Data janggal (suspensi, harga terkunci, gap >15%) dikeluarkan.
 - Kelompok: **kuat**, **akumulasi**, **sudah naik**. Tanda **tipis** = nilai transaksi < Rp5 M/hari.
 - Berjalan di workflow yang sama dengan pemindai Tradeable. Ini jejak harga & volume, **bukan** data broker summary.
+
+### Aliran asing di tab Akumulasi
+
+`data/asing_harian.csv` menyimpan beli/jual investor asing harian (lembar) dari Ringkasan Saham BEI
+untuk semesta akumulasi (±290 saham likuid), sampai 130 hari bursa. Berkas ini bertambah otomatis
+setiap kali data sore dari BEI masuk (`fetch_idx.py` → `tambah_asing`). Pemindai akumulasi
+menghitung asing bersih (Rp dan % dari nilai transaksi), persentase hari net beli, dan asing 20 hari
+terakhir, lalu menambah skor bila asing ikut menampung. Data Yahoo (cadangan) tidak berisi asing,
+jadi hari cadangan tidak menambah riwayat.
