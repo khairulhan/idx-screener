@@ -1,15 +1,15 @@
 {
- "diperbarui": "01-12-2026 17:24 WIB",
+ "diperbarui": "01-12-2026 21:52 WIB",
  "tanggal_data": "2026-12-01",
- "semesta": 148,
+ "semesta": 147,
  "jumlah": {
   "tradeable": 0,
   "tunggu": 17,
-  "no trade": 131
+  "no trade": 130
  },
  "breadth": {
   "ma50_naik": 25,
-  "median_3bln_pct": -24.0
+  "median_3bln_pct": -24.2
  },
  "aturan": "Tren naik (harga>MA50, MA20>MA50, MA50 naik) + struktur HH/HL + level (pullback Fib 38,2–61,8%/MA20 atau breakout resistance 60 hari dgn volume ≥1,5x) + konfirmasi candle + rasio ≥ 1:2. Hanya posisi beli.",
  "items": [
@@ -1862,21 +1862,6 @@
    "ma20": 405,
    "ma50": 666,
    "res60": 990,
-   "status": "no trade",
-   "alasan": "Bukan tren naik (harga/MA20 di bawah MA50 atau MA50 menurun)",
-   "pemicu": ""
-  },
-  {
-   "kode": "CMNT",
-   "tanggal": "2026-12-01",
-   "close": 720,
-   "chg": -1.37,
-   "atr_pct": 2.6,
-   "nilai20": 8.1,
-   "vol_x": 0.62,
-   "ma20": 724,
-   "ma50": 737,
-   "res60": 780,
    "status": "no trade",
    "alasan": "Bukan tren naik (harga/MA20 di bawah MA50 atau MA50 menurun)",
    "pemicu": ""
