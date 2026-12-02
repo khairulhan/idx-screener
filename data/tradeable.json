@@ -1,11 +1,11 @@
 {
- "diperbarui": "02-12-2026 17:46 WIB",
+ "diperbarui": "02-12-2026 22:01 WIB",
  "tanggal_data": "2026-12-02",
- "semesta": 150,
+ "semesta": 149,
  "jumlah": {
   "tradeable": 0,
   "tunggu": 17,
-  "no trade": 133
+  "no trade": 132
  },
  "breadth": {
   "ma50_naik": 25,
@@ -437,21 +437,6 @@
    "ma20": 243,
    "ma50": 276,
    "res60": 450,
-   "status": "no trade",
-   "alasan": "Bukan tren naik (harga/MA20 di bawah MA50 atau MA50 menurun)",
-   "pemicu": ""
-  },
-  {
-   "kode": "AMMN",
-   "tanggal": "2026-12-02",
-   "close": 3580,
-   "chg": -1.92,
-   "atr_pct": 5.4,
-   "nilai20": 152.3,
-   "vol_x": 0.84,
-   "ma20": 3462,
-   "ma50": 3845,
-   "res60": 5275,
    "status": "no trade",
    "alasan": "Bukan tren naik (harga/MA20 di bawah MA50 atau MA50 menurun)",
    "pemicu": ""
