@@ -1,5 +1,5 @@
 {
- "diperbarui": "03-12-2026 17:19 WIB",
+ "diperbarui": "03-12-2026 22:06 WIB",
  "tanggal_data": "2026-12-03",
  "semesta": 297,
  "data_bersih": 252,
@@ -580,9 +580,9 @@
    "ret6": -1.5,
    "ret20": -21.2,
    "tren80": 15.9,
-   "base_lo": 2570.0,
+   "base_lo": 2560.0,
    "base_hi": 4660.0,
-   "range80": 81.3,
+   "range80": 82.0,
    "pos": 0.0,
    "obv": 16.1,
    "adl": 31.3,
@@ -590,7 +590,7 @@
    "udr": 1.35,
    "vcp": 1.39,
    "hl": false,
-   "low25": 2570.0,
+   "low25": 2560.0,
    "ma20": 3140.0,
    "nilai20": 2.0,
    "vol_x": 1.3,
@@ -601,7 +601,7 @@
    "asing_beli": 0.373,
    "asing20": -2.549,
    "pemicu": "Sudah dalam fase naik; tunggu koreksi sehat, jangan kejar",
-   "invalid": "Tutup di bawah 2.570 (dasar range)"
+   "invalid": "Tutup di bawah 2.560 (dasar range)"
   },
   {
    "kode": "DGNS",
