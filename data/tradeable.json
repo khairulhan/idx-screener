@@ -1,15 +1,15 @@
 {
- "diperbarui": "04-12-2026 18:35 WIB",
+ "diperbarui": "04-12-2026 20:57 WIB",
  "tanggal_data": "2026-12-04",
- "semesta": 154,
+ "semesta": 155,
  "jumlah": {
   "tradeable": 0,
   "tunggu": 19,
-  "no trade": 135
+  "no trade": 136
  },
  "breadth": {
   "ma50_naik": 26,
-  "median_3bln_pct": -27.1
+  "median_3bln_pct": -27.6
  },
  "aturan": "Tren naik (harga>MA50, MA20>MA50, MA50 naik) + struktur HH/HL + level (pullback Fib 38,2–61,8%/MA20 atau breakout resistance 60 hari dgn volume ≥1,5x) + konfirmasi candle + rasio ≥ 1:2. Hanya posisi beli.",
  "items": [
@@ -2305,6 +2305,21 @@
    "ma20": 138,
    "ma50": 149,
    "res60": 202,
+   "status": "no trade",
+   "alasan": "Bukan tren naik (harga/MA20 di bawah MA50 atau MA50 menurun)",
+   "pemicu": ""
+  },
+  {
+   "kode": "ARKO",
+   "tanggal": "2026-12-04",
+   "close": 1250,
+   "chg": 1.21,
+   "atr_pct": 8.7,
+   "nilai20": 5.1,
+   "vol_x": 0.34,
+   "ma20": 1240,
+   "ma50": 1717,
+   "res60": 4700,
    "status": "no trade",
    "alasan": "Bukan tren naik (harga/MA20 di bawah MA50 atau MA50 menurun)",
    "pemicu": ""
