@@ -1,11 +1,11 @@
 {
- "diperbarui": "12-12-2026 13:11 WIB",
+ "diperbarui": "12-12-2026 13:31 WIB",
  "tanggal_data": "2026-12-11",
- "semesta": 151,
+ "semesta": 150,
  "jumlah": {
   "tradeable": 0,
-  "tunggu": 20,
-  "no trade": 131
+  "tunggu": 21,
+  "no trade": 129
  },
  "breadth": {
   "ma50_naik": 30,
@@ -338,6 +338,22 @@
    "status": "tunggu",
    "alasan": "Tren MA naik, tetapi struktur higher high/higher low belum rapi",
    "pemicu": "Tutup di atas 146 dengan volume, atau terbentuk higher low baru"
+  },
+  {
+   "kode": "BTPS",
+   "tanggal": "2026-12-11",
+   "close": 1090,
+   "chg": -2.24,
+   "atr_pct": 2.7,
+   "nilai20": 5.2,
+   "vol_x": 1.73,
+   "ma20": 1096,
+   "ma50": 1028,
+   "res60": 1150,
+   "hl": 835,
+   "status": "tunggu",
+   "alasan": "Tren MA naik, tetapi struktur higher high/higher low belum rapi",
+   "pemicu": "Tutup di atas 1150 dengan volume, atau terbentuk higher low baru"
   },
   {
    "kode": "BBCA",
@@ -2260,46 +2276,16 @@
    "pemicu": ""
   },
   {
-   "kode": "SMRA",
+   "kode": "NAYZ",
    "tanggal": "2026-12-11",
-   "close": 258,
-   "chg": -2.27,
-   "atr_pct": 3.7,
-   "nilai20": 4.6,
-   "vol_x": 0.24,
-   "ma20": 276,
-   "ma50": 260,
-   "res60": 296,
-   "status": "no trade",
-   "alasan": "Bukan tren naik (harga/MA20 di bawah MA50 atau MA50 menurun)",
-   "pemicu": ""
-  },
-  {
-   "kode": "BWPT",
-   "tanggal": "2026-12-11",
-   "close": 78.0,
-   "chg": -3.7,
-   "atr_pct": 5.9,
-   "nilai20": 4.5,
-   "vol_x": 0.48,
-   "ma20": 81.85,
-   "ma50": 85.52,
-   "res60": 128,
-   "status": "no trade",
-   "alasan": "Bukan tren naik (harga/MA20 di bawah MA50 atau MA50 menurun)",
-   "pemicu": ""
-  },
-  {
-   "kode": "MIKA",
-   "tanggal": "2026-12-11",
-   "close": 1395,
-   "chg": -0.71,
-   "atr_pct": 3.2,
-   "nilai20": 4.5,
-   "vol_x": 0.11,
-   "ma20": 1438,
-   "ma50": 1447,
-   "res60": 1775,
+   "close": 63.0,
+   "chg": -8.7,
+   "atr_pct": 12.1,
+   "nilai20": 5.2,
+   "vol_x": 1.44,
+   "ma20": 76.15,
+   "ma50": 76.14,
+   "res60": 126,
    "status": "no trade",
    "alasan": "Bukan tren naik (harga/MA20 di bawah MA50 atau MA50 menurun)",
    "pemicu": ""
