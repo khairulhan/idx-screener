@@ -1,6 +1,6 @@
 {
- "tanggal_bursa": "28-12-2026",
- "sumber": "Yahoo Finance (cadangan, tanpa frekuensi & asing)",
- "jumlah_saham": 47,
- "diambil": "29-12-2026 05:40 WIB"
+ "tanggal_bursa": "29-12-2026",
+ "sumber": "Ringkasan Saham BEI (via browser Claude)",
+ "jumlah_saham": 946,
+ "diambil": "29-12-2026 18:52 WIB"
 }
