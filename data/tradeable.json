@@ -1,11 +1,11 @@
 {
- "diperbarui": "30-12-2026 17:14 WIB",
+ "diperbarui": "31-12-2026 06:44 WIB",
  "tanggal_data": "2026-12-30",
- "semesta": 131,
+ "semesta": 130,
  "jumlah": {
   "tradeable": 3,
   "tunggu": 16,
-  "no trade": 112
+  "no trade": 111
  },
  "breadth": {
   "ma50_naik": 25,
@@ -1273,7 +1273,7 @@
    "tanggal": "2026-12-30",
    "close": 220,
    "chg": -6.78,
-   "atr_pct": 10.5,
+   "atr_pct": 10.6,
    "nilai20": 13.6,
    "vol_x": 0.09,
    "ma20": 312,
@@ -1399,21 +1399,6 @@
    "ma20": 252,
    "ma50": 280,
    "res60": 412,
-   "status": "no trade",
-   "alasan": "Bukan tren naik (harga/MA20 di bawah MA50 atau MA50 menurun)",
-   "pemicu": ""
-  },
-  {
-   "kode": "BYAN",
-   "tanggal": "2026-12-30",
-   "close": 8100,
-   "chg": 0.93,
-   "atr_pct": 5.4,
-   "nilai20": 11.5,
-   "vol_x": 0.11,
-   "ma20": 8810,
-   "ma50": 9053,
-   "res60": 14250,
    "status": "no trade",
    "alasan": "Bukan tren naik (harga/MA20 di bawah MA50 atau MA50 menurun)",
    "pemicu": ""
@@ -1914,21 +1899,6 @@
    "pemicu": ""
   },
   {
-   "kode": "MMIX",
-   "tanggal": "2026-12-29",
-   "close": 165,
-   "chg": 0.0,
-   "atr_pct": 15.0,
-   "nilai20": 5.7,
-   "vol_x": 0.0,
-   "ma20": 215,
-   "ma50": 409,
-   "res60": 990,
-   "status": "no trade",
-   "alasan": "Bukan tren naik (harga/MA20 di bawah MA50 atau MA50 menurun)",
-   "pemicu": ""
-  },
-  {
    "kode": "PIPA",
    "tanggal": "2026-12-30",
    "close": 70.0,
@@ -1939,6 +1909,21 @@
    "ma20": 79.45,
    "ma50": 83.86,
    "res60": 155,
+   "status": "no trade",
+   "alasan": "Bukan tren naik (harga/MA20 di bawah MA50 atau MA50 menurun)",
+   "pemicu": ""
+  },
+  {
+   "kode": "MMIX",
+   "tanggal": "2026-12-30",
+   "close": 165,
+   "chg": 0.0,
+   "atr_pct": 13.9,
+   "nilai20": 5.4,
+   "vol_x": 0.0,
+   "ma20": 210,
+   "ma50": 397,
+   "res60": 990,
    "status": "no trade",
    "alasan": "Bukan tren naik (harga/MA20 di bawah MA50 atau MA50 menurun)",
    "pemicu": ""
