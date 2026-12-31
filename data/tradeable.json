@@ -1,11 +1,11 @@
 {
- "diperbarui": "31-12-2026 06:44 WIB",
+ "diperbarui": "01-01-2027 03:15 WIB",
  "tanggal_data": "2026-12-30",
- "semesta": 130,
+ "semesta": 131,
  "jumlah": {
   "tradeable": 3,
   "tunggu": 16,
-  "no trade": 111
+  "no trade": 112
  },
  "breadth": {
   "ma50_naik": 25,
@@ -1399,6 +1399,21 @@
    "ma20": 252,
    "ma50": 280,
    "res60": 412,
+   "status": "no trade",
+   "alasan": "Bukan tren naik (harga/MA20 di bawah MA50 atau MA50 menurun)",
+   "pemicu": ""
+  },
+  {
+   "kode": "BYAN",
+   "tanggal": "2026-12-30",
+   "close": 8100,
+   "chg": 0.93,
+   "atr_pct": 5.4,
+   "nilai20": 11.5,
+   "vol_x": 0.11,
+   "ma20": 8810,
+   "ma50": 9053,
+   "res60": 14250,
    "status": "no trade",
    "alasan": "Bukan tren naik (harga/MA20 di bawah MA50 atau MA50 menurun)",
    "pemicu": ""
