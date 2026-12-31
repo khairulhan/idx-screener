@@ -1,7 +1,631 @@
 {
- "diperbarui": "31-12-2026 06:44 WIB",
+ "diperbarui": "31-12-2026 14:57 WIB",
  "metode_sentimen": "kamus kata kunci",
  "items": [
+  {
+   "judul": "Jadwal Libur Bursa 2027, BEI Tetapkan 19 Hari Tanpa Perdagangan Saham - MetroTVNews.com",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOX2VIYTFhRzFGYUlJbG9JdUZDR29FYWpJdEFZYmoyeVRUel9QcnA0TUxnUE1FSXVnRXlNR20wT0ZHTnZPRk5vNFdBeHJDby14QVotZGVHd2JZSnVoQzZZckpxN20zc29qckxzY25yMTM5UkZ3aEU4bzlaaW92Ujd0VFhVRWk2WjFqRjJwbFRmV1VkT0VXXzRMSlcyWTNfVkdCS2hUYldxd2hOUFBleUZV?oc=5",
+   "sumber": "MetroTVNews.com",
+   "waktu": "31-12 14:40",
+   "kode": []
+  },
+  {
+   "judul": "BUMI Melonjak 3,45%, Valuasi Saham LQ45 dan PBV SMGR Jadi Sorotan - Inforiau",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWEtNdnB0b25namNfNFNXdWNEbm5XS2lYMUxlVmxTM3dXZ2RFb3UyTDc1T2lET2xreWplZ2luelFhUjBjRE0wWWhtb3BrY3FtTTJ5bnczS1o1Y3JOaklBbmgyZGpGNXFtQWhFQmJXY0lYU1pxQ3ZuVWJDMERhbHZIMW0zcnA0MVhJOExnVjZOZVVNZmFSVWZj?oc=5",
+   "sumber": "Inforiau",
+   "waktu": "31-12 14:34",
+   "kode": [
+    "BUMI",
+    "SMGR"
+   ]
+  },
+  {
+   "judul": "VIDEO: \"Babak Belur\" IHSG di 2026 - CNN Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLXFacFNPMXBpb2w0eDlLRFEwYkN3VmZmVHhxeGFuaXN1NDlDZThwS0diZFVDWFVEcTc0bkJmeE9TSlB5TDY4NnZTWlBGSnNjYzNUdXNSRFlQbGVoc0ttNG9wN3V6RnhIVFlLZFhUN0ZjZjczY0lkOFpNSEQ2OTlVeklLSFBTX2NkaVY1RmNjQlNsdkk?oc=5",
+   "sumber": "CNN Indonesia",
+   "waktu": "31-12 14:30",
+   "kode": []
+  },
+  {
+   "judul": "Ingin Buka Suspensi Saham, Direktur MTPS Beber Progres Ini - Emitennews.com",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMmJMRWRyOXcxbmRSV1RENkhMdXJLNXZwcTlHUXYwNXRIWWNjRWhYUVI1cGVtY2hkNlNUQkhXUEZoM3UzamNIZ0VCU0x2LVJNRG9TUHYxSTltaTAxSGN4UTRJTkFqLUc4U0ZaRDlLODY3aG5CTVJYRTAyVXlxaHExQ3lvMGl6RUx2cDZSS2FMRmQzVms?oc=5",
+   "sumber": "Emitennews.com",
+   "waktu": "31-12 14:30",
+   "kode": []
+  },
+  {
+   "judul": "Investor asing lepas saham senilai Rp103,94 triliun, BBCA terbesar - IDNFinancials",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBaTHZ3WDB1MFhRXzhQSGUtS2xCOEJMOGtEWFdqZGVtLU1qZ2FRSVJLd01RZTIwNm9mR1ZabWF3TWhzTmZ3amNQZ1ZFbWRDTG9sN0U0cHRPdw?oc=5",
+   "sumber": "IDNFinancials",
+   "waktu": "31-12 14:20",
+   "kode": [
+    "BBCA"
+   ]
+  },
+  {
+   "judul": "GOTO Musnahkan 32,18 Miliar Saham Treasuri Setara 2,7% Porsi Modal - Emitennews.com",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSTRJeWR5dHlYNDVEMHdFOERMaFhhQUFWanQwVHYtOEFmbWFsLVBidkM1UlNSeTVMT2VhUUhrLXJjQVBPMGdXRHp4WTM3cVFkRTNPQ25LTXZJUm9XWTFISi1VNkZaUXFneTlRWEQ5ZlE4bThTc1oxX01TMHJ2Q1FrY1UyTGI4ek1aZWhrVnZRb2pEUVpzY1JpQTdrNA?oc=5",
+   "sumber": "Emitennews.com",
+   "waktu": "31-12 14:15",
+   "kode": [
+    "GOTO"
+   ]
+  },
+  {
+   "judul": "Saham BBCA Diborong Asing Rp514,5 Miliar di Hari Terakhir Perdagangan 2026 - Ajaib",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQalR6bkEzNmlqeE5QdTZnRVNWN1J0c2F1UnZRTXY0N2dSb0g3OWlwWHVRWmJyYTJEQy13Ykt4MWRzWHFHWjlLRjVkNW1uQVNkVm5LTmJxSXJEaWZkVUpaZXdPWUg2LVUwMlRyMlNsTDd3alZheXB4azFNN003Mm9uVkZEMTNkNGZwcHIyT0hkeGdqOUVi?oc=5",
+   "sumber": "Ajaib",
+   "waktu": "31-12 14:07",
+   "kode": [
+    "BBCA"
+   ]
+  },
+  {
+   "judul": "Tekanan Jual Asing di Pasar Saham Berpotensi Mereda, Ini Modalnya - kontan.co.id",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQT2VyN2R1UUZlLWlYMXZucmZVb3ViX3JvcWM3SmY5cjRWckZrOVRWb3NzUEktSE5NbDRvczlMRGtrTDVEVmhXMTdPcEZkeTlySHROeGNfMElJYlBaZXR6TzZBQ2k0UGQycDQ1b21ManZadFZNa1pKc05lS2NraVVNWktRRUI2d0FHX3cybk9ZQUdmLXVYclhzbGFHbmJTclpkS0HSAZoBQVVfeXFMT0JrWU5jeVp4LTMtX0UzVWYwYVJhNEd0NWFrZXhDc196bTZRVGhaUVltM3hLVzd1T0NPYXppN1paUG1YUUUwTzZXNVpIV1hnZzlnWlU3ZW5xMkVYejU2NzRhaXBOOExzd2h1VTVQNW9EWDlfanJDYXQ5M2xvNWp5M2gxX3FsTmF4YW1zRGpmX29PdEdGZG9FeGQ1dw?oc=5",
+   "sumber": "kontan.co.id",
+   "waktu": "31-12 14:07",
+   "kode": []
+  },
+  {
+   "judul": "Rekomendasi Saham Hari Ini: GOOGL, ORCL, JNJ (31 Desember 2026) - Nanovest",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZUt3d0d2MW5TZmxzbkY2S1BySlhaVUs1Um0wZTRYeWxKLUtqeFhSdU02Uko5RG42M2xzcWRBM1E0MFdWaVgzZUpjUC1CajB1R2ZYVm9kdnExRk9Zalo2QTZ1elNiN25qZVRTRmJqV3lsRnMwWGpVWXREc3pPZHFoRUo2czRMU1ZGTndHQ1BVVmIzcDZwcVdlcU1nYVBXVzcwY0hueld0Zi1tdFlzanQybXladw?oc=5",
+   "sumber": "Nanovest",
+   "waktu": "31-12 13:56",
+   "kode": []
+  },
+  {
+   "judul": "EDITORIAL: Investor Melonjak, Emiten Menyusut, IHSG Terpuruk - KabarBursa.com",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeGl5RUJFQ3ZhbHc3TkNBQnh5NlBRMVM3dzhJcmx3UlFEcWNtOG5KS1FMQW15eWZIWVAyNUJrMDBiUzlDbTlXRGYtNUdiS1hnLU1RYzdSbHBNV2pqam02bXFKVFd5T3licnBXS2czZWdLaDVwWGtCTDc0bk1CWkhmUnN0STMtQ2c4MmhnaEhtUE5oc0hMTkFWaldR?oc=5",
+   "sumber": "KabarBursa.com",
+   "waktu": "31-12 13:56",
+   "kode": []
+  },
+  {
+   "judul": "Masih Ada 4 Calon Emiten Antre IPO per Akhir 2026, 2 Beraset Jumbo - CNBC Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaFg3cVdxUTB4UlJWYkRRaGdFOUt6S25DTEludl92RVlFUGNaWFJBSElWY2JYYmUxZ015bXRhM0UzMEhNbk1xWUw1TW5Fd1lRUnRGamVFUlY2V2Z0aVVubl9CWHlRYzRiaU9yNEhsWElYWER4SnF6LU5ybkhuSEhMWEg5MTlBbURIS3paVXkxN0hYeXE3c0tyUEd3YkNteW5GR0NRQmFjUnpneXNBckdOUkl5NnA5c3BfYmozV05Kd3pQc3dhaVHSAcsBQVVfeXFMTzB5OGlrOUhoa3c0R0s1MlZmYzFkTnU4R0ZqMUJRd1pjcHJSWjVQcjhwVy1IVjlHXy1fdTdwT2RTX3YwNHJjSl9qS09SSE55WkVYbFZaemJCOFdiLV9GUkIyellhUmhFckFnQTFkajhrNkRseW9faGpqLTJvWGFYX1RuQjZCTTZXVllfV0pKNGk5NDZ5SGNZaXBHU3dySjU0akQwWV8yczcwTm1DdklsbUZfVHpxSHVNcGdLbHNfVmJNR1B6SG5zUGNORTQ?oc=5",
+   "sumber": "CNBC Indonesia",
+   "waktu": "31-12 13:49",
+   "kode": []
+  },
+  {
+   "judul": "Kinerja Bursa Saham RI di 2026: Gelap! - CNBC Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNVdjbUxWaUdyd283Y3lQS3ZpOTZfRW5tMGtqWFJNZUN3Tm9vRWJiRl82LUdPdW1CUjN6RUo5a0ZFTFRRT0tpeXRqc2EzWlBuWm04Mm5JX2dUWE5DNFZDLTJCOXdNR2hNQWczMXR1b0JxWkxkSjRwVDRLSkJERXNiemRMNU5KQ2hUMHE0LU1kSjNFYTJ4d21PQmxrRGdPeWV5V0ZV?oc=5",
+   "sumber": "CNBC Indonesia",
+   "waktu": "31-12 13:45",
+   "kode": []
+  },
+  {
+   "judul": "BEI di 2026: 9 emiten IPO, 21 emiten delisting - IDNFinancials",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdjRSbTNSR2N6OTE4b1M3dGVLeEVpSHhzdXB6MTdZRWpzUkYxRlNaZ1lzZXV6T0JyTXh6NGhQYmNyWmhXRXFzbFNuM3hMN0x6LTJyZzE5M2lNRjNFX1BOWThNR3JsWl9pWkttMk14a2xjdERYXzNSUW5Tak14SGc4TkdfMUY3bGw1MUhqbHdPdlBCZw?oc=5",
+   "sumber": "IDNFinancials",
+   "waktu": "31-12 13:45",
+   "kode": []
+  },
+  {
+   "judul": "BEI mencatat 9 emiten baru pada 2026, di bawah target 15 IPO, sementara 21 perusahaan delisting. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1VMG9WZzJVSkU5Z2hGNjRCVlZHQkI0YkEwQjc5SWI5TjNvcmR5Mjd6aURuRlZCUFp2Sk9tNWZmOGYxWVdFMkM3U2FRczdwUlZhMHZZTVdoMF96enV2RFJ2d2cySXBkT1p3cU5MQ1ljMVE3Nklack9ZUQ?oc=5",
+   "sumber": "Pluang",
+   "waktu": "31-12 13:45",
+   "kode": []
+  },
+  {
+   "judul": "Dorong Pemenuhan Minimal ‘Free Float’ Terbaru, OJK Siapkan Relaksasi Kebijakan Awal Tahun Depan - InvestorTrust",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPd0lhVzFqS1E5V2tmcC1aWWJvZzVDZHozUHpMZDBuTmJMdjh2MjBUNE9wb1M3SFBHdDRyVHo3cTBDSmdQRndtYV9aenBySUw4dFBxU19NVzgxWTRZVkZrbjJRWEhlNmFkQUdsWUppUmhrQ0VwUDhaaHpJSV9RWFpxXzdQR2tWTW1VSVhIZkZ4YnZCbllBZkxzeEZqZy1ZYWQwaWFDUzJFRnBwYlNUZko1OVFiamhEMUsxb1BVb0N1Rm00Szd0ZEhHbjA4cw?oc=5",
+   "sumber": "InvestorTrust",
+   "waktu": "31-12 13:39",
+   "kode": []
+  },
+  {
+   "judul": "Korban Keganasan 2026: Emas, Bitcoin, Sampai Saham BBCA - Market - Bloomberg Technoz",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNM1c0UHJNTldaZXpMeERNblgxalVEVllLZ29lR0trVE5xMDdzdXpENG9NdDNLZjBVYzhqd05ocE5pdklzSDlUdzBfLVdWQ3Eza0Uybmc5R2R0V0tZbVk3Z0NmSXB3Q2FKcldNeG5sc1diUDZYeU91TzB1ZUs3MHJlLXZRQVVKc044SllDZ0EzUGd6UFBnYmxqbDQtNzE3R0F4UXNfSzJERQ?oc=5",
+   "sumber": "Bloomberg Technoz",
+   "waktu": "31-12 13:37",
+   "kode": [
+    "BBCA"
+   ]
+  },
+  {
+   "judul": "Prospek IHSG 2027, Menakar Target Harga dan Peluang Pemulihan - Emitennews.com",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOc3U2cXptQWJnR29rTDdBSUU0MzhWM1FVUlYxMDNtUkQwZXV0bk5yVzk1ZFVYMXJ3aWxtM29uUTJGY1VzLXhpYXhyR01BMGI0TE5FMjJDQ21wUzg5b1NVMzV0ajFWTGJCQUZkZGNfS2V1RGVSakFvQ0xadm16d2thZ1MtQ0NQb3BqbjFDLWhmNlE2RFRfVVdr?oc=5",
+   "sumber": "Emitennews.com",
+   "waktu": "31-12 13:37",
+   "kode": []
+  },
+  {
+   "judul": "Transaksi Derivatif BEI Melonjak 45% di 2026, Ada 3 Saham Asing Baru - CNBC Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPc2dXdlFjdXZ6MUkwWGtRU2NVRFZ5dVJSU29idms3SGN2TDV3TVNRVEVOeHl6anlWU1R2Y0l6dkVCOXNJZWdtWXQ0RlpRc21ORDVXVkhScG5hektaYzNaSlAySGVfQ25EQ3VxZnJTeXhsZ3MtbEVmU3dtYmNyV0VSOFpVX2ZadFlGQl91eTFpZDlFZ2tOUXVCdHE0RkVjNzU2UUxuN0hpMlFyejdyaWNYc0JrbElEM0RFUXlqeHVhQnlHdHBPTXZ30gHMAUFVX3lxTE1OUllmd1E4SllSc3RQVllQdEUtMWxvc1BBcmdxU1J5cTFLRjZRc1AteElOcUlrMmpvMzZuNnJYS3VhZHdSTjBJNl80UllISGJ5bWZWU0l4eEtvZkh3NGdaUE1GNGF6azlWOC1PazNxblJWLXROdm4xZjQyMnFyVHVhX05GTC1LWDBaYU5QUkZLWk5yMVhuSWZpOU5STklIN1dqTDdlZ2pzX1hIOE53Q3ViQTZwOWhlM1Y4RU1jMFAyNElHSUpGUEdENndSdA?oc=5",
+   "sumber": "CNBC Indonesia",
+   "waktu": "31-12 13:35",
+   "kode": []
+  },
+  {
+   "judul": "Reformasi Pasar Berlanjut, OJK: Keberhasilan Tidak Melulu Soal Rekor Kuantitatif - Bisnis.com - Market",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNd0NDOWRnLXFuU0Q0Z1dpaGNkM2F1SEkwZlE4bm1VeXhoOC1oNnU3d3BEdkdXTlQxM1VxeThHa0NReGpnMkNFcmRicHowcVFTN1pzU3ZGR29hWUtKVXEwU3Yxa1RvWW1KWFhSaTdZX1RtZVVOM3F2S2dpc3FDeE9RaFJDRWF6NklfU3J0YVZnQ0s5SEM3T1JwMmtaWnI5bENXamJFcXhJVG5tS2RTbk45MEV6NWVULV9QTVZ4NjdNeHE4YmtpZ05N?oc=5",
+   "sumber": "Bisnis.com - Market",
+   "waktu": "31-12 13:20",
+   "kode": []
+  },
+  {
+   "judul": "Menakar Ruang Pemulihan IHSG di Tengah Bayang-bayang MSCI - kontan.co.id",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVWN4UVBXWmhWWWpGNGZpWURrWlJlbjdhZ2RzUTFhcGZ3WWFuSmtZNVJyY3pLYkVFcmplXzEtejZGWVZtcDR0VlRpMGpoRG9fc3kzNmNDMXBIeUY3cGhUYnFJVkNKUnB6OGxJcndkeXM5Vi02Y2hJbERaS3VEMGFmR2pkTHlsbm5DNTV5T1FEYlY4bHdScUk1WdIBkAFBVV95cUxPcnRWRkVSUUs1MlZ4WVFjdEtvQVZfUmRjNzdhRkVfQUxOQTF0RVNyWGl3MVVIemkzeER0OVlBdHJ4c01zajZoVnBpMWFrTWVlT1dxNU44cmU2MnU5TFp2ajlGMDUxMVVsWXNhRGpJVk0xWUs0SWFYbGpXWWZhX1FFNGpXSS1EM3hwQkJYc1RrNlM?oc=5",
+   "sumber": "kontan.co.id",
+   "waktu": "31-12 13:19",
+   "kode": []
+  },
+  {
+   "judul": "Menakar Ruang Pemulihan IHSG di Tengah Bayang-bayang MSCI - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4za2g1MmFRTnRxNjRGR2tER19NT2xrWGNxaUo1MFhuaW53aElVTzVIOG8tZzl6dllEcFk2V0o3cHZSWjdIckROQ05RU1hNd1JVdXNkOUZaekwxc2lUSm5MT2JXb19qZw?oc=5",
+   "sumber": "TradingView",
+   "waktu": "31-12 13:19",
+   "kode": []
+  },
+  {
+   "judul": "NEAR menguat seiring dukungan pembeli mendorong kenaikan harga meski ada sinyal jenuh beli - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUVl6Zmx4My0ybjYxMC1wTF9YWU95MVlaZ1dWTmJDcDhMTHkxY0dkNFpnVVZZQURJNDJiTVJBYm1YMFp6ZjVDRldTblZreXNaTW12dTZHNmRpYk5oS0x4T3VFTWFpdWhPWG4xQWlZRkUwcU9iMGlUS2l6WHk3MVJZUFZiWUtocjdGQng0cVFrbDlOSXdXNkxNRE5PejBqVTYyS1ptaw?oc=5",
+   "sumber": "Traders Union",
+   "waktu": "31-12 13:08",
+   "kode": []
+  },
+  {
+   "judul": "3 Rekomendasi Investasi di 2027 Ala Daud Tony - MalangTIMES",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWWZneTFoaFNlOHp4OU9wT0hKQUFyMWFsSGhic0JpRWpMeE41MnF1dzRzSlE3LVpYa2lCS1FMaDBtamp6SHo5N0poUm9NOHRtYlZvMjhyZXpuOXkxb2UtOUtBTFZFdDF6S1ZPWHFGWThBdFhMS1R3OVo1cTU0XzBHV0hXQWtqZ0g1bnJVT1ZabVN5NDNhWU5EdzZ4T2JRZzZaZ2dR?oc=5",
+   "sumber": "MalangTIMES",
+   "waktu": "31-12 13:08",
+   "kode": []
+  },
+  {
+   "judul": "BEI Catat Empat Perusahaan Masuk Pipeline IPO 2026 - cwibc.co.id",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1RYnBCMFA5RjVSTTZyLUV5Z3V1Y21aMl9KMmswb2N5UUZob1NfQWdHQS05TEZEOFpIRExrdzNkc0dCYk5na1ppR0tpdW1HcEVGeDl4aXVEUWFWQlZ6STFwT1I0Sm1GQlhiSDZRaGhyMHMyOU5jNm5DMzB3?oc=5",
+   "sumber": "cwibc.co.id",
+   "waktu": "31-12 12:49",
+   "kode": []
+  },
+  {
+   "judul": "BEI Catat Empat Perusahaan dalam Pipeline IPO - Limapagi",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBaNWQydndhblJRYzdhQTQzLWo3WTY3bWxkOVRaNnoxelNvY2p6cGVqRWg3RURaWnR5MVotb2tCbXYtNzBVWkJzQ295R1RUSGhLM19yMVQ1QlBEVU5xTlhiVnNGaW80X2lM?oc=5",
+   "sumber": "Limapagi",
+   "waktu": "31-12 12:49",
+   "kode": []
+  },
+  {
+   "judul": "MNC Sekuritas Kena Sanksi BEI, Apa Sebabnya? - CNBC Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSU5sYUFaMGk2YURqR3hBSmNlbW1vX2F3QkpWU3hsTWx6RC1QbGMxVTc4S2Q4Mm1uU2tMRllJOGw4MEZXMUF5bmhDM3lXbUNWaDB6UDVyVEhHTHUtXzVxd2Zmc2wwd2NzV2pQVkR2T19VcVA1RWs1M295MHVDRHc4b3hWaWU0Zm9PcF9MeXIyZFh4YjlQcUFhM2stUDR6Yl9hU2RWZXl3WdIBrAFBVV95cUxOVHNHaXhGX0R1eG5EZ3J0V2t1LVEwWXZoN2J6Vk9BVXJWalJ0SVk0ZGY0QUliMDVURlNveWJaSmpVNm5pYjdfZ0Q0V1JxeHNUMk5QUk00WU9nT3FLbGJVTC13UzFZdS1haGw5WHhYZXdkNTFUdHpHVkhIWWdVQlIzM1pOcWp5cHNCMWhLSlJxMVJhQXhPUWxJa1NEZXpCNksyLUc1QWNuWWlFMlNV?oc=5",
+   "sumber": "CNBC Indonesia",
+   "waktu": "31-12 12:25",
+   "kode": []
+  },
+  {
+   "judul": "Aturan Free Float 15 Persen Tetap Berlaku pada 2027, OJK dan BEI Siapkan Relaksasi bagi Emiten - KabarBursa.com",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSlVQaXBQdzd3YkY2UXRDWVBPcnJrQ1lPdFhKbkZGSzNjMHBESWJJRmxJbzFtNDF1VVdqQmQwUEY3dDhHVmN2aHVzQUhuaUhlZ1dON2hqR3R1MFo0ZHM0QTRwMFVEV0FtVEVpVGRCMlYwME10MHRyTHJkazU2dGNUWGhFTDNkRWN2ZDVDb1BQRDhjaUFJaTBCWG1JUzRCSzdlMDZza1EwYU1DNUstcnZrbXhXeFFnaV9JZER1WW9laW5ha3ZkTWFDbjVVNzhwdFZ0aEE?oc=5",
+   "sumber": "KabarBursa.com",
+   "waktu": "31-12 12:15",
+   "kode": []
+  },
+  {
+   "judul": "Video: Bareskrim-OJK Ungkap Kasus Manipulasi Saham DSSA Rp10,6 Triliun - CNBC Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMlFCUDdnd2JSUXI4ckRDX1pNTVNLWFR4bVNrTndfektBTVdXMHdiVnBFX054d2FaeG9HSlpCSXJnUUdXRF9aZTE2WUJNZXc3Y3d4RmxFU0NQTnVDdGRxX2R0M1hIQklNVFV4bEtrLWpNVGt1bTBGWlVtc3pZUzgxTGIyTU1veFlUMnlRZVJoWXB6SUR5MWxLTWhUUm9Oekk0YVhUcjlpUGJ3Y2diUVNxNVNEZjAzM1VlZEdsaXBUeVVCakxyVTVXSU9B?oc=5",
+   "sumber": "CNBC Indonesia",
+   "waktu": "31-12 11:50",
+   "kode": []
+  },
+  {
+   "judul": "Tutup Pekan Terakhir 2026, IHSG Koreksi 0,73 Persen - Emitennews.com",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQVFxS283azdfUTlnSmk0NXREZFJGS0JwUjdpZ2VJbUc1VFRUMVpHenFxamxNOGZIb3F6MFFvVnRYU2F0ZF83cDFvcUFObU5hYkRKUk5nQ0U4QTUzM3Q3UmEwRzYtaGRFampUM25FdW9GTzg5aDMtVEtGOFZjcjI3aXBiMW9Ed2Vi?oc=5",
+   "sumber": "Emitennews.com",
+   "waktu": "31-12 11:44",
+   "kode": []
+  },
+  {
+   "judul": "Pipeline IPO Susut, BEI Kini Catat 4 Perusahaan Antre IPO - Bisnis.com - Market",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQV3l4b1pncS01YkhVX29FSE1JUk5tQTFNSlNJY21NeXIzMWdBTWNIeUNIVnlNdWVFOFdSUU1Nclp3UEZGb1JNc1BDS3oyUTVuN1dKRVZMLWZHRGppbU55dldxU2tMX0VNd2VLUi1EYjlSQjliZnEwaWlCSC1DYV9weGQ4VGRval84S0d4LW9VQXQxNVpXYUNKbjJrX2pFWmNoN2VUU0ExTkpKRFhs?oc=5",
+   "sumber": "Bisnis.com - Market",
+   "waktu": "31-12 11:43",
+   "kode": []
+  },
+  {
+   "judul": "Pengamat Pasar Modal Ungkap Peluang Investasi Saham di Tengah Ancaman MSCI 2027 - LintasKabar",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQR2puR1pWdVdQRXQtaUVJcmlzNGFIamt3eUc4bGxEQThwNnIwTEF6MTR0NWZNYXhyQnVTZ2VjQjljSXVYWUw5Qi10TGFTSWp2bHhoa19BRUNSQ21SM09obUQ1Z1BXdV9ZNTkxT2ZRbUFNZzJEejJSZVAyM1l1WDJVSFdBdERZdllGdTJpV1djS2NLdmNpUWdsWlByUjhlb1Y1SDdsWnN1YkV1Y1B4Z1NlZmVpU3U?oc=5",
+   "sumber": "LintasKabar",
+   "waktu": "31-12 11:41",
+   "kode": []
+  },
+  {
+   "judul": "BEI Catat 4 Perusahaan di Pipeline IPO, Dua Beraset di Atas Rp250 Miliar - gadget.qoo10.co.id",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUHFnR2NvOVYzVFoxRjVWbmxuOUtZOTEzTklzOXlKelBPZU1XZUZnMHZUcWxjWGxaMmRCOGRnWHlHa2ZZdzRsNWc4SEpjQ0ZSbHZ3eUp2QXhGcjVibzJ6dVprSjJidUY5MXkzTVFtT2dpOHRBeHhoMUhTNUNYdE5zd29LY3Q4ejhnNWdYRl9SS01TUXpvYmo1R1pXRDl6b2poMGc?oc=5",
+   "sumber": "gadget.qoo10.co.id",
+   "waktu": "31-12 11:40",
+   "kode": []
+  },
+  {
+   "judul": "Dow Jones Hari Ini Turun 494 Poin, Kembali di Bawah 50.000 - Ajaib",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbU4zdC1HaDktNVlrbFBCdE1yNmFVTFkwVE1wS0FSTFNuMDE3dDFyamRGaHF1cFcxX0ViMjN5RWlxaGtuaGVvbE9DT09RQ1FEOWVpN1hkMnFSdDFZZjgzN05GUFExX3RGV0N0dUdtd1I0LWt3alJxQlR1WWxfbjJiSVZKYTMxbGJzTDZpRWlxTU11dXpENkJucg?oc=5",
+   "sumber": "Ajaib",
+   "waktu": "31-12 11:26",
+   "kode": []
+  },
+  {
+   "judul": "S&P 500 Hari Ini Turun 0,84%, Risalah FOMC Bayangi Suku Bunga 2027 - Ajaib",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVUdwYm9acnEzbmhhWU5NR3dtMWhfelJIVzhMQ2FRWXEwc1k1V1BrVUcxdENWbGozMkRONmtwbnYteS1NYmtaQkE4ZE1NaE01aEJiV0FNOGExeUZ6c3FTRWQ5OGNPQlI4VFotcVVZWkJVMk9Kb2c4SGVpOWxkcDJISXRWR0w1cW9hRFpHY0JOMWw?oc=5",
+   "sumber": "Ajaib",
+   "waktu": "31-12 10:51",
+   "kode": []
+  },
+  {
+   "judul": "BEI Catat Lonjakan Transaksi Derivatif 2026, Volume Tembus 16.272 Kontrak - Warta Ekonomi",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUFRRX2VMVllJN2VySmVlSEJaVUhpa2JzaWpCX0txRXlKLW9LbGlGZEhJV1pWS0hJM1lSbXFZbmZDQzcyeEh0MFJUbTI0THVNVnVJejZtd2JzWFgwQWJtcXdWQTdnempqY1JvV3RTN3NRZmNkSU9sQjR3UXZHSXdHQXczZloxMFJhdDRYZHRyNkFMSzQtX0pYbkdxVkpRems3TDlxLVlTNUxJMWxZelHSAbMBQVVfeXFMTk1rb2RzVjBLemhxdDZKUkp0Y004X1pIbzJuUXVrU21WTXFXUmw3YkdzV3g3UnpmWkFFN2YzX0FKTkI2bDhlZXpCVnlnSHltM05pY2l1dG5iZVE4REdLeVVXbVFrN2lNLTZzdEdmRjFKY1VjZ2VDVU9wVkxGSWdMR0FxTGp2emdjclZicTVpRGk5Y19NaXdSYThBV1Y0ZDJzMzdCYkxHSWwwclFzZndMSTM0bTg?oc=5",
+   "sumber": "Warta Ekonomi",
+   "waktu": "31-12 10:39",
+   "kode": []
+  },
+  {
+   "judul": "Pasar Modal 2026: IHSG Anjlok 40%, Dana Asing Keluar Rp 103,9 Triliun - Liputan6.com",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNci1ETGpoRm1MbHVhbGh2N3JxRU9nRHVMYXdyNkJONkh0WUdyOHBjNVN6LUxYaWN2XzBPS1N4bWZnZzRiQ1AzczdPbmg0cFlacUs2OWpFYzNBcG9JR1YyOUVnS21GUkVOZE9rbVdBNUlqM2hSUzZBOVpvcUc4dGpzbEY3OTlVQ3U0MlI5aTV3QUpIZHhjdEgzOHFYYVV4RGNlWjcwSVN5WnhlM0pOUWpN0gGkAUFVX3lxTFBNa2t2R0t6aG1SVktRc1E3M3hfMTVZQ1NvZ2hjUy01OUNHak1lUkwyNGlPdW9abk01NzFyN2k5dTBjMTFLQ2pYbFZNS09uYmhVX2x6cXdSSmJxbmk3eU41NmlqWnhMY1FpeEw3Vi1VVjc3S1gyc0Nnc051QU15Z1I5VmE0LWt6TVpoTUR5alNtSWVhREMzRDhKdlVaeFJoc3hGaDVv?oc=5",
+   "sumber": "Liputan6.com",
+   "waktu": "31-12 10:31",
+   "kode": []
+  },
+  {
+   "judul": "IHSG Catatkan Pelemahan 40,42 Persen Sepanjang Tahun 2026 - MetroTVNews.com",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTzc3cVJtYVhKOS05RWV5dUJiT09jRWxESXlZQkMzcUdHOWRyWllUZnR5aTAtaW5ubXZ6THJ5aGN0M1d3MWZyNmFMQ0d1SDBpVExJVERYNnFSY2xmT2llN3BYekdJZk5IcGpsb1lacnVhUEV2VmFyYUFwUlN1MkxBSzdPWFNnZVNtWF9UdVVlZ0cxOFlsdG5TU1BLek9wMlp6?oc=5",
+   "sumber": "MetroTVNews.com",
+   "waktu": "31-12 10:28",
+   "kode": []
+  },
+  {
+   "judul": "BEI Percepat Reformasi Pasar Modal Hadapi Tekanan MSCI - cwibc.co.id",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYVXVOSDBTLWFrVm42ZVVuQkVPeGgtTE5CR0JIck5rYXNEdThXbS1JLWMwaVBPaEJ3dTNLNVRLeVlIVkhqQWpsUktEcl9UWU0tWGI0V3pkRDBiTGd3TFFHby1CNDNDaHFXWG9GVUtyTHFLUl9OUmhtZFROcFFvQmc?oc=5",
+   "sumber": "cwibc.co.id",
+   "waktu": "31-12 10:24",
+   "kode": []
+  },
+  {
+   "judul": "Sanksi Free Float 83 Emiten Ditunda hingga Desember 2027, SUPR hingga IGAR Pilih Keluar Bursa - Ajaib",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSG9vMXQ4bzNCRjkwaEdjZExLQlBSVlplSUxueHFxVEtIZ0dVQll2VHBNNHRxNDBLc3o3QUI3d0VnSzNaczBJMlMtVUNpeXZXTjIyVmhUdmNFMXM1QVJLaHl0YWkxR1pRcTQ1bTNfeXBlbWQ1aktFTmgwZWtyb0hXejZKTUZKSGRVb18wcnlyLUR4ZmdIUi12ckJHOFZ6MDVmMkxIYndB?oc=5",
+   "sumber": "Ajaib",
+   "waktu": "31-12 10:11",
+   "kode": []
+  },
+  {
+   "judul": "Daftar 18 Tersangka Kasus Manipulasi Saham DSSA, 3 Masih DPO - Bloomberg Technoz",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNY0Nvam5BcENxNDFwZGV0dmNMS0w0RDUwTUo4c3pVYkxGcXNnazZMN3RQdktuQXpGYXZnek5xcEZYMko5SVNYemdBeDFjb295SktzS3lpWlJ0a3dYVXhyX3Jrd2dkeHBQaXIybDZfUWMtVTFxdmo4eExvNThtQlA2QklvejRmaDZCREFmajlzSG5DSkhIbHp6dE5fTGhYVUt1UmtCQjJRcHZpMmQyZDhZUQ?oc=5",
+   "sumber": "Bloomberg Technoz",
+   "waktu": "31-12 10:10",
+   "kode": []
+  },
+  {
+   "judul": "IHSG Anjlok 40,78% Sepanjang 2026, OJK Perkuat Reformasi Pasar Modal - investor.id",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQ014WnZRZ2R4Y0RmN3dFampxUzQ0UUk2cVp6WDlPRTZpZU9kblNBdEp0UE1CQ05oR0RaZzdReUY2RE5yVjV3MzFOUUlJRDRpT1NaSDdaRGRlWDdURWEtZTlMTkRxYjNDUXZ3VjlLN3hlNDhQbzNHTGhfUXpaQkxqeHUxSTcyMzFkUEVzc21CR08xSkQ5UlVRbTc5dC1WUWZV?oc=5",
+   "sumber": "investor.id",
+   "waktu": "31-12 10:05",
+   "kode": []
+  },
+  {
+   "judul": "Intip Rekomendasi Saham yang Terdampak Potensi Kenaikan Harga BBM di Tahun 2027 - kontan.co.id",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQmp3MjdHbUFxMDFTRTBLTkg0MjZNVG5tUGJIU1BnZllxN19pMHNqUldDNUZCTV9KcmZ4X1hEVE5vM3ZIU1czOThsaG9Ta0VLZTZTWFJBNk54cm9QQkJ4ZkE2VC02Y2ZWYVczTWd6VEQ0eVp2el83b1JSVjRmUkxEZms3bXNnUVRpQVlTeS1lLUJPOUEzeVZnVjFLMzR6dDBKVmZsdkxCbmxuQVo2LTk2c282ZlJ6d9IBrgFBVV95cUxPLThlQlFrcnQydU4tMnk5MHBvMlJCQVc0eXJ3alAwSHAyd3AtNVR5Z1dJaXZNUFp1ZUlrb1daZEdrYzQybXNpVVdMMUY3X0ZpQjZfSEtsSUR6UDJ3aHI1ejdKTzlmUVkydVM3NldBdFhpcWxjX0kzSHJtVlpnY2lOYjFqTFB1STdPVDh0Qjg4X0NQSE5wZTE1QmNhN25jbHFHUmtXU0hyalJjVnE3RkE?oc=5",
+   "sumber": "kontan.co.id",
+   "waktu": "31-12 10:03",
+   "kode": []
+  },
+  {
+   "judul": "Rekomendasi Kripto Hari Ini: ETH, AERO, ARB Saat Bitcoin Menguat 5,95% - Ajaib",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTlhrNXZ1aUM5dTZqdUV0NEJUTk5ZbkIzZDE0dzFUcjc4X2VjUGczdW1yYmFsRk1IYUMzbFB2REJRZDZqRWNtNlVudjAwRW1oTzBsSHZMb0kxOUZlNHc3bVBYQjRsMnN6ZEsyTXpram5tWUl1TzdkVm5EWENUUFE1cktlb0l3UzNYWHBFVE5FQXdjRkNjcVE?oc=5",
+   "sumber": "Ajaib",
+   "waktu": "31-12 10:02",
+   "kode": []
+  },
+  {
+   "judul": "Saham Hari Ini 31 Desember 2026: IHSG Ditutup di Level 5.151,49, Bursa Siap Sambut Perdagangan 2027 - kliksumut.com",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVjM4TjlsRnUwek5neWxCRnBUWjF0RF9DWS1IeXZmbnFfaXgyLVhqanNzVmxnNUV4R1BpQXNLWGY3SjJfbnNSVUpmTzZiSkVBY3A2NThVM3lxTml0eGtkSzdmRWJJY2lhYkVXLTlvQ0dOWmM5al9lTjU5U1MwRDd2d3EwRVd3dmJ5UEpSVVNZTEs3cGhQWkp5UzV2R3ZDS3JyNW9WcFlEUFpvZ0JaSVR3elZlSmxPbWQxbEdj?oc=5",
+   "sumber": "kliksumut.com",
+   "waktu": "31-12 10:00",
+   "kode": []
+  },
+  {
+   "judul": "Prajogo Pangestu Kuasai 20,03 Persen Saham TPIA - MediaKompeten",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tbjRIdldMUUFxTmZfYUhaWmRrdTF1N3VPOTB5TWRpMjVqaEtZVEtJRlZIMGhJSGZiTWdHQlZSRTFUdnRPNE5QVkJyNy1GcndwU1JIS2tyeWs2Y0o5Tmp5Rlp3MEV3a1BndGZR?oc=5",
+   "sumber": "MediaKompeten",
+   "waktu": "31-12 10:00",
+   "kode": [
+    "TPIA"
+   ]
+  },
+  {
+   "judul": "Kepemilikan TPIA Capai 20,03%, Cek Kembali 6 Saham Milik Prajogo Pangestu Terbaru - KONTAN",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRGhNNnF3S3NyamRqU3ZWREFyUUpfMlZEa0J6M25yMjRfLTMtM3Q5MGtWc1p3OXdmVkRlX09IeERHZTJpY1AwMXBTUlotV1ZvMFFKSG1JWUFwMXJEcDdzTVZCMUtnMUlqVnc3ZmJBbDFNV3NnbVJVM2xXQzhueWdrc01adlJlSzdVc0MyWlJMOFhvUUZnNnI3ak1uYXNqUy1VUEc5WXZTZnRPS2hmVXk5Y3lLaE5Udw?oc=5",
+   "sumber": "KONTAN",
+   "waktu": "31-12 09:49",
+   "kode": [
+    "TPIA"
+   ]
+  },
+  {
+   "judul": "Perjalanan IHSG 2026: Sempat Catat Rekor, Berakhir dengan Koreksi 40 Persen - KabarBursa.com",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdFAxUTNJTlpaSnZEUGFCUHZfNGdzSEVsbmlwUnZST3BZZm1RcGh1WXFyOHplUGtoT1B0OTdJREZadlVDbjRwU3ZxQW9WeWc4WjB2QUJSMHc5eHpqekkyMXJ3VEZxNGR6dUhRN1hvazZoVXFTbnVSRE9wNmdLLWtaMDJYUUcwREc5RnAxVGtBeElPX0tMek83TEs2VGVfeWFsdWFHQWlZNlp1LWhSNE9zRjhKdmpMSmM?oc=5",
+   "sumber": "KabarBursa.com",
+   "waktu": "31-12 09:38",
+   "kode": []
+  },
+  {
+   "judul": "BEI Tegaskan Aturan Free Float 15% Tetap Berlaku Mulai Maret 2027 - Media Asuransi News",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVE1hS1BobUxIU2pUTnExRFJWRkswNGh0YnRjNFZTdU80c3lZVFRSVGNQS2g1R3l6SG9DWlFQbHNDa1Z0VHduSHhuVC1EVFBBMXJYX216MUpFOGpjQTJJVzROWl9rVjJFM25KZkJFX1czb3NMeF9pcXhFdVF5TTl4OFdEdVlSSExrR3h0b0V5THkyTWt0LTNVX0h4VlVnalJGTTZLVmtwZ3g5Q3JuRFl2MA?oc=5",
+   "sumber": "Media Asuransi News",
+   "waktu": "31-12 09:30",
+   "kode": []
+  },
+  {
+   "judul": "WSKT Langsung ARB Usai 3 Tahun Suspensi, Apa yang Dipantau Setelah Gembok Dibuka? - Ajaib",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdDFNLXNFa0R6MUNOVjV3ak9PNWFwWmMwYWphVTE3N0x3NVVGaE5iQk9zVU1pMldwWm5xVHU3b0JoQVV0azBSay1LdTJnZm1fd3VTMVVpYUItVXdyeDJHNll3eVlIb1dUelROVDVMd25RY1Z5Si0zVTRpdUZEQk1RUVI5bklaajZEcU1GRw?oc=5",
+   "sumber": "Ajaib",
+   "waktu": "31-12 09:21",
+   "kode": []
+  },
+  {
+   "judul": "Kaleidoskop Ekonomi RI 2026: Ujian Kepercayaan, IHSG Anjlok hingga Rupiah Kian Melemah - kumparan.com - Kumparan.com",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYlY0aFBPd2E2RTNWcWl1SE9qQ1dYQUdfd2ZQUHNwVkJWd05ldHh5VGZRLWNFVElTVEktMGJWWENLRzFrNUVURERRUkM3U2U4UHdQcW5Fa1JibTRMU0JfMVEyckhsbEZSU3drQV80OGlJdHhiUGEzeHZLdzNqci1ib0dGVnh2bnhza0FCVWJSU1luZkNITVYyc0FjMFF1cUJ2QjAwaWNDekkwd2ZMdEQyMXNPYWpIQ3pZY3Z1ajk0aWlqZ3NfQnJDRi1lNEXSAdQBQVVfeXFMUF9Ga3p1bHl6MXA5VHVhN1pTTThEU3RmOEFZeGdNYmdYMEsxQjFpNTgtcWFydlBxbjJEYU44MXNVbzlkMFRCaWE5Ri04c3lraERmWmdGYTdVbzdERUdFdXVVYVA3T0UyVlh1Z2ROMWxrcENzMzBhVmdNYzlDUmRFY1cxeWhKNTZ4RjRpMTVFbXVIMGgwa0o5T3dmZFBQbWV2RDh4dl9VWjVkMmFUekRWcDlyb21qemYwMUZLMkdhRWNCa2RnVUs3TlN2UDhzV1ptQ2hIVXg?oc=5",
+   "sumber": "Kumparan.com",
+   "waktu": "31-12 09:20",
+   "kode": []
+  },
+  {
+   "judul": "IHSG Menguat, Investor Asing Catat Net Buy Rp982,61 Miliar - RRI.co.id",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ1FZSVNncmY3M1VNSk41N3ZDQTJacnRMTThkSjFQTlpPaVZyRXlJYzVMYUJyYXZNTFl0c00xVFp5VnJ4NWJWWXZ6NWE5Xy1IZm5QSUt5eVFZaGd1c2VBRkRUaXNyM0ZabXRYVFkycGI5b2xpR0o2aURiUVczZmFJMUo5d0JQc3pXV05XM0paM293N0I5UGJUOE5PdlJkdnlkMFVzMGNqa1M2QQ?oc=5",
+   "sumber": "RRI.co.id",
+   "waktu": "31-12 09:19",
+   "kode": []
+  },
+  {
+   "judul": "IHSG Tutup 2026 Naik 0,60% ke 5.151,49, Bursa Buka Lagi 4 Januari - Digivestasi",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdmZfcExQemszSVZPQUdnNzM5ODZXUWxYRFdxZ0Y1bGVDWldyZmFwODlsdmxaU0F2M1JsYUZEcE1nREd5dXN0ckE5SjU4dlhxbUlXclF5cEdXZ2RlQ1NmYW9YV19zYm5hb19ITEplb0liTnA0UWVudy1MZjRqTGN4cGRFV3BNLWtLbFJnRXVQeEhRTjFEdFJPRXpsSkMyS1NBTFNoQzV0SzJWek9oUlBoa0FxNERlODdQ?oc=5",
+   "sumber": "Digivestasi",
+   "waktu": "31-12 09:15",
+   "kode": []
+  },
+  {
+   "judul": "Asing Lepas 10 Saham di Hari Terakhir 2026, BREN Terbesar - Digivestasi",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMW5JMjI0dzIyMmd2S1l1Tl9DN3pLNEJWWUtkX2hDcHV3d1B4cEhnMGdqSE1yT3g3OWwwMHBSM21vaW1BeGlCYTNmWUUyR2Eya1EyWjVzcU9MN21VcDdYdjF1VEZQWU9kWXI2Y0g4Q0gzLTZXSnRDMk02YmpTREpGMGZxTGJWSDJ3dzM3RVZwZlVJNHZROGc1OG9WNUJYRnlkcFBLbjJlUHRwa0ZFekpZ?oc=5",
+   "sumber": "Digivestasi",
+   "waktu": "31-12 09:15",
+   "kode": []
+  },
+  {
+   "judul": "Pemberi Rekomendasi Saham Wajib Berizin, Akses Media Bisa Diputus - Digivestasi",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNczlqbkZ4ZEZMeXRuVC1hV0ZJTzV0Z0pEU3J1eE4wZVNNQmxsX3JReDljTFN4c0hNalYybUZYclZ5QlVDaThSbmhHOU85TXp0N1hCd2ZYTTVYVUhoQWhuNnBSQjZFbzNmZGVseFBnYXhzTjBlQW8ySDhzTUtQQkJ3QUZ3eXEyb3VBLUlEZC1oQS1sMWVvX01xTnl0MDdvWnhnUkdiOG1WZzVjVllpM0kzX0JUbG5PV0lPZ2c?oc=5",
+   "sumber": "Digivestasi",
+   "waktu": "31-12 09:15",
+   "kode": []
+  },
+  {
+   "judul": "Asing Lepas Rp131,46 Triliun Sepanjang 2026, Pemegang Saham Bumi Resources Bertambah 331.377 - JournalArta",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONWVCbHV5UkNKVVB2UHk3UVRJSWV0NW94OU9CVmFoNDRNaWV1azhzQlFqd0hkcnI0VHoxaGxJbDl5TzF4b3I1bjk3eU5tMmZjNEhkaElJTzktYTBVZlphSEVKeTUxV2FLSElMbXR4b3gySGEwM3JZejBEUWZod2Q4TFFIcHZ3RC1sSlBWWGxYNW1TTXFzMlZUaU1JZWxJSDdVYmdJQU16VGdvdnk1QXJPR0JyZTROZzJUaF9pbDF3bXprbVIyTVFqdmI1OA?oc=5",
+   "sumber": "JournalArta",
+   "waktu": "31-12 09:13",
+   "kode": []
+  },
+  {
+   "judul": "BEI Catat Empat Perusahaan dalam Pipeline IPO 2026 - MediaKompeten",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQmMyN3QzYjVMNVh3SlZMODZoSEFuZWJXUU16UUpKT0F4aUwzdERwblVpbkwxdHZuYUxETUdMOGdaV1VUbjYxQktvYnFMY2FoeDU3U2RDQ2hNakFGXy1WMWhIN3RJQ19VXzNoZ2RDanI5emhVVHZHbVJ4TE9WZUdGeUJta3Vvczg2aEE?oc=5",
+   "sumber": "MediaKompeten",
+   "waktu": "31-12 09:05",
+   "kode": []
+  },
+  {
+   "judul": "Investor ritel kuasai 50,7% transaksi saham BEI sepanjang 2026 - IDNFinancials",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWk91NnpfaWNVLXd4SHRVb1JPV1E3R0M1M3dST05ueExUcXVSSV9CcmtyUFF6SXVKN0JicEVaUGNiZjk0QmxvY0hDR3ZKZkxnMEtSaGJUZnY0cVpsV0lNaFFyYU01Ym1NWlRyc044QlUza1RIanF1UVR1S1BySFg0WTR3VkI1REU1ckNZdDFtM2txaW4zOWpxQzZiZEZCekZLd0tfZV9FRjA?oc=5",
+   "sumber": "IDNFinancials",
+   "waktu": "31-12 09:00",
+   "kode": []
+  },
+  {
+   "judul": "Saham Cybersecurity Naik 2 Hari Usai Kode AI Google Dicuri - Gotrade",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVVY5bUczdHpRei1GN2FKakc4THJKejBpRkJoakh1X01fMHp0SUE1ZjNsb0RscXp3c3pDWjlSM1lwMWZubVM1em5ja1ZTemVuVUU1azFRSmttS0VYWjdzUEM5b0JmaTdKNmQtQmN6aUpfNk54YUJzVXFTX2RIaUxWUkRoZjJjYXhWVkE?oc=5",
+   "sumber": "Gotrade",
+   "waktu": "31-12 08:56",
+   "kode": []
+  },
+  {
+   "judul": "Kasus Saham Gorengan DSSA Disorot, Polisi Sebut Berdampak ke IHSG, Begini Modus yang Diusut - Mata Pers Indonesia - Mata Pers Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTjg4dWRwbFhhSTg4aVVGODVTWF9kbG5ScUl6c2lvNldHR01EWUc1eXVSUF9GTTBObHFoZkpQSThkZ1p6QXBVVWg4TjlfcktaZkQ5SElLQ2Z6SkZLWWs1QUk0Ylkzcm5WYXFSUTJLSTRrUWFaMkYxeFVKekRSMXRQUi1JNm5Wb1hiVTVHd213NXhtY251RHBmSnhiRFhIR3lXYnJ4cU5NczFNazZIdDMxZy05dnVNNnN1ZUxWaDU0SzdEbFR3eGVEb2tIS2QyWmJxaVJlWHpKOUhlZ9IB3wFBVV95cUxNQ1JCZEdXSVZLcnhmQlBFX1ZuUWktVnFMeEpZYkg4UkNzM3BPUXdtMGFTR3ZaczhNc3BFNGpfdDhwOWZlZFBWVHhYTms2OVNJQmpCWWx3dDFLNUxEMjFiV05EY0pSM01UYk5xYW5Kazk2dkVrOHdZOHN4WW9DNVJVSUFqT2pXajg5OUltZ0xKc1oxb1JlRHZwazhUd2o0ckZQTU56RzdoWTBuSUtjbk54OTFZNE1XLXpkLXNrYThEaWk0U3FldUxRQVFseGNqMExEb0lObnhtTC1YQ2dCV180?oc=5",
+   "sumber": "Mata Pers Indonesia",
+   "waktu": "31-12 08:48",
+   "kode": []
+  },
+  {
+   "judul": "BEI Catat 35,97 Juta Investor Pasar Modal Sepanjang 2026 - Limapagi",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE92ZnpZSndNLWVacnVSa3czRGdrcjU1ZGhWOS1zY1pGMEdrZ0JpZXUzd1N0SGg2THU4S3Fqamk2YmVGTks1Mkl4RUpXeTJYZGlkSEo5RlhDUWdJUXFTTUYwdDRLUlE?oc=5",
+   "sumber": "Limapagi",
+   "waktu": "31-12 08:39",
+   "kode": []
+  },
+  {
+   "judul": "BEI Tutup Perdagangan 2026, IHSG Kehilangan 3.495 Poin Sepanjang Tahun - iNews.ID",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONlRYaGZwX0FNUWV3bW9Qa1pJdUNoTkJOaFBnWkh5dHFHNFdub2tkaS1YZGprS25QakRhN3lTcEprdEFRZHZTeUhVWTg3MWJIR18tYUNlbXZXbGk1OXBydWhZaFhhcndzaEJjUl8wTXgyQVRqbmROa1dzWWNHSFhEN0g3cEZ3MzZCMWs5UFZGQnE2UlJqVjBwYXVVMmd1bFljYl82UTAxa9IBpgFBVV95cUxNQWRoU0xIQmdTdnFxT0JjcW0xV2NncUtGUGsyY3FGaHdhdHJnQ28zeU8yRmtYclYyQkZKWXhlNGwtd3ZXdHlFdmdkR0ZhRHpWUjFSSEJfekVhZm56cy0tbm1salFhWU5tS3pHbHN0QTZWQXNZNmNaLWRrRnYwZndhNEx3TjRPZmhpdmE3djBRblRLTnNmTnlIWWREODE3R1ZRVmZSX01R?oc=5",
+   "sumber": "iNews.ID",
+   "waktu": "31-12 08:37",
+   "kode": []
+  },
+  {
+   "judul": "IHSG Ambles 40,78% Sepanjang 2026, Investor Asing Ramai-Ramai Jual Saham - Deliknews.com",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbndsT3hERUtTeXptQVA5UDRGRFRsM1ZzYWdJc1pCb3hMTHpfT240dGR6Y3d5Y2RvT0xoMmpLaG5jV0c5bVR1OWlqWUYxMjByRk9Sd2xVbzdLSUk0ZzJTZzlFaXdkYnprVzh4aXRidG5mdU9Od2gyZ1RKdk5IWWpjWV9vVWhnVWloSXo0WEdUYmtmTVRXeTFrdG14eG5vakdYQ01QVEl6VjdCSzg?oc=5",
+   "sumber": "Deliknews.com",
+   "waktu": "31-12 08:32",
+   "kode": []
+  },
+  {
+   "judul": "Kaleidoskop 2026: Badai MSCI, IHSG Anjlok 40% & Reformasi Besar Pasar Modal Indonesia - KONTAN",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeHdRSkZFeGtMSEdMTU9wY3VZQTF3ZVVHakJmMGhoU0x2ejJIbUhycko2c1hYZ3Fia3dSeGlRZlk5RXE5UzVqWkRZdnRFZjVjdER2T1ZaYXVWMGh5OTFWS0tiV0hub3dGVG1sYXNkZG1kMGE0VVJPci1xaVVHQnUwOWNnYjFWUmJReVVteThMN1BscjczUUNKXzFuVEZDRVNSSy16QmRVZm5rQWN2NC1DaTdWbjg?oc=5",
+   "sumber": "KONTAN",
+   "waktu": "31-12 08:30",
+   "kode": []
+  },
+  {
+   "judul": "BEI Catat Frekuensi Transaksi Derivatif Naik 45,69 Persen pada 2026 - gadget.qoo10.co.id",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWkVUbnpteXdEM2c4UF9VZm1faGt4OFdxUDI4aFliY1VVaGMxQWdGcjVoeEZQeUxxWU52OF85QzBRV18zdjlHc0E3U0pLUXZaUnE4Zi1iSTlKMEVsYzJDY3ZLY0g2ZmVCcnBJTUVCWUhJUVB2d1A4N1cydHVFc25VNDlubEJZLTRPOWRaT3JvNGRjcVNHaklEcXZR?oc=5",
+   "sumber": "gadget.qoo10.co.id",
+   "waktu": "31-12 08:21",
+   "kode": []
+  },
+  {
+   "judul": "Investor Asing Kabur, IHSG Jebol 40,78% Sejak Awal Tahun - detikcom",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLUJFSXpSdi1DdWRINmFPZkVha3ZwOXN0RDRBQmVOZEV1a2k0bmgzdE9ncURFUTRubUhiMVplSzE5NXo0MTZqTHV4YVVZYzdJWWc1elNzcUVmcTRuNXhxc1dlX2JyOUh4VEtCZVZXLTlkczJQMTdEZW5DQkxDaHp1eXJfWTl6cEVXZmN2RTZUdHliWEFiekx2SldYNVFIcm8?oc=5",
+   "sumber": "detikcom",
+   "waktu": "31-12 08:15",
+   "kode": []
+  },
+  {
+   "judul": "IHSG 2026: Sempat To The Moon ke 9.134, Berakhir di Level 5.151 - kumparan.com - Kumparan.com",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaEQ2NnU1NzZnN0hneldsSmFwaFpFQUdLN0lGUXBXT25ZVzJRX2xxQmhHTll4RFVidFF2cGJvaFZIVm1tTEdoQm9zSjRJRzM1d3U1eUxYSE50MHNwdzNDNFpUbzliSFlqNlhUMnY2ZmZIVDNvMXUxcVJsYlhKaHA1aDRZempPX2dsRmRsNGFzX2xWTC1Cd2FoWWc4Q2NLdGJVS1Nabkd3WkhrM1dBTkHSAbYBQVVfeXFMT3VJR2RxY0VESVdWSUc5VEdwZjRZQzVma2t1d1dpYlpnUzdid1JycTdVbXd5RmVjb01aR0JsX19mZTR4Q0xRaXQxeEx1eGZiZks2Y3JINVBqNlEwQmljUUZXM1ZGUUptcUxvVVFycFlLT1RDSm95NlozY1dLM2xmSDFOWjlqQkRXQVE3VXoxU0NvTDZHbGRyd0pKSThoRHFfVzZyck9MT3p6cDV3OU92UmF2OF9XWnc?oc=5",
+   "sumber": "Kumparan.com",
+   "waktu": "31-12 08:15",
+   "kode": []
+  },
+  {
+   "judul": "IPO 2026 Mentok Cuma 9 Emiten, BEI Targetkan 25 Emiten Tahun Depan - CNN Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWGVNOUlCOHdEM0lqYmFZMzRoSWp2OWdVUW1teEFDMXZKN1hzVVA3TzhhT21tNmVBdWtWN0oySlJFOVlTNGtrbm55OExDY2RpV0NUZXNkeFBESGtETnFFZ1hXYmxzdHludlo5cjFKMHJURjVSQVNsUkg5V1haM1NQZDZIWGx1N19BQURUYi1iNmJLdTJYV2FiT3hRODJCdXU1dlpnajkyWjZWMGZiMldkc0FzelRkemRrSWdmUkFaeGpKM2R1N0tF0gHMAUFVX3lxTE4yR2JJbGhjVG4xNU9RbU16MHJ6N3BubjFuWjRJb0MwaTZQN0xCeV8zMW5qaWhJWUlCRERvUWxIWGd4MVEtN0tvSUdWbEFoVUFVTXNfYWowVFdPLXRGVWZXVEZMS09GTmpEQ2lEOFpsc2JiYk1SSGRqSXk1eUlnS3VQWHZfb3laVHB6QXZHb0VOU2t6UFNEenVoRjlJNVltNmZ4dmNrajRMYlNqSHZoQ2x1N3RwUXVkUUpqdnBxZEJPMkxJSmxKYldLYU1BUg?oc=5",
+   "sumber": "CNN Indonesia",
+   "waktu": "31-12 08:10",
+   "kode": []
+  },
+  {
+   "judul": "BEI Catat Transaksi Derivatif Tumbuh 45,69 Persen pada 2026 - MediaKompeten",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10OXhaRmpRWFlBUUh6SnEySG1oWVNPOUJvRk1vTzJVdlp5LVFRUnpsT1dHNnNQaDdTSnNFd3VobkZNYkxpXzVDTjhZbm1NU3NZLVNZcVZtMXF0by1mak52ZUVLM2t0dDBTR0xmQzdwUzhIazZqRmc?oc=5",
+   "sumber": "MediaKompeten",
+   "waktu": "31-12 08:02",
+   "kode": []
+  },
+  {
+   "judul": "Saham Danantara Terseret Gejolak Pasar - KONTAN",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1FeVdfSUNKbGlwM0lGUXI2ZzdJUW9xa0RHTzFhN2UyZzRDcm5nQ2dqVTNmYmlDWnNzVm4zM1lhS0pfMzVwbExoMll1Wk1HVUJ6ckJMREFtLWdLcEt3NVllWmJVNXhiTjR3dGY2N2lWczVFM25GVmtJMm83TEs?oc=5",
+   "sumber": "KONTAN",
+   "waktu": "31-12 08:01",
+   "kode": []
+  },
+  {
+   "judul": "11 Sektor Saham BEI Kompak Melemah Sepanjang 2026 - GoodStats",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcUVVa3FGZUppOEZ1R3RiQUZUYjFYUE5fTTljRmNBTDI5VjNTWFgwMEdLTXVzMEx1TkU5eENWQ3hGLS1hMW5Fd3FtTjdqY1lFdVFHZHBrMmdTcUN0cURmM09ORlZ6U245LVozdlV3VnluQXI0Z2FicG5WVXN6N1ZkWkZLUGxxYVVsTmh4aA?oc=5",
+   "sumber": "GoodStats",
+   "waktu": "31-12 08:01",
+   "kode": []
+  },
+  {
+   "judul": "IHSG Naik 0,60%, 10 Sektor Menguat Dipimpin Properti pada 30 Desember 2026 - kontan.co.id",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTk0wTDh5OGc5UEZsbTFYZERBUnVGd3BsdGVDX19adk16eE45SFZrcVlJaTM0Znl6LXRxSVNrc1pnY0FWUTBIbVVCVUNzeTU3UlJlMUxEczc2VXhnbDc3cDVaNkhrRHF0N2xsQjEtY3NEaWJTZlBfNnVPVFZsdW5iVEVEZU1OOGlZVk1UZlpLNE01UzN0aVVUdDRJVGFtQ0VVcmV1VGlaX1JkS2vSAaMBQVVfeXFMTi14UnFPWlZjaE5XNFlSOVJGdEFkbEp4NlZIMVdpUHd4eFFSV0YtajVkaGRnZFo4Qi1KQUhHMlRQUHFOMldYV0htVURTbHhENEgzanRMVVJ3ZzIwVmZMVzZxRGxwZmQ3SHJoaFJuLWRYMExvcUF3MHZyZW5CWG9WZ1pHSVk5TVN0RE40UnVmY1kzZ29tY3h1Tnd0LVU2TnUtNUc0WQ?oc=5",
+   "sumber": "kontan.co.id",
+   "waktu": "31-12 08:01",
+   "kode": []
+  },
+  {
+   "judul": "IHSG Naik 0,60%, 10 Sektor Menguat Dipimpin Properti pada 30 Desember 2026 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBRWDd0LXVUZkQtc2xqRjVkWTN0NVowM0l2cERid1J5aHZXOWxpVmVjQWxyVmVyd3JSQmRiMHRvOGFmRXJDM053OExPUXZvYW9JY3V3Z1hLY3N4eGF2Mi12Y2U4ZGk1UQ?oc=5",
+   "sumber": "TradingView",
+   "waktu": "31-12 08:01",
+   "kode": []
+  },
+  {
+   "judul": "Berbagai Upaya Menjauh dari Standalone Market - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PbThVcXFoNjNWWU13UmgweG5OUk5OdDIxQXRQbFhTRWFUeXRUOVRLZGZSYloxUVBmVDFVREVud3ZJdGVBRFFLOGhld09YT1BJSkVPMUxYR01TS2NBVjliMHkxRWkyZw?oc=5",
+   "sumber": "TradingView",
+   "waktu": "31-12 07:52",
+   "kode": []
+  },
+  {
+   "judul": "Saham Teknologi Menekan Wall Street 0,8%, Emiten Keamanan Siber Naik 3% - JournalArta",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWHY5U0lmUXQxa2NGM0cxUFcyZXdBS3V1Q1A5MXlONU44R3hNTW1WZFk4ekY4dGZHaUJteVYtTWZBWUp6MGViMS1nMmhha2ZDc1pGTUNBN0lMalhCVmVRRkZjaUt5MUx6eG5kLVhWYUtPSGp4MFVBQ0psWkE2NG5lc3dFUEJKS1ZDNEYyUDUwcTh5S3gtVU1DTTNReURNQ3U0X2N2UVNEMlNka200?oc=5",
+   "sumber": "JournalArta",
+   "waktu": "31-12 07:49",
+   "kode": []
+  },
+  {
+   "judul": "Tutup 2026, IHSG Ada Di Zona Hijau - RM.ID",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWW9JcldVM084NnMtQ1o3TkVkdWxGUXM2cWdrZGp2ZUYxMEY0ZHY5b0dLNmZYQlVDQXJSU1RDcGlfeG9vSFlyTzBJZnBFdk1kM0w4empleVBsNFJIWFZjZmFxdEpYOE9Mbm9PSGtsZVFQelRwSXdoTmlBTTlEVG55S19KTGxXZVBD?oc=5",
+   "sumber": "RM.ID",
+   "waktu": "31-12 07:45",
+   "kode": []
+  },
+  {
+   "judul": "Tutup Tahun 2026, IHSG Turun 40,42 Persen, Rata-Rata Nilai Transaksi Harian Rp18,87 Triliun - Padang Media",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQlNuaEpuVElBLWxFQjY4SWRMc2V1M2doVGdMSklMMTF2YUFJT3ZjeGhuT1FfQ2xRTXFsSTh6dkdKR3E5RERoQlFzbEk1WENJWHhzdHAyMmRhbXJqa3dwVmdyX05mY1QxbzBBbWRDTWQ3bkdOV1J6UHdQblFESXcwRkl4UlBRY2R0VkxpRTEwZlNoUjFCbXZVY0JzQnVVZTBpT0ZlalpHanpyakNmMkZJNktUTWlBTGwtazZj?oc=5",
+   "sumber": "Padang Media",
+   "waktu": "31-12 07:44",
+   "kode": []
+  },
+  {
+   "judul": "Asing Ramai-Ramai Tinggalkan 10 Saham Ini di Penghujung 2026 - CNBC Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWDdRV1lwY3lPTm9xWkEwS1RTN1dYNzk3c0ZYMURaZVBVbG5aLVJIRlUwbUVOVlFzdUsteWVqazN0emJYb3A3T0JtMzM3Y1FGQ2JrOFVhZFlCMEVsNTBCM3V0ekJIMkpyUE1WQXMxWjNxVWUtaUdya3dnMU0xb25GTjJzU2ZQMDY2MzdrbHRjOTNGRjZGWTRzYUhsODAyVDFiTWRkbkNWbV82S256QTFoa0Q0dWI3UXJRcWc4OWcwTdIBxAFBVV95cUxOeU93WlpWNVAwcmNvOG1odE12b1NGa3VzYjRMNlpBR3N1ZVZ1ZkNld3B1MkRxTzg4Z1I4QkVWWkMtZFlnLVhLNklIeE1zSEIzNl8xWkxhUUhuREo3WkhCdEF1Y0hsWWxnTjRoaVlYQno2RFZ6QnpRNjByRHB4TjFNSU5VNkJoWXRteXlXSzd4cDV6Smgyb2UwTk1KNkFuUl83VnRkR1E0YUl1N1NXTTRybmMtYzlPdFU3a3FzRmVVdlpQeWh3?oc=5",
+   "sumber": "CNBC Indonesia",
+   "waktu": "31-12 07:35",
+   "kode": []
+  },
+  {
+   "judul": "Foto : IHSG Ditutup Menguat 0,60 Persen pada Perdagangan Terakhir 2026 - Kompas.com",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbkoxRWdoaXc2ZE5xelFnNnZ2S3JJSkVJSEdFdVNVTlBWbjIwZTBXTHRhNkE1TmRUMlVTOTdtWGN4WDNwZGxIT1lVMTEwRWNEcWMxeWljOWNUb0FCOVZrUjcwQ3AzMUVSRFVjQnl6UkhqMUhEUmdFejA4SjY2SU5SZHd0b3VCcE5lMVhITFV1bGFRWlBnYndKWEh4eFNocWRueXBMcng1ZHRtNmE1aHI0MU13ZXo?oc=5",
+   "sumber": "Kompas.com",
+   "waktu": "31-12 07:30",
+   "kode": []
+  },
+  {
+   "judul": "Asing Masih Berburu di Akhir 2026, 10 Saham Ini Jadi Incaran - CNBC Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMTlENUdlWUpFRmpja0xOcWRjTnV0bzBpc3h1djBGSkRGc2lLLVdQbk5wTVBzRWhqaWx3YnZ2S0s4Q2hGM3J3NkY2QTcwaXI0al9ocVZMZUg4Z2NNSVc4UGxiTVVhT1lJVHpfM2hFd0dBQjBXOTM4ajZpZTB1V0Z2bk1iVEVBdlVRWnVoR3NmSmhJd0d2Vk52cnNKTWJBUkpya2JRcGVVZjdzMHJRUDBpc1ZGS2tLdUwyRHdYMm930gHDAUFVX3lxTFB2NTNGUl9Xc2FkMDRwaGRJVVFKTlB0cG5IME1ZUnlvS2xKek44ZVI3VWp3aFBYb2I1QXZDOHdRQjBjVjlNUURScVdtOTl0dWlQT2tBaUk1Y25sYmxGcm9vTGtMejJEVjFIRl9Ha3lWY19jX3VXQ2Vyc1FleU0wSl9iTFJMd3FEVGRKbFB0eWFJRXY5bktvdmhXNkUwLTZnRzRFNHdYOXNUWVMyTVZ6ckNXVmZzNlNKQktORTdBSXZqMHJlMA?oc=5",
+   "sumber": "CNBC Indonesia",
+   "waktu": "31-12 07:25",
+   "kode": []
+  },
+  {
+   "judul": "IPO Saham di Bursa Tak Capai Target, Cuma 9 Emiten pada 2026 - JournalArta",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWVlMSkZEQjMtN3pZWmhxQXZmUDV0WUxuU3dNWjA0VmMyYjB4OGxYLWlMRWFXX0JKT3VSTmE3cmMwSW5CaVNmTUlpRW5DQmdDNWVhS1FxV3BKbktoUEM5c2dIcUpMdFhVZzVIRWRJdWJwQ1VKUzVYZW9XN3hOcVdFbGM4a252dWl2VENCYzYxbXRCbnB2NWFEeGpBbkdZemxtdm4zWUhucW1DNmtuOFkyNXpTY0ZqeTFx?oc=5",
+   "sumber": "JournalArta",
+   "waktu": "31-12 07:18",
+   "kode": []
+  },
+  {
+   "judul": "BEI Catat 9 IPO Sepanjang 2026 di Bawah Target - Demokratis.co.id",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1uTTN3YmRYLTVTa29iVEFoMTRZdl9EUmUtSHluMVFDdXFBTHhxRmttcWpoVjRCYUF0ZHM0V0RtWV9WYld4RHNsai1IWE05QXJpQVRyYXFDVHdzRTNtNUpCdUluSE9sbVM2cU82SEQ3bGt1NEtNQ25ncUVDSQ?oc=5",
+   "sumber": "Demokratis.co.id",
+   "waktu": "31-12 07:04",
+   "kode": []
+  },
+  {
+   "judul": "BEI Catat 9 IPO Sepanjang 2026, Jauh di Bawah Target - MediaKompeten",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUGJid0N2TVUxOHI4ZXZhUHZuLUhCd1RFcE5RdE8zOUNMUkdib3hkU0FxN2w2dVZsWTF5d0JTMkNkVkxZUVdDeE81UEdkY3liVXlFaks0aEFIOWdhYXVxaG04Yjg5el9wMmhLRFd1U1lleHZ0RW9EbFZtLUEyOFE5bktSMXdYSGdCd2xj?oc=5",
+   "sumber": "MediaKompeten",
+   "waktu": "31-12 07:02",
+   "kode": []
+  },
+  {
+   "judul": "Transaksi Saham Cetak Rekor, Dana IPO Anjlok 85,8% - InvestorTrust",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQk1fMFEzbVpTYm9mLU9YNXdTQnpfSmEwcnh1amh6NEN1T3RXem92YjU0M2NhNjZNblBkemNhVUVjY256bEJrRDlGMl9lMFMzUk9xY2sxTXR5cmFGTDluZlhqS3NEWWNGQjdqNUg5OEdYNW45d196YkJ1YTFmTVlhUG90NFhqUWptQ3JCZHIwZ1Q?oc=5",
+   "sumber": "InvestorTrust",
+   "waktu": "31-12 07:02",
+   "kode": []
+  },
+  {
+   "judul": "BEI Catat 9 IPO Pada 2026, Realisasi Masih di Bawah Target 15 Emiten - gadget.qoo10.co.id",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZ2tqYzU2ejdoY051QWFWQXF2eFFmd2V5cHF1SFhwY3JMdXpzVERqMGF5U0ZiZVRtRHdETWZ6UGcwRWIwbkpsOXN4TnprMG5KSzhYVmMyM1RUQ0VNdU42c2FaUExmR0dQN3Y0SklLQ2FtSEVQVXRSeWNJaGVpT25Wa29iU1p1czky?oc=5",
+   "sumber": "gadget.qoo10.co.id",
+   "waktu": "31-12 07:01",
+   "kode": []
+  },
+  {
+   "judul": "BEI Catat 9 IPO Sepanjang 2026 Jauh di Bawah Target - BeritaJejaring.co.id",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWldfSERuWGFmeUdBUG5FbWFFQmZGSDJ5YjRNaUZjU2lhN21QTElxMV9PcjF0c2hSU0FJbHdHdWw1NGNFYlZuRU1TbUU1aTFVYmRrVXRxQjdDQVNOcm5Wd2s5a250c3l1ZkxGTEExejRpd3d1N1prY1ZEN09mdmtZelR0bVMwdDg?oc=5",
+   "sumber": "BeritaJejaring.co.id",
+   "waktu": "31-12 06:59",
+   "kode": []
+  },
+  {
+   "judul": "BEI Catat 9 IPO Sepanjang 2026, Jauh dari Target Awal - Peradaban.id",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1jQkF1azFGSlhnWUpQYTl4UExIV1J5UWlHTlB0cUtZejAwb0VwMUFJOGMzWDVyVklZSU1HOUVSZWlza1B6T1NJaGVYb1RmZnZrU1BRSXhqX09fM1VXclF5SDhBdjFVTzM4U3pDNHN3UUczNVRYcVdOZHpxSXhHQQ?oc=5",
+   "sumber": "Peradaban.id",
+   "waktu": "31-12 06:57",
+   "kode": []
+  },
+  {
+   "judul": "IPO BEI 2026 Hanya 9 Emiten, Target 50 Dipangkas ke 15 - https://feedberry.com/",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQ2J6TEJ5b0lmd2tsYlYwUkk5U2hTRUFfVFB5S3BNMktFekNwek9FQi10VkRTUTVtWWp6bVBTLVo2dEx0a1Y1MVBBQy05LXJ4WGNGdDl4NVdDUGZ5bXhSZjZvTUNrMi16akRuVXY3eFgtLUZGVjhMUWRiNlhMcVdDYWVqZ3ljRFhqYTZr?oc=5",
+   "sumber": "https://feedberry.com/",
+   "waktu": "31-12 06:56",
+   "kode": []
+  },
   {
    "judul": "Daftar Saham LQ45 PER Terendah & Tertinggi (30 Desember 2026), BUMI Naik 3,45% - kontan.co.id",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVU5PRFUwZmx2SHp4UjRrSEsyRzJNSkZ1QUIwTnJsN3NoSGVHcGtBUVl3a3cxTWtPX1dKNGxwSkwzeXRxSktsTWx4RFFYY0w3eDlPU1FtOFVoRFdNUllKX0F1cFNhQ2FWc3EzQTdpTkU5ako4b0VJd1VTRWt0SDZnMVFzUGNpOTA5TGttbDAyUHg3TUhBVTdncGxHM1dqVzZLeGR2QjVEMkpza2vSAaMBQVVfeXFMT1czZ2ZpYzRvMUFnSUlBS3NVb2lwdkJJTFo0dGx6NkI1ODg1cmNjWU54ZF9XWHg5cDVobkVVSEVtdUFuZ0RYRVdkUlk5UktSV0lQOU0tVWhQeXBNbERYTW5OcnI3cmQxeV9FOTZfLWN3d2RjTEQyS0FOelRybFU2NThSTHVZa3J4dm9tUXlCaUhpTFhrY2RyQ1NXbVdOTFBvRm9iVQ?oc=5",
@@ -33,6 +657,13 @@
    "kode": []
   },
   {
+   "judul": "Akankah Pyth bergerak lebih tinggi saat momentum bullish dan Stoch RSI yang oversold mendukung pembeli? - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONFNhNUpwclFNNkRLcDB6X3VXTGtTaW5aMXk0aTVZNHk2emEwRWRxQ1FzUDl2ZWxaNHJlMUg4UUZxT3FRcHdBZmx0dHVpU2VJOWFiTGR0QTkyVXI2aURZV3dNWUhiVHBFa3RYMk40X3pzZmpUZmN0enZBZUdXWFN1Mm10YTZiN0Z6WWdqY2xBYS0tTERfQVBYVm15RnVfRlVPYTdweFF3?oc=5",
+   "sumber": "Traders Union",
+   "waktu": "31-12 05:43",
+   "kode": []
+  },
+  {
    "judul": "Saham Publik 8 Emiten Dibeli Kembali Mulai Februari 2027 Setelah Aturan Free Float 15% Berlaku - JournalArta",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZGVNV0hRbzFDY2Z2c3BFVkZnYUZ0ODZWaWNrajNpdGxzWkg3Y3ZidE1PdG5iSlZScE1QcF9yUUlkUlVuM1BBMDVMVVNWajRtV0d2YVZHUXBjNjI0MTlvOHI5eUZJeTdIdWdXMHZFNjltMk9QUUNwaU9hWE1uZzZqbWg4TXAwUlpvaWwzN1Bsam1YNGpSWjBGNUNGbVVmbVg1YmplZVZyRXhhelBQZTdpWm5XSkpMNDF1U2RPQnhKaHRhdGRRLWI3Zjk3R1VINms?oc=5",
    "sumber": "JournalArta",
@@ -61,6 +692,20 @@
    "kode": []
   },
   {
+   "judul": "Akhir 2026, Hari Ini Bursa Saham Buka atau Libur? Cek Jadwal Resmi - kontan.co.id",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRU54NW5iNVRKQ1NJRFBtRDRXRS1HZl91VGhSSVdXM2F6akhOTWl6c1pjWEkyeGJnQ05ncDBocXlmeFF3ZTlzdi1OblVtSEROSHkySDA1TG1sTWNsMXJpLUdJdmdWN0JxanQxMURTbzloUEJLUUI4QzFOSkszZW4tM0tFQWRqUHI1Q180VktEQ1NaNFdZWXZtSDd5OVhBSlc0Q0HSAZoBQVVfeXFMT0tCZEhQaEZxRk43ZmJ2RElLVC1lVEJLX0ltcDBHZWJXR1ZCbkhCUUoyTU5RSkRHMXBBajNEblNRaTFuWnYtRlVuZmxZd0tlc3RsdzV1N3lCcTBfYVpTajhMUzBMX1ktV0NxdFEzcVFEVnBVbjFsMERpRVBNV1NMdE1vRWhrTmJjMDdETjhFZmxCbjdaQmdUc3d0UQ?oc=5",
+   "sumber": "kontan.co.id",
+   "waktu": "31-12 05:26",
+   "kode": []
+  },
+  {
+   "judul": "Pelanggar Bayar Rp 27,13 Miliar, 2.832 Investor Baru Terima Rp 1,43 Miliar - JournalArta",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVEZVUWFrdzVIUVRQTUNrZXJCYjFobUZ4ZDZsM0dMOTZJejRiS2NvM0FWNDkzWldtQV8zaXN2ZFBuZlVPbEtIN0o3UWRhVmNwWmJDdVQyT016dFhXYkNKejFDcjdndGpmTF9hV213Mm5zbFdsMnllOE9iVHcxSkV1ZkRyMG9kLXRybHhmNGtreWY5ek1EUHQzNjdTekYwcXNraEwzdDNsZnJiV3NUaE5SWE5R?oc=5",
+   "sumber": "JournalArta",
+   "waktu": "31-12 05:16",
+   "kode": []
+  },
+  {
    "judul": "Polisi: Kasus Manipulasi Saham Ganggu IHSG hingga Kepercayaan Investor - CNN Indonesia",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVmNXY3Z0QjZGcXpVNjNEMGFDZ29XZS1BbGJyR1hKalU0am9xSDhWS3pSWExrUUhtRUlzaGdYVGJiRFRydnVtSFJxTHZxbWs3Z2xwN0lLWVh6THlIRllXTGFEazI5ZlEtVmdnUjhuNTFKLTBsbTVkeDdaRnN6T04wYWNNczZ2anBJa3N5bGZvSnpwa3V2anVYMVAySXFFUUh0UjFwV2FUTjg2bjhCUUdnaElfekZSaUx0ekV3bUt6anBOakxDME9PcWVfQmYyd9IB0wFBVV95cUxPZHdFWXRnS0wtbDFUOEJUeHRRRTBIZ3BqdTVDZmhIZDdodzY0OVBJd1ZGTDN4QVRwSTFzZ3gzak9RTXVyNGw1M2RxZzFKX29nLUlZNWtxZUNCNFJVOUhlUklPc0FRTzN4dXl3SVJqWTROV2lGTnJDOVhqR0lFNG9fX3F5bXBmcWJDeEtoWnprdU5CazZIdjZiM3NsOExQTVJxTUhUTkRWRWZMWnVKV2Y0dnB0YkRtRVhZZXlUTWZ6VnlyUXFyQWlxNUFnVDhhRldIR2RF?oc=5",
    "sumber": "CNN Indonesia",
@@ -68,7 +713,7 @@
    "kode": []
   },
   {
-   "judul": "Ini 10 Saham Paling Merugi Sepanjang 2026, Ada yang Anjlok 98% - Bloomberg Technoz",
+   "judul": "Ini 10 Saham Paling Merugi Sepanjang 2026, Ada yang Anjlok 98% - Market - Bloomberg Technoz",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaW1OYjZtQ3VOQkRBVFM4eGV6Mm85MDJ5RU9EeV9pMVlyVmlLSVVKb19rWFVuN1Ric05IUXBkbnhJSC1OdGZzZnA2OXJHLXFVQ2d0bVpFM0lKMUMyeGhLaVVOT2w5aWdrbFZRcFNRemdsNHhQUy1vMDZTR3phYmRTci12cEpzaS1Qcm5QYmg2YVR2SVFMVnN1cWxFbElWcVAzRWtMVERNQTFRb0VENEJhWE5n?oc=5",
    "sumber": "Bloomberg Technoz",
    "waktu": "31-12 05:13",
@@ -82,10 +727,17 @@
    "kode": []
   },
   {
-   "judul": "Bareskrim Ungkap Kasus DSSA Berdampak ke IHSG hingga Sentimen Investor - Bisnis.com - Market",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOU2ExT1A2QWV2eTlRQTh2V3J2c2ZFUENsRnZqaEdiVjJvOUtoTEdxUnAzbHlzRHlOalo1WHZneDZLUmpubVNEQlpOVXBYZ2tzWVJnbW5DemQzc2tjRk5ocVdKNm1tY0VveXJyalFfNXRQTENVWUI0QV9LazBkVjFaSmdvd18wMVR1VWZDTk9VTTJHbXdJZ1UtZF9HUmZuU1YzUzlLTktNbnlYaGRqemdPQ2NWVnJpdUlEeWk2YQ?oc=5",
-   "sumber": "Bisnis.com - Market",
-   "waktu": "31-12 03:45",
+   "judul": "Prediksi dolar Selandia Baru terhadap dolar AS: Konsolidasi kemungkinan terjadi, dengan risiko penurunan lebih dominan - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUE4wRUFQaVk2WTNxNkUzajJ6dzkwVVRmM0RpOTdoNmJuNXJQNUNHM0Njd3pQeXM2MW9oUkhCbnRtVmlpaE5fT080dUY3SHlyYlpUaThtVWpwQ3JzU0RoQ3djcUd4QjA1WUpsUy1QbDVVTFVkaG9YVUhkTXJWUlJsdUhSWkptRTRCY1NYR2dEVnVMM2lDQllQdXhB?oc=5",
+   "sumber": "Traders Union",
+   "waktu": "31-12 03:55",
+   "kode": []
+  },
+  {
+   "judul": "DKNG turun lebih dari 3% karena RSI dan MACD memberikan sinyal momentum yang beragam - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNT2thWHhET1BfSDdudy1KQXVPdnVkbDdqV0RoeDJBLVhTV1BzamNKZ1RVQ1ZxZjZoUGgwU0M1Snd4ajBuYTl2NS0tWjVGc196ZnFjUnZXcHN2OGZiRG5xVjFQc0JRSk9yLS1sVnp5Sll6ZS1oZGpmVTc0ODB3Y3pxaHBfalR2Wk95RmhHUm1fbmVSVXNJLUMyT3FUWlk?oc=5",
+   "sumber": "Traders Union",
+   "waktu": "31-12 03:42",
    "kode": []
   },
   {
@@ -138,6 +790,13 @@
    "kode": []
   },
   {
+   "judul": "Akankah FIS terhindar dari kerugian yang lebih besar di tengah tekanan jual? - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc0FNdTdraThvN2R1V0d3NERsTVB4emU4RzVmcnBRV1RUOHdkbTNtS0M5cVFtbWg4VThBak5zaG0tX2psbS04aG5PWFBNcHkxMXpIV29lam9QRTNQMmEwN1hhR2JXLWJjSFdnc3ZJb0VQYldnb2ZFTm83blE2eGNrQzNJUDR2bmFoOUZRbWNoRDNOMlNMWFZmRE13?oc=5",
+   "sumber": "Traders Union",
+   "waktu": "31-12 02:01",
+   "kode": []
+  },
+  {
    "judul": "Apa yang menyebabkan saham Riot Platforms terkoreksi belakangan ini? - Traders Union",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdUEtMFl6Zkl4bVExZGt6aEFsM3dnMFIzcEdWNXFidE1KUlJUZGE2RWlMSkJEbU43bHVUVnJHMHhYR2VRdE85TEplSnpneXdfd2ZvSm5LOUpRd3pzc09hMko3c0RYSXE4RmNsd1BOVUZKNGVYZWhCdFhJZkxMWXl2Rk9EUEw3Q2RwSEJrVVMtR29JU0Q0Y3JHYjZn?oc=5",
    "sumber": "Traders Union",
@@ -187,6 +846,13 @@
    "kode": []
   },
   {
+   "judul": "OJK perkuat reformasi pasar modal dan pelindungan investor pada 2027 - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQM21kb3hQVG91QzVCMjRFblQtbUYwOUNHTVVoRmtMSHh6cTJCVWVHb1JUVTd5V2hKR09lZlMwdWhDOGpkTzl5bWxEbzdsZjIxYTdvZ3JNLThxamJQdTNXVWdMcDVudkFpX09CZEhQMFFVRG5wYTVoT3hzZ2Uya2ttZDM0MGFjUjZYRUM2WU1rdHFORlhOejNDTVZJMnRZNHRQdzJ6M1gwYkhkcGRFaXc?oc=5",
+   "sumber": "Traders Union",
+   "waktu": "30-12 23:19",
+   "kode": []
+  },
+  {
    "judul": "Rekomendasi Saham AS Hari Ini: AVGO, AMZN, dan CVX, Upside 6,45% - Ajaib",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbTcxaF9sLWRKZ3dnblRULWlqRXJtRlMtOWVyOGlkQnN4UGZHMVpaMHc1QmtGWmdmUmVWMlhWYS1rUlAxY1hFTDlpb1hlMmRsTThlWDNlajF2NnpSd2VKZzk1TDNRZU9pRGVOWG54bE1paFNyUGJGWDZDdzRqNlh0dU9tRjU2TXdpSVFnRDFaTkR3ai1Gcnc?oc=5",
    "sumber": "Ajaib",
@@ -194,10 +860,24 @@
    "kode": []
   },
   {
+   "judul": "Prakiraan Saham Apple: Koreksi Membuat Support $336 Terpantau - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaW01WVRxVUFHc1dZOFBtYkhsbjdHODJndzZIb1BnV0hUdFQ4VndFbmstMzM0OEhUbHJTVjZwYTFZcGRRMElHTWNYWXRZTFlHejFOa0hUVHBqelVwNW50Z09sbEg2c1hyNmYzNWpzYzdvQXg1QXVrcVRFRW5kMDFWMjBvVllHVDlQVmtUOVA5NVlJaW9XcEE?oc=5",
+   "sumber": "Traders Union",
+   "waktu": "30-12 23:15",
+   "kode": []
+  },
+  {
    "judul": "Cermati Saham Net Sell Terbesar Asing pada Hari Terakhir Perdagangan 2026 - kontan.co.id",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMjl3R1d6Y1JfeGFfZGEzSmI1UmJ5aExVckZESVpYUnhSLUVzYVFVRG5QNnB1TXNtYTJjbGQzTk5rNUVVNHhkUjdGUF9UQTZvamQxMkhIVF82SGRKbUlNejloMHpSM2ZGa1NXYXA0UEtMOTR4eHluUzRmalFPMDdBc003REFLU3UyOFJvV21SRnhqb0w5a0t2NS01djBHS3JwWkQteHBXTlp5Q250c2fSAaYBQVVfeXFMTy1ZQV9JVlN2Vk9Qa3kzWnpCdnhGdVV6V3NXNlFJSnppZ1d0RDEycnltMVlmS1NLMW1pTkNrNUk5OTM5ZFM1M0pGVHNjakFsYVVjOFI1U0ZOcGFMVG1BbTN3NVFmazIyb09icWFrcHZnVXBjLWRyOHVrLXJTVFMxSktxVm1HYlk3aUpRN3lzc0dsLW9XRmhtOTc1X0VFTFFVTTl0UWJ6UQ?oc=5",
    "sumber": "kontan.co.id",
    "waktu": "30-12 23:00",
+   "kode": []
+  },
+  {
+   "judul": "Dana IPO Tembus Rp2,57 Triliun, Empat Perusahaan Masih Antre Masuk Bursa - Pasardana",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWEpfM0pmeXFFT1NzWjZBdFItWnFPSXcxVVhsWGFOQkZGMFQ3TlpIUmNUa2dQM2pSWXp5VDc0QTNhQW5wZEZvMXBqQ3NtN19ZNFE4NXFvWUhITFVPUVNYeVoxSlkyQUw2N1JCeFI1ODJoa1R0bC16VXN0MThaTzJwNXk5WTdLZm5XZDctMEphM2lQX05aWlppNWFSYVZxYjBYNUVQNlhJQnVKZkpV?oc=5",
+   "sumber": "Pasardana",
+   "waktu": "30-12 22:59",
    "kode": []
   },
   {
@@ -225,6 +905,13 @@
    ]
   },
   {
+   "judul": "Analisis teknikal saham Tesla: Konsolidasi di dekat resistance $389,6 menandakan momentum yang lemah - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZm1JTkdoVUZfS0tUNEJ0ZE9jYnNWTUxVMkxVRkducWFtdEs2eVJkUHhneDkydGZTWFRfMk41UTEtN3JnYVNSMHJOVE1pT25uZ2RzVklNTm1yXzRzLU54a0FmSlZFLWMwRm40R3lUcFNwV0RPYnQwOXU2S01TTV9hdlZPTWYtMjhTQlVPV0ZyVFBPTTY4?oc=5",
+   "sumber": "Traders Union",
+   "waktu": "30-12 22:35",
+   "kode": []
+  },
+  {
    "judul": "IHSG Anjlok 41% di 2026, BEI Genjot Reformasi Pasar Modal Jelang 2027 - Pasardana",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRERmLWRqb1Q4OHVSNWxaOVhzenJOWU9xbzVVZFFJSmJ3d1hMaDlpVkNXclRjNGNrdmhSY1RCUTZjVVdFcHV2NFQwY2M4bFlESWxLVmsxWWRZYlBiM3hpX0YwcTVobVpYWlRadkxVN25xTnhKbHlreGs3WnVaMTdiUVBSMWpCREhYT0puXzNDcTM3OWFkcXlGQzBjaTM5YkJUVXlnSW84dw?oc=5",
    "sumber": "Pasardana",
@@ -239,6 +926,20 @@
    "kode": []
   },
   {
+   "judul": "Spread CoreWeave telah menyempit cukup signifikan dan terus turun, menurut Ryan Detrick - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQM2lIX1VYSmFKQjRqRnEtQnk3WnVnNWZQdTlaaWl1ZWcyQlM2bEFOT1dlSGhNUnVsQXY2MnU3X1NpbGxWclVZQU5IbUV1NEhqSHZGY0E1OVFabWp1Snc2Z0o4SU1sbmluMGsteDVHSkxDb2JJWTNkNnlMak15eDZkVWlqZmY4ZnFJMlByeg?oc=5",
+   "sumber": "Traders Union",
+   "waktu": "30-12 22:25",
+   "kode": []
+  },
+  {
+   "judul": "Mengapa saham SentinelOne melonjak hari ini? - Investing.com Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWGY3eXFCdHREUTBLQmlqX3JIdk5Nc05jRGkwbG1oUXNkRkY3YVBNNFl5Y3gyQ091b0NDZUNTQ0swS0FKMWRWQl9fVk4tWUQyQVB6TjdGVFVyQXhyeFZyNDMtQjFkcEUwWlFucXhYTVF3YjllQTJPa2J3OW9PSFR6SHd4Yk1iVTViVTE1RTJWN3JpM3R2UURxNWpFV1E5TEpMVTkzTHhDYw?oc=5",
+   "sumber": "Investing.com Indonesia",
+   "waktu": "30-12 22:22",
+   "kode": []
+  },
+  {
    "judul": "Mengapa saham Rubrik melonjak hari ini? - Investing.com Indonesia",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWlcwcS16YzdvdmctZThOTU9tMnlOWFEtVVB3NEJhSjUwRUdIdGJxN214TlZuVGVieU9UVlFqcnk4NTdEeUJLNVVrcEdFUF9GRlN6VW5wOGVpSDMyU0pmTkFyWFRRRG9IYUtmcTFKeVRka1NNb1kxcnlyaGZTWlItOENCelk4WEkzdExNV1R4T3JJMWxpdk5oVlFIVk1uSWcx?oc=5",
    "sumber": "Investing.com Indonesia",
@@ -246,8 +947,8 @@
    "kode": []
   },
   {
-   "judul": "Mengapa saham SentinelOne melonjak hari ini? - Investing.com Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWGY3eXFCdHREUTBLQmlqX3JIdk5Nc05jRGkwbG1oUXNkRkY3YVBNNFl5Y3gyQ091b0NDZUNTQ0swS0FKMWRWQl9fVk4tWUQyQVB6TjdGVFVyQXhyeFZyNDMtQjFkcEUwWlFucXhYTVF3YjllQTJPa2J3OW9PSFR6SHd4Yk1iVTViVTE1RTJWN3JpM3R2UURxNWpFV1E5TEpMVTkzTHhDYw?oc=5",
+   "judul": "Mengapa saham Akamai Technologies melonjak hari ini? - Investing.com Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYWkwdGxWbG9kNWtKMVU5eFVkc0tMdGRfazVDSjZnNENUQ2xsbUp1T3NubFFlRXFOeng4Wnc5RF8wcERzUDBlQUJwOW0xRkw2azQzVE1laERCU0xZMGFLM2FoVGZpNWp5T3pTNkt1YU5iMHpwd2ZKbFgyZHNiM1gzbTNmMHN4UmZnOTcyOC1EZkx6TE1ZSjJidTNyVWpDUU1VSmE3a1R6c09ZenFHSUFFTDFn?oc=5",
    "sumber": "Investing.com Indonesia",
    "waktu": "30-12 22:22",
    "kode": []
@@ -334,17 +1035,19 @@
    "kode": []
   },
   {
+   "judul": "Beli bersih asing di BEI naik menjadi Rp929,75 miliar pada 30 Desember, dengan BBCA memimpin. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOb2FiM1I0dXV0MjVxLVZOYkRBQ0NTNEdLU1NEMUZISFM1N3NQNWZDVmtCamxlWHo2OEs4OHVMbE5VenBhYldfQVJSNHF6Sy01eDZzamZkcFFRcFkxRUFnZktmSlBjbFVwTG1pelpsX1AyaktzQXQ2THIzRnowY25oTWM1LWk1VG8?oc=5",
+   "sumber": "Pluang",
+   "waktu": "30-12 21:30",
+   "kode": [
+    "BBCA"
+   ]
+  },
+  {
    "judul": "Saham Microsoft tertahan di bawah resistance saat konsolidasi berlanjut: analisis mingguan - Traders Union",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWVBNS0phaE5PRlhLeWliSlFiYXg2ZUhMM0hCNkM0NElGUk5uRXdtNGx2MHBGYm9tSGdyZ2Q3WDN3TVYtMkJlUzA5Y2tlMjhyN3hoZjhqaTBIZUlRU1Bia1IxR2RoLVB5N1A1Q1NxZnpqMGl1eWFpTkFhc1hFY3BpT0dZTlFxbFAtZFFZcWRwTW5ubGhBZS1V?oc=5",
    "sumber": "Traders Union",
    "waktu": "30-12 21:24",
-   "kode": []
-  },
-  {
-   "judul": "Polri Ungkap Kasus Goreng Saham DSSA Berdampak ke IHSG hingga Kepercayaan Investor - iNews.ID",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeGRMRUY4VnFULVFHRld4WEQ4akZpRUhfdUlPVlkyUEV5WUVKZV9kNVBncmdmeHVXcjJXR0JLWDRqYUdFcC11T3ZDVWl0VzZVSTRrZjBseGo3aUo4eGZ2aUVVUEpScU5kdGNNQ2VMWThqa3ZnWDE3NXBDRnJ2WjNMRVVXa3V1eGkwTXdGWjlkUFR1cGFKd01KLVE1clF1QmNTUkpYUkZlNk0zdzZpX0d6aG5ESkdNX0FX0gG-AUFVX3lxTE1jSnFLSHBTcmhrSVB2ZHBIdWNnUHFvdEZ5NGI4bVYwM295Zm84YWpENXBSSUFIRGp4aEVOajdwa3Jpd0pNZjMzYkNEenBXeHR1WVlSQmZwa3psM0k5bkpUQmxlWW9IaDNiWUZoeHFnNHNSYUg4MkJGcGNJOEQwWHhHaXVtaThpNEJuYi1YSk9Fa3ltZUhXM2llTW5DOXZrdkQwZmxTbUVGOUVjeUFRMUZwd3hzVkxhdWc2QmdxWmc?oc=5",
-   "sumber": "iNews.ID",
-   "waktu": "30-12 21:21",
    "kode": []
   },
   {
@@ -381,731 +1084,41 @@
    "sumber": "BeritaSatu.com",
    "waktu": "30-12 20:50",
    "kode": []
-  },
-  {
-   "judul": "Mohamed A. El-Erian: Risalah Fed dirilis hari ini setelah kenaikan suku bunga dengan suara bulat - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOS0F3al96T0xYWEx5cnpVN2VCNlc3N2k5eDM3a0hNZGRob1JWN1l3Q3RuY3U2V1NzYTNfY1Y5OWtuSWpqaDlxbk9LSE5PbU1FSS0xamdPd2NjdFB2WjFRUVMtQjF4dEdGajg0ejItR0hHbDJTWHRuZi13cTdrNnU4Q2lodXhROVhkbEZzc0dhemU?oc=5",
-   "sumber": "Traders Union",
-   "waktu": "30-12 20:42",
-   "kode": []
-  },
-  {
-   "judul": "Keuntungan Goreng Saham DSSA Rp 10,6 T Bisa Balik ke Investor? OJK Bilang Gini - detikFinance",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWWRkWUVTQ1BxQzk4UzlINndBd0ZwT1piR0hFNHdIWEc3MjZ0b0NLdURPcDlCSGY2QXpRRUZkRjBjNFlsdEEzWHJEYUdoeHhoQmJBMVN5T1BpSFduOU5jR2JtQ05yb0dvWXI4enNzcHRoNnJYSUM3RzRzbDlSdDVsZ3Uzd0ZBWmM2S1VpU19pZmZIVTVwYlRVMFNyUzhQY0tQRnlOcEhCRTRWVFRLR095NlB4OFZQeTRMWHRkVE9FMlN1TGVqWE8zZNIBzgFBVV95cUxQVHRha0I5ak9MYU4zOEFTQzAzZkNMblpkRHE5UDU2TWdwQU5VRE5ZZUV3TmR1eXBZaDNqZWR0bG1CVGYtOGx1bjRKdFplSGZQNGlVaWpNcmxMQk9lQnEyLTZvSHlhQ3JvUVliM2xGZHhqUkVHS2xhTFZFcTRJMUZiYnBVR2hoanNxNlRqai1VcUxBSHE0a0hkcFczMkE3MFZKcFVCQVhCWjhTMWQ0cHhHRklJdjRhX01YTW1Tck5QUWh0eF93M0JYYTJKOG9ZZw?oc=5",
-   "sumber": "detikFinance",
-   "waktu": "30-12 20:30",
-   "kode": []
-  },
-  {
-   "judul": "IHSG Diprediksi Bergerak di Rentang 4.800-5.900 pada 2027, Ini Faktor Penentunya - Kompas.com",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNTdBT0pjTW5lckdiMHpka2JuZ0dHaHdOeGpsb25oYk40aGZtNGxlVmxVc0hXdnJwTllLdDFiT3JsQ0tRbnhEeDBNMU4wSzFlRmVTSVJmekM3bFd1NVA2M0wyWkJxN0NadUg3ZkZsWjBRSDJ0UnZxQ1doLWdqS3FDcDNjSzI1M1AwVGVJN0ZHTnhRU1I0RGpEenowei1KZFNRRDVFWi05anJXblhNQzBDcVBfYkNnc0JWSjRieDNVWkducW5jZC02bkR1dzE3UnBsbEx3U1BValVjXzRtWnNjQmtTR1E1dw?oc=5",
-   "sumber": "Kompas.com",
-   "waktu": "30-12 20:27",
-   "kode": []
-  },
-  {
-   "judul": "IHSG Ditutup Menguat di Penghujung Tahun - Kompas.id",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ZeHZraVNXRS03T0lpN0sxOVlBU2RlSHUxQjhCaktZTVhkbER5YnViRnZEMVJybWUzdUp1VGVIcG1KSjJrcEc1U2puOVI2dFpCT1Jzdl80ZlZfUmFxUVVrOHVMTHpSY3NzMzYwWU9fU1IzbThYdmkxNQ?oc=5",
-   "sumber": "Kompas.id",
-   "waktu": "30-12 20:08",
-   "kode": []
-  },
-  {
-   "judul": "Investor Asing Catat Net Sell Rp105 Triliun di BEI Sepanjang 2026 - gadget.qoo10.co.id",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcHRJZTRYZTdfQmZXcWo4cXlGblE2Z19EdVFTd3lsb1U0clRtZERvR1RrOFVWTWxLcDB3V21RMzJMSl9BZDlheVVpdGRsbV9DMW5OSS1qUEdKM1BjbmVmelpOZzFxM1dqZUF4eXFLUjk3bE8zWnVMRl9YQWdwV2l6aEkwWWs0aENx?oc=5",
-   "sumber": "gadget.qoo10.co.id",
-   "waktu": "30-12 20:06",
-   "kode": []
-  },
-  {
-   "judul": "IHSG Hari Ini Menghijau, Saham Properti dan Energi Jadi Penopang di Akhir Tahun - Koran Jakarta",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONlRrQXBKbXJQYjc0b2JnWk5zNEdvY21XVXAyUGtsU3B4eGhmbnNFODVreDFnQmRSdnB1b1hqa2VFanJ0cW1jOGRyYVBkRXoyUWxMTkIzQVIyYzVLRUJycjVCZ0tWRG5scFJnVFVWcUJUbGdlRlRCRENVQS01dThBeFJhcWhSOVVDLVBHS2dyMFRqdkdDcTRJWlE5SGxqRGRCbjlrSTBLOERHdWVUeDNPUjBERjhpQdIBuwFBVV95cUxQM1JubGRUMGVFN05weHdJU3lMSzhWaDVsZVBCUGZpamQ2MDI0M2lTVXA5TWxtXzRaQVFkZEJLbnZ2UUxCMXJaWHdJTHotb2lnMjBjR0RPZG51c0hWYXVENkNGcGdjZnlyUDBIZGJRMGFhcllEQ0p2cm1xdW9uU1VkVnpIdHRzbFJqczRpWV8tWk5TU2twbFJiVWpsOWhtbDd6WWdQUWRxMFhUSWkyQUwxX1NsZjlCazBfeHpJ?oc=5",
-   "sumber": "Koran Jakarta",
-   "waktu": "30-12 20:05",
-   "kode": []
-  },
-  {
-   "judul": "Dana Asing Berpotensi Lanjut Keluar dari Pasar Saham di 2027 - kontan.co.id",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOX1MwQ2d6N0pMbU5YU3kxTkhCenNrREllQi1IM3RZV1VwVkZuRU81c05sTUZRcW1pckU2RGM5blBiNWl0RFk0OWExd3VZeml0ZDhXaFJUdzJvdjJXYzhqR0FRdXVVRVV4djdjZGprWWZGVzRQOGV4M01ZZ0Z5clAta3JZdjN1RDhBWEswTE5oWm84Y2Z5bjVsUFN0bVfSAZQBQVVfeXFMT3JpaGdUNmJGM2ZUdmhlcFVTVzNhVGJsZ0RHLWtPUWY3WkNYeUcxZF9FVkVtLTgyV0VtLWNSWi00ZktRS3dxNmZQbDFlaWVTejlxbW44ZktDMS1HLXE1c1ZYN0xCV1lhT2VEd1BHWGE0NlpockJicXdBcGplSnM5b2tGaVlhaDh3WXFIRDFmZjB1bEpMMA?oc=5",
-   "sumber": "kontan.co.id",
-   "waktu": "30-12 19:58",
-   "kode": []
-  },
-  {
-   "judul": "Bareskrim: Manipulasi Saham PT DSSA Berdampak ke IHSG - kumparan.com - Kumparan.com",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNE1faDkxYWlIWnlRVG4wVjdoY2J2MDB4b2Rranc5anVBTFNxQ2ZPVEpNX1Jzd3RrRnZpMlg2Nm9CY1cteDBUbXViSm9RTTdVeUE2aFN1VUNUd0FvZHZDcW5aMHJGSHJOWjRsYzlwc2hxU19PMl9LNWVJWmZFd3BzeGRIcnVaUmJJNHN4SG91bEZMX01fWF9rUXV4b1NsT1nSAacBQVVfeXFMTXg1dVJtYnRuX2hrTEZRMXpIZ3VNRzlqNGoyWEhNajBhLTRNam01ekUwZDh3dWRzdHlkRzItWFpBcG95WFZ4MXhCdGctNjE0RUlPUGluRWh0ZG5YQ1dNN196ZjRNaXAxY1dIQkphZ01rS2V4RC1BYVdFRU9XRjBpOVJhZFFlcUYxeXI2c190dUpjUll4cXpWd2laV09FaW9KQmc4d3o4Zlk?oc=5",
-   "sumber": "Kumparan.com",
-   "waktu": "30-12 19:58",
-   "kode": []
-  },
-  {
-   "judul": "IHSG Menguat 0,6%, Tekanan Jual Asing Turun Jadi Rp103,94 T di Akhir Tahun 2026 - SWA.co.id",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVXRYeHd4UndIWnJ0V01LVS14bXhQRGl4ck1nREp0MmswTlk0UjBCQkF0bm1KSnozcGIycG4tTVFxX252U1lieUczUGY1NEtWVUh1MGhac0FxRl9FamFsNVdrZVpoM25oSWFVTWFpbWRqdWxiSXRneFVJa3FNRmx5Q0QwaU5GMVFTZHdMRzI3dDhwX0huQzF5WUdDbF9vb280TWozanF6OEk?oc=5",
-   "sumber": "SWA.co.id",
-   "waktu": "30-12 19:55",
-   "kode": []
-  },
-  {
-   "judul": "IHSG Menguat 0,6%, Jual Bersih Asing Sepanjang 2026 Menyusut Jadi Rp103,94 Triliun - SWA.co.id",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdUVpa1NPdFZXbnhFNjFnUnA3TXZuaC04bi0tV2ZnNENybzhnZ0ZhUk5qcmttLXBtem1aaTNoSE9nQnlpcGY4VTh0dENBZWpOQlJ1MXdzMDJLdnh1NUVkcFJLR3FxYVZZNnhUdlIxWHZEeDlRZ1J0bUJfLWdQUy1SZ0k0TFk3ZmZkZVpORXdNbFBnSDlMVE9jbjlCOWM0RkFIcDVuYk5MVERIcjhp?oc=5",
-   "sumber": "SWA.co.id",
-   "waktu": "30-12 19:55",
-   "kode": []
-  },
-  {
-   "judul": "Prajogo Pangestu Beli 12,98 Miliar Saham TPIA Senilai Rp16,64 Triliun - SWA.co.id",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYTNpTkkwZWJyWllIYnpFelNnb0lOb01jNndQVzZ1cllqTWstVjFYMWxvaVhMSFZOWFlvUEJYSWVGYVRiQm12RTR5ZmEzVVNYV2lGNDlNaVgwNUxjWThxM2xyNHpNd3dPeVl2Yi1PM0JoLWw4VE1UMS05ZkVlYkU1b05QMXFlX3FvQ0kwZjk5eDByUkN5VHdyV1FhMkdlUQ?oc=5",
-   "sumber": "SWA.co.id",
-   "waktu": "30-12 19:50",
-   "kode": [
-    "TPIA"
-   ]
-  },
-  {
-   "judul": "BEI Perketat Aturan Free Float 2027, Transparansi Saham Emiten Diawasi - Akurat.co",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVDdSdjlOcTFyYnoyME9FeW02WklBWWE5NlpuTHdRb1hzRkVTTnJHR3hGT2tNTUl3cXliN1laTm9jcjZiYTFyeE9aMnZVUGN3dnRkSXlaTXJGUlpGVHRXZTRXdThOVFN3WEpweU56OVVZVmV5UTdGVnpfVUF4SWVxTTZlUW5NWlNXZlBjRTNhUVBJTE55Sml4bmZIdmJLQUl4UU15Q25n?oc=5",
-   "sumber": "Akurat.co",
-   "waktu": "30-12 19:50",
-   "kode": []
-  },
-  {
-   "judul": "🫴 IHSG Recap 2026: MSCI Turbulance and Oil Crisis - Stockbit Snips",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZmJ1cjBUcXBMWXVWZW9GMGFETGJQb0JhTDF5cFJSWVZnYnZLU0w2b2ZpNEZISXJxWHFOcWVJVkVoa0NxNXVQeGRlNW5KMDhFa2RneXNjM2pGZzJXQWlMSGdScXZpQmxvUFZfXzgyS05lNXVsR1FpdDlEQmIweVZ2VlhMWnRkdXpLaXFOak5oWHQ0Zw?oc=5",
-   "sumber": "Stockbit Snips",
-   "waktu": "30-12 19:31",
-   "kode": []
-  },
-  {
-   "judul": "IHSG Ditutup Menguat di Level 5.151 pada Hari Terakhir 2026 - Tempo.co",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOR1FRaDZva1BvZ0NMeXN1ZE5CZ0lEUnVqLWtpUkoyclYwVTg5RngwTEZuQmlRNE56dy1ORkI5YVJ4WTdVenBlVkZVM3JROEZWQ2xIQ1NrbXRwNFZxU2ppVUJPNU9sTGxkSzhfcllRdWdCSDFqd3FXcGFxeFA1bUNGa20tbDIwemtxUVJSeDFxUDhRUG0tMEVUY3lQY1o?oc=5",
-   "sumber": "Tempo.co",
-   "waktu": "30-12 19:26",
-   "kode": []
-  },
-  {
-   "judul": "IHSG 2026 Turun Tajam 40,78%, Asing \"Kabur\" Rp104,93 Triliun - Validnews.id",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQd3lzT1NxSldMVkRURVhGamF1ay16WllkNGczRExJUWpFem9EVTZJZmpIeGxWek5naF8yZXUya3Z5MjZGclRoX2l3UVpSc2pCN18xVHJVOUsycFNsTTN2RTZ0US1CQUVQd1ozYTNhR0JLLTN1R1REOXFuTGhteEFnN2hNb2dibHJqUzBvVzhWTFZ4MGx0OUVNTjVlWnhCNDJfYU84QW9RUQ?oc=5",
-   "sumber": "Validnews.id",
-   "waktu": "30-12 19:20",
-   "kode": []
-  },
-  {
-   "judul": "OJK Klarifikasi Isu Prabowo akan Hadiri Pembukaan Perdagangan BEI 2027 - Emitennews.com",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdGxmZHdXcTJQNGxPWm5qWlZUeDQwbXAwbTJxNDBHR3JHV3RFUHR4Ulg5MFhPOUZGWUlZSVpyTnhSVEVhVzI3M0xTOWxmSV9vUmdlUTRtNHVON2lDOWhMN3c1cVJYMDZTX3NVS2RtTUktd3FrdzNTRUVBeHhxNlRac0JmY2lNX1JjYzk3UGg1THBhWmZtcWpxLTE4aGZ5UQ?oc=5",
-   "sumber": "Emitennews.com",
-   "waktu": "30-12 19:20",
-   "kode": []
-  },
-  {
-   "judul": "Menerka Arah Pasar Saham di Tahun 2027, Skenario IHSG dan Saran untuk Investor - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE94UGVUU1JNNG1QZ3JCOGlSQjJIN1VDMTFXNno3cGs3ek5yclo5bm5iTmpHOVVodEw3aDdVaEhHQWl3YzNFbWUyTXdIVXlzWHo4RV9VNW9Gdm1GeU5BVTR0a25sVzdCdw?oc=5",
-   "sumber": "TradingView",
-   "waktu": "30-12 19:14",
-   "kode": []
-  },
-  {
-   "judul": "Menerka Arah Pasar Saham di Tahun 2027, Skenario IHSG dan Saran untuk Investor - kontan.co.id",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUXpMV3podFd0dTVyUVh4ckVOWkVZNlR0N3hpM0VZT1JKc1pReE4zLTV0ZEZqR3ZYeVphWFI4X2pXR3VPcjJwWU94akZadW83TzlRN2NMWDliejAtNmJEMmhOdEVaZzIyVmtKWXVuZng3TmFxcVhON3RlaXJ1OEZsYVZJS0REeU5PX1JnUG9RN0xHXy1sWm53Y1VjVFFfcmtvTHMyWEl2a3l1bXc0N3ZCOVYtMNIBqwFBVV95cUxQTW5kcU5oMjBOVHM3U2tGd0xvQzlGZDNfdEZtanhXcTZRT2c2Z1VNQ1Y4THJxVXhEc3BtYTNWUzVlN1l3RVVHTHMtQ1VHVjU4X2ZGUmNvdExtaG5yNDM4amNXRlpta2E5N2MxOHlpTXpKenQwNkNpVE1laVdVR2N0czVxRlY5UUh5UGkwbm5YRGVDTmZmZ21yaUR3dnlza3RzTUZwWVZacW9xQjA?oc=5",
-   "sumber": "kontan.co.id",
-   "waktu": "30-12 19:14",
-   "kode": []
-  },
-  {
-   "judul": "IHSG Ambruk 40,42% Tahun 2026, Ditutup 5.151 pada Perdagangan Terakhir, Rabu (30/12) - Pusat Data Kontan",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNU2FnamZOdW1oekNQdXl1OVZlVVdHN2JUTnBwY2M0QUhBX1JRaVVzZjlXRXBSTnFpeTNOcFo1SkpYa3FhWl8ybTJoNmMxUnA1VUp4V2ozMjY2S1VIWl9DSEhnXzIwV2hzLUhXdTVRTEV3X2NOYVdHTXhHYVl2cDJuRGhQTkZNRmhMMWdEaTdCbUtOZE90STY4LWVON3kyQmVwLW1HTmdyM0pyRHRfMWw0UXFB?oc=5",
-   "sumber": "Pusat Data Kontan",
-   "waktu": "30-12 19:08",
-   "kode": []
-  },
-  {
-   "judul": "Bareskrim Sebut Goreng Saham DSSA Berdampak Besar terhadap IHSG dan Rusak Kepercayaan Investor - InvestorTrust",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONWZyOW5rSlNDdTJlaDJCN3l4cHZWSlhGQ0hLdXFIcHd6Z2FPRjRHNGFBWXlRcU9jdUlNT1hvOHhhTElEZFpBa3c2WDE5X3haQlpLaDZscXBoLVBLemJGRVE1Z2xVODB3Q013dC1FaGJuLXIzMVN1SHhoNnFnV211a1dKYkFvS3VJZTMyRDViVHQtVjRzc01XZFVTcklBdDN3dUdHUnpqQWNCcENETnE5YnJkMnFQbi14UmVXMWx4b0Vlc1JPWmo1RXNRcFdnWlIx?oc=5",
-   "sumber": "InvestorTrust",
-   "waktu": "30-12 19:02",
-   "kode": []
-  },
-  {
-   "judul": "Menilik Prospek Kinerja Emiten BUMN pada Tahun 2027 - kontan.co.id",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTXpIN3ZDa2hmekdXdDA4amtNWkhkYzRILVR4RFc0WjFoLVRMSG9UdHNUQi1OSWtReDVSNEMzeW45NlJ2MWtrSUlLOUFuSnVnYVZnWmFfTFdLMDhnR3NISlF2RkZqUEJMemxGYkh1eVE5bUFwM1F5aGtUNVk3M3ZCVG9kSktyLV8wNTdOVTRpa27SAYgBQVVfeXFMTk51a1hOZTc3Zkh2NTlySmNtbjJZdWwyZUtWSlBneFFkaFNVV09VOVBCaExwclhKbUVHaTAwQVU4bTlKeGtUZWFhdFFGcExCX1dLNVFVamh6bUc0WWc1V0U0NEQwM0ttMFVUU0lWS1N4TjV1anRwUUFmUU9uWXE4cHdTeFZ3cm1ibQ?oc=5",
-   "sumber": "kontan.co.id",
-   "waktu": "30-12 19:01",
-   "kode": []
-  },
-  {
-   "judul": "IHSG Berakhir di Zona Hijau, Net Sell Asing Rp104,93 Triliun - Bisnis.com - Foto",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNN1d0dmFVajVMdWFhMjluUGNyeUx2cERFX2piRGZnTF9jRTdXSmMyU3BVbkZGZjhqRFpDSVo1Nm9sYWNjQWdzRFdXT2NsZmwzVnBNdWVEWWFoUGJFUTlwSUdsZ1pDc3R6X2t2VXVvVU80dHVlLXRxaFNVbS1DejFHT0g3U05XaEtfaE9WTVU4R3htSnVfVWUzZVRSZ1hfMzIyQ2tLUS1wOA?oc=5",
-   "sumber": "Bisnis.com - Foto",
-   "waktu": "30-12 19:00",
-   "kode": []
-  },
-  {
-   "judul": "IHSG Ditutup di 5.151 di Akhir 2026, Ini Penggeraknya - kontan.co.id",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQX1FLLUsxZzdFbHZ6emZjXzc0X3hUb3JOeU5fRTcyZXNhcEJsQTNxcVVaR1JlV2x5dXJkLXlUNHNMcW5lTkticXpfWXpFV1hmTVN0X0NQWlZFVksxaVpnaUhQQVJQbW9EdTdEY0NyOWFnbTUzT2hkd05hR1ZkZUlTSW0wS3l1emdPaTVqangwLULSAYgBQVVfeXFMTlJFZ3FGb0o1ci1vcjV6czdVRW4tVDQyS0Zzc3prRS1uX2hMdzRzYnUwX1RodkpRT09MRWIybFg2MXg5SmwxendyVnBqWDJKQTFsLWlXRHUzMXozUF9CRkg5aTVhSDEtZkFBdXpZbjdQa0VhRG0xR2xrNldUQ01hVjdGVmxyaVVSVg?oc=5",
-   "sumber": "kontan.co.id",
-   "waktu": "30-12 18:56",
-   "kode": []
-  },
-  {
-   "judul": "IHSG Ditutup di 5.151 di Akhir 2026, Ini Penggeraknya - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE90U0ZjYzhid192V0I3c1dvQlVMRkpyNnZoQ2VhZUc3a1pEdFlSZHFJZU0wMzVqWE1OVVM2a2I4MFdQVkFZWEZwVnlyTWRpWHZkM00wa1pYcUVzVlZiR3lZVW0tZGhnUQ?oc=5",
-   "sumber": "TradingView",
-   "waktu": "30-12 18:56",
-   "kode": []
-  },
-  {
-   "judul": "Sambut Perdagangan Perdana 2027, Simak Rekomendasi ADMR, BRPT dan ISAT Senin (4/1) - kontan.co.id",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNenpPLUEycXNWdEM3LVJjcW01Y2xxZXVCYmpyamJzZGhabW15bGd6SXU3NXk3eEtUc2M4aVZWLTd3aUVyOHZOQjVoMU8tdUMzV0Z0YTNaZXpVaTNfTDhpS2dpaFlKaXhlcnBHcUc4S0lhWUNZb2FCbldxT0NNZjBPYVRxWXFFU0daZWpLT24xSjh2SmxocGtJMTJwdDJEb3Z6LUdZdGd5SmJSZE5vdm1kQ2NCa9IBqwFBVV95cUxOamZxTUdWWG9meWs0Vm5fbm5nMGRFb2w1MEI4YVRJOGJNcjBIT0NLQ2NaSzAtRjZxclJnN01mbVpERW9CZ2pZa0JBNll3Nm13cURZMUlVWGM0VWJodkJONGZDLWhSMUZUelNzblhINVJVckNiRVNXZUN0OXJQeHRNMUxrWHFvVG5NYzhmdG81OFJ0VVdOSjRYSnV1X2dYMEtWbU1MYUE3S09ocWM?oc=5",
-   "sumber": "kontan.co.id",
-   "waktu": "30-12 18:53",
-   "kode": [
-    "ADMR",
-    "BRPT",
-    "ISAT"
-   ]
-  },
-  {
-   "judul": "Bareskrim Sebut Manipulasi Saham DSSA Guncang IHSG - Koma.id",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11aHZPSUNPaHNBbFg5dGFJX29EckFBMmpYU2M2MWJJVnlaTFp5NkVBTl9lMzFOUzZDX1RuV09MUWtXTFQtTTd1X2xKNmJPZVBNZnJPalR0WURaRy1TTjNyeER2VU5RRV9mVzVKWm90QXlYNmhFNnc?oc=5",
-   "sumber": "Koma.id",
-   "waktu": "30-12 18:46",
-   "kode": []
-  },
-  {
-   "judul": "BBCA, BMRI, hingga ANTM, Deretan Pemicu IHSG Naik 0,61% - Bloomberg Technoz",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNHEwSzRGRllEQ1ZJWl9FVDRxeDA0bFRFTVY3NWJoUnlnbWRNVlZURUdmTW5nVGdhc0JmSmlSbFJtVWU0VnlFak9YbHNLTXhXN0FQQWFuMzM0NThHckdhWHg3MEdVb0tyUW9qZzVnbk50VElTeF9RNlRYYTV5bnU5OGVEam5TOUVqTWdWRm9EM3hEdkMzNHVsWVFmLWtPem5rOW10N2Fn?oc=5",
-   "sumber": "Bloomberg Technoz",
-   "waktu": "30-12 18:45",
-   "kode": [
-    "ANTM",
-    "BBCA",
-    "BMRI"
-   ]
-  },
-  {
-   "judul": "Tutup Tahun 2026, IHSG Menguat ke Level 5.151 - Media Asuransi News",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdEVURGdJNG1uLW85d1dEU2RtalJfd1NkQ3JFUXdCMTZUYnVrczlpTl9uOUNMQWg0RUtKUHU2YmhtNkV3Z3VaNG9UZWlHZEU1cDl6R1hlWTdWY1F5N0laRGFyREhYSHJyeHVJaFlKV1hRa05vQlFoZWt6UTI5NFhhaU41MXp2Q3g3WFcyNk1WSkh6a1BlUXc?oc=5",
-   "sumber": "Media Asuransi News",
-   "waktu": "30-12 18:43",
-   "kode": []
-  },
-  {
-   "judul": "Hampir Seluruh Sektor Saham Naik, Properti Teratas (Rabu, 30 Desember 2026) - Databoks",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVW9RUTRzVUdxejgxa2t3eDFrVS1Od0QwTldEVGlNalJ2RU9XV0gtTW9peWhFOF9pUUN4VGgtVUpUU0IxM1BXSnJVWTJHY1QtYjVyTENrYmJma3lRWkxtVGlNbVF5V2dTSE40T3VKdDQ0eHptNmhaeDdKU3M1RGZmcktmM3ZBQ1B2VlgtMF9sZ2pNaFR5NlJmR1FVdFhRRllGMlpYNExzWVlEWjNvTDgzMnUwVUFYRnMzNU1oQjdEbzRCdlQydkZfeWFiU0R5Zw?oc=5",
-   "sumber": "Databoks",
-   "waktu": "30-12 18:34",
-   "kode": []
-  },
-  {
-   "judul": "IHSG Tutup 2026 di Zona Hijau, Menguat ke Level 5.151 - detikFinance",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQWlsYktTYU9RVloxOUxZa1BzTmhUMHEwLXg4bVh6ZmpnMF9uZlpNeFNmQS0ycGY2bFRZUWo4ZnNUbEJWeWJhRDVOUlVyR2gzSU5uMzJlVVBXRm1NTk9EZW16NGRySXlNSThyZzhIaWdiaHd1OGN3eVFmUWNXeG1WcUpaZmdLT0lnOHo0VnBTNXlQMUFxX0J5anZabS1VblZqd0HSAacBQVVfeXFMUHhvUGRZTVIxTFFmLUxwUFpkX0JDekN2NDBsX05Wd055dFZjMzJ5cHNyYjZqU1RlbzUzSjRiNWF5UzlKYmxBbml2N3piZ2puaFRvcV9aSkhiZ3dfZUJZcUZLR2V1ODlVRUtxbUZVaVpFZDRTdG8yVUhHTnRWcVhjRlJtLVZLajdxSjBadE54bTlKWjBPdXZrWWlDSzNyeTZkM3pGMklDVjg?oc=5",
-   "sumber": "detikFinance",
-   "waktu": "30-12 18:30",
-   "kode": []
-  },
-  {
-   "judul": "Investor Asing Borong Empat Saham Perbankan Rp 960 Miliar - Demokratis.co.id",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ldkctV0dWMUhzVGZjRmRqSXYwQ3BPRUJ0YVk2N0NMclV0c3I3QzV2bGVZOHAzUzREY09xMWNaekhOT1o1RHR4OTZwMXNyTE91WkxZUjhpWmJXZHlZUjhMY0RzUQ?oc=5",
-   "sumber": "Demokratis.co.id",
-   "waktu": "30-12 18:24",
-   "kode": []
-  },
-  {
-   "judul": "Investor Asing Borong Empat Saham Bank Capai Rp 960 Miliar - MediaKompeten",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcGF2RmNMNmR0OFNsZVg3cVdOY2UwRlFMN2NtVWFIY0RBeUJCREhGOG5mV19faXk4TW11ZjhJU3BZQlE0aUI5Z1pQOThIcWhOekZCZzRWQUhQMTV4bkdYWVRYOG1pSzlVSmZISE9xTUF0Yk5HZGtYWWJzaHZTUEpYVWtPLUREZHBsMTBnYzJ1QTZKa0x3?oc=5",
-   "sumber": "MediaKompeten",
-   "waktu": "30-12 18:23",
-   "kode": []
-  },
-  {
-   "judul": "IHSG Menutup 2026 di Zona Hijau, Menguat 0,60% (Rabu, 30 Desember 2026) - Databoks",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbEp2TGVrWWhZbUYydGxaWWN4UVNaQW00WUNMRDF6MUtsTkJSVnB2MEoyaWx5TGt4RG1GSjh0REVRYndjeG5xanpuN3hBZGc3NlBwMGZxYkxEa1h0M0xBUmJxamNJenVGR3dCNUNyenVPZjE2UzJyTXp4TnpoSWZDaWZXN19CT1FGSEFfbVVlNkdUSHdBTkdrZWJaWGxGTmFTelB3N01Ta0lNU1htNFAzdjVrZWpRVVE3OVQ0RDhybFdwbzZfLVE?oc=5",
-   "sumber": "Databoks",
-   "waktu": "30-12 18:23",
-   "kode": []
-  },
-  {
-   "judul": "IHSG Terkoreksi 40 Persen Sepanjang 2026, BEI Sebut Aktivitas Transaksi Tetap Kuat - Infobanknews",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTmJLVTYwQzBtRW8tb2hNR3k1aGRBZUVUQl9ObXcxM3dyMFJibEMxWUJRSURSbjI5aE83SVhjSjVPM0pvOEJiUnV5WXBOUFlBMjgxYlhrbTdlSkVuYXRwdGlLM1hTS3cyZTQ4SUhaeXpfQjVZUDZpeTZSd19FRzY0Tmxzc1h3aE9sby1sd09aanB0VHc1RTVWYnJjQUtUMlQzRTlmYzlSMVRWZw?oc=5",
-   "sumber": "Infobanknews",
-   "waktu": "30-12 18:22",
-   "kode": []
-  },
-  {
-   "judul": "Asing Net Buy BBCA, BMRI, BBRI, dan BRIS Rp 960 Miliar pada Sesi II Rabu (30/12) - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nak5TdlQ5dDYxaUN1Tl9jcWpzazRoYlFXTV9sU2lTX3ZKNy1sTlBYdk95VFFHU2hMal9yLU9naEEtSWZhcVg5QktialhIdk9zSWRnemFXd2FHbTZCaVZIejZtSDlqUQ?oc=5",
-   "sumber": "TradingView",
-   "waktu": "30-12 18:22",
-   "kode": [
-    "BBCA",
-    "BBRI",
-    "BMRI",
-    "BRIS"
-   ]
-  },
-  {
-   "judul": "Asing Net Buy BBCA, BMRI, BBRI, dan BRIS Rp 960 Miliar pada Sesi II Rabu (30/12) - kontan.co.id",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaGlpV1FaTVhrX2pubU03c3piU1hBY21zbTgxVEVLa2xoakRXeTd0dGpIcjFqNDM5ZUN3azdjVld4bjlNSGdjMzliaFMxX0NQbC1pdmptUzBvVFRWeS1XeVdxSDhiZXRfemprN3RGTk1oOVA2YkJjVFpXX3ptS21WMmxBUHU3cy1rZWdKd2I5a01CUVNyU0lJOW1DQm8tb2NJUThVWEcxaFZpLXYwanfSAacBQVVfeXFMTWtSeU02ZHF3R3gxZl9oU0pTcXVxaWgyaWZJTTR6SWFTRm55ZFZFQUI0dVBPVl9GV0RtWlgyZUlvMnNlUVh5VDR2ejZUcWlTcU50RE0tUjEyd050QzhhU1hZZ0VBZmQ5Zjg0NmNKdkpXMWNqbzlnMGZLUVdRbWZHZ0RBS0N5TkM4STRWZGdaend4NzZ4SkJ3RkRKVmJrV3ppQXNzbmdQOU0?oc=5",
-   "sumber": "kontan.co.id",
-   "waktu": "30-12 18:22",
-   "kode": [
-    "BBCA",
-    "BBRI",
-    "BMRI",
-    "BRIS"
-   ]
-  },
-  {
-   "judul": "Polri: Kasus Manipulasi Saham DSSA Berdampak ke Pergerakan IHSG dan Kepercayaan Investor - Kompas.com",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcjhocERvSWNianZwVEtXeGNQTUNYRkFDQ1VWeHNJcnpTZmZjMFNJYU9TOG1DcERCY3doQ1NyU2ExTWFUMkJPSkhoUEtTTXRvYXk3NTB0V1FSRWo0Z0E3bWwzNGxoMExrRzZOcnRnemZHN2Q5enMtcjBKa01xRWtWMF83NTZKQkthd3NocGZHMDlJWnV6NWhmQVg1ZDllaTVmNHRWVU9LZ0g0b29KaXVHemFYM3FIdzg4S1oyazQ2N3d1Z25KZThj?oc=5",
-   "sumber": "Kompas.com",
-   "waktu": "30-12 18:09",
-   "kode": []
-  },
-  {
-   "judul": "IHSG Ambruk 40,78 Persen Sepanjang 2026, OJK Akui Integritas Pasar Modal Masih Perlu Dibenahi - Aktual.com",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVzIwaF81eGlPLWtCbXBuNkJWRlRBNjFVamljblVxNmNrWWdTcHZZS0JZQ0t4aVk2T1FrdVl0OU95WkhYd21yQVRuX0RwSmd0ZTNLeFVOVlIweEM2VVp0SmZQLWR5NjdWeHBZUlVfYndnbTFpT2E5RklfTmpvMGNIMVY2LUlSTlBZa3lhQzZsZThWbjZHYXkwbmxkVFZ1ejc2MGR4MEhlMlA4QzRPWVZEZA?oc=5",
-   "sumber": "Aktual.com",
-   "waktu": "30-12 18:00",
-   "kode": []
-  },
-  {
-   "judul": "IHSG Ditutup Menguat 0,61% di Penghujung Tahun, Senada Bursa Asia - Bloomberg Technoz",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQUxrTFp5SEV0Y0hES1paWk1OUi1jNkUxV3l3aHd2Y3FWVkdVZk0wVmVNa1NaNlE2ZTRCeFRDMmtldEVYMnhpV0ZjRUhwdmtMSERXWENZZG5wa0ZlQ0ZxbHpSVW9WNnV3aGZRVkhTXzlOR1Z2QXdTMHRKclVtckFMMTVKcEw5cGJZcHNZUklXZWxkcndmV3FQdDJ1aGc1OWxGWHMwVkk5T21IS194UGQ5eHFLdFlRZw?oc=5",
-   "sumber": "Bloomberg Technoz",
-   "waktu": "30-12 18:00",
-   "kode": []
-  },
-  {
-   "judul": "IHSG Menguat Jelang Tutup Tahun 2026, Saham Properti dan Energi Jadi Penopang - VIVA.co.id",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeGdoM3FKMFRsbm42N0s3REdQSFJoYjByc1VvTWNUaThDcGpqcU4xUmx0SG45U24wREFDVWluTC15bU5rMTVUTnZ2RzVYM3ZGdW51bVB1WEYyUDQ5V0xWMmpHb2g5d0hmOWEzN2M4TkpZbGRmY1ZQWmtHZS1NUEtSODk4cEUwanlCYnpxWm42NXJDcmViOWVDakdOOWRJbFpQVFhYTWpTbTlFRFY0V1dkWjB0a1HSAboBQVVfeXFMT0NJdmdRZWRPZHZ6c3pYcXlwbDVRNVZvZFRYVlpZeFByV0JoNlNEbk1tVEl6SU15eW5faF9lSVUzaUlCWU5WNndxNDlaVDBOSk9CZ0pYZktMUnNNSVFEdzllWURRb3NMVkNmVW9MdFUxZFZxaUVkVzFJa3RyMXRPaXZKQ0hpb0hyQUN3OHktVEtjU3ZoWHBybkZSM0s2aEd1SGZ4RUNrVU9mb1VDYUc3WkxleDVMaW00ZmNR?oc=5",
-   "sumber": "VIVA.co.id",
-   "waktu": "30-12 18:00",
-   "kode": []
-  },
-  {
-   "judul": "Penampakan IHSG Akhir Tahun 2026 Ditutup Hijau - CNBC Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZUtxWmNDWlRJR2E2c3liR04yQ3RIcF9SdXhlX0JYaDhteEQweVNURFVzWnlvRUdTb0FnWWJBdkRkQWhlaUYyMGw1eG8ySkp2YU5NUDJKb3JRR3Z1TndpeFN5aFNodUhMeUZLX2U0TnU2V3NrYjlQUEFxMkFvY1Jja3h4QUVxWTZUZWdmR0x4UDZQQXR6VU10UEY2d2tmaXlCVU01TEduMmltZWpW0gGyAUFVX3lxTE52Sl9WREQ2Y2FNdkNGSFlMUHNFMXZnd0dtczhBRG9fcWctWkM0SEZoWnQ5N0xRSzgwb1FqRUYzQWFBVTEyTjE3c2Nmd09QQldMTmUyU1pwQ3gwbExKWnI3OTBoM1U2RlNyUVRjUWNtamlvNGdWTDQ4MTJMZmVUUVVYSV90bjV2MnIyUlZyMzFpRzlxVzZ6anFXQWdNTFZNVVhpYUNYMkxpYm1oVEJOSFlXTWc?oc=5",
-   "sumber": "CNBC Indonesia",
-   "waktu": "30-12 17:58",
-   "kode": []
-  },
-  {
-   "judul": "Saham Grup Prajogo Pangestu Menggeliat, TPIA Pimpin Reli Melonjak 11,52% - Bisnis.com - Market",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdHVXdEE3NHdUd1c3ekw4YVF5OWFDbWppT2RzOERxQ2pNYmJRYXRPc2NXNGljUzVTajRtM3hEelAyMkVMSTFqbDNZRmNMc1ZleDEtWFpUNnp4ZWlub0hkenlTUDVtdThEV3NtSXF0WXhYUG94UjNfN2pBNjJUY2pQenpBRjNfbWNHWUlfdzRDQTU4QjNYblh0dDB5ZUktcERlQTVUejl0Rk9WUWN1dk9HS1JxV1pTcElPUU9j?oc=5",
-   "sumber": "Bisnis.com - Market",
-   "waktu": "30-12 17:27",
-   "kode": [
-    "TPIA"
-   ]
-  },
-  {
-   "judul": "Jelang Tutup Tahun 2026, IHSG Menguat 0,60% ke Level 5.151,489 - Berita Moneter",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVlE5Q3JqZ1ZwNnM5ZFdWOFh3YTdRSjg4NEJ6Nzk3N0ZVX0pHTDFDNFp4Nms5MzlHVjkxYWVXd05KZGU4SmFNZUdDSlk1X2hTdFo0a3ljWktaRW9RN0hKUmNxQ2ZGSDVVcC01Zl9MSnFEOEZOVHpQR2x6MGlSXzQ4dWhxbWVScW1nUVhzaVFB?oc=5",
-   "sumber": "Berita Moneter",
-   "waktu": "30-12 17:21",
-   "kode": []
-  },
-  {
-   "judul": "IHSG Tutup Perdagangan 2026 di Zona Hijau, Transaksi Tembus Rp24,69 Triliun - Infobanknews",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOV09OOWx3WFBaR2xITFEzcVZwb0ExWFVrNEh5UnZGdjdEbmZHWGM5dG5TRGY2WUlfbk1aSG43NWJnTlhVaXdFeGN4OEdTcW93SDJ5cTdjRVQ2ckVsZmlwRUJRcy1wVEZta29uczlUNVhnWFhCdEpwWmxOeXcyb05PZ2JURHdvVUpBWm9FMkMtVlVrM0tTUk1jM3A5MUZ3MEU?oc=5",
-   "sumber": "Infobanknews",
-   "waktu": "30-12 17:14",
-   "kode": []
-  },
-  {
-   "judul": "Daftar Emiten Bagi Dividen Besar pada 2026, BBRI Salip BBCA - FORTUNE Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUDFPUEhHWV9oMDVTMXZiSUV3WThvdjRib293ZEJzSHRWTUhWTGl3NHhQR1ZobWw5cTQzZm9BTE5LNG9ZYThFdGg5cmExbkhzR0ptSWVobXFNYVBOaThKUDl6ckVibUFDUkJTbTZSQ0F2SDNyYmZwUXNTN3RaZERyZTN3d1FyMzBvRjQwdkpWaFcxR3Q5dlhFUmJiR2hfN0XSAaQBQVVfeXFMT09nenhoVXZyQmVlMkZNQ3dfT2R1WFRxSXFaRm9sLVV4b2s3d2FwaDlyWXhTanNiUVM4Qkc4Wk9Vc2pXaHFmc2IyT3pNU0FFRDBxQm9xLVFqRW1pWVNOV1d6akhNZ1lYdmt5ZDVGd0tLWmQta3JHU09pZVVCNFByVUVuQUZPMktjdkI5YUtZeXR0YkJPLVp3OVRhaEJQckZJdHZvRWY?oc=5",
-   "sumber": "FORTUNE Indonesia",
-   "waktu": "30-12 17:05",
-   "kode": [
-    "BBCA",
-    "BBRI"
-   ]
-  },
-  {
-   "judul": "Manipulasi Saham DSSA Berdampak Signifikan ke IHSG - BeritaSatu.com",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMjVNeUxiVUt3QWczWjBES3BvcU54YUNyR25EVFMxaVY1bGJmX3JPVDNLNENyMmFnTVI0cGwzVmR5RkRFOVdMS3NBNlEwelR3eXB4aTZpWXhwTHNRdmRIY0pHUkZhTG1rU2NQRk9qbnVhZmhSQUJFaEIwczNCcGJCRDhUVkpsaHRxQU1xVFowY1hvVVJpLUZ4eQ?oc=5",
-   "sumber": "BeritaSatu.com",
-   "waktu": "30-12 16:59",
-   "kode": []
-  },
-  {
-   "judul": "Bareskrim: Manipulasi Saham DSSA Berdampak Signifikan ke IHSG - investor.id",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWG0teWxRM2ZWV0s1SUxCUlJ6MDk1ZmtYTFZ3SEFsejlhcGtWVDVsYjUyaklaM1E3b19Ob2pfT3BUOTJJcUpQOThrQ0p2MnJjSVh1ZXpIY01wSUpfZk1Na1ZVd0o4OTFVaHZjY2ZSMm5uSXZPWVNMZVc4X3lFY1BRM2dPUU9RalZEMndNaTYyWno0cUs0aGljNDF3?oc=5",
-   "sumber": "investor.id",
-   "waktu": "30-12 16:52",
-   "kode": []
-  },
-  {
-   "judul": "IHSG menguat pada sesi terakhir, tetapi turun 40,42 persen sepanjang 2026 - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNU0tvV3h1RGxWcTI4RmlRbndqREVpRFBwNXJVX05BVHJUT1JhQjlvenJBaTItS2xLc1l2RjZJYmNhX1Rna0VNdEZhdkRvSGVvcHIxcjlmV3ItRjNlUkRaMnBYRXU1QjczZU5pcDNSU3dfdGhOWElIZXJoTnNqb3U5X3hQbndZTVVWT3hQZWdDZw?oc=5",
-   "sumber": "Traders Union",
-   "waktu": "30-12 16:47",
-   "kode": []
-  },
-  {
-   "judul": "IHSG Ditutup Menguat ke 5.151 - detikFinance",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNb0pnSERzVy1NUlluOGNfT1NpRGFRSkRPYTF4T1lqS2dwNC1jRVlyYUVyR3NTenFaOFBBeG0wTllGaU01RU5mWlNlZlNOdjlnZUJVRTNMbWY2UzVqRUhCQlBjZHZ2Rkg1YWE4cWFkbXYxaUlYbWxHS09qRm01aS1WcUtmQUNSOGdz0gGOAUFVX3lxTE51Rm41Q21sSnpIbkFSbmNudUZIckJyblRVdkxZYW85NjdaeDJkZ3hrLTBrMU9IV2ozOE9OVDJHaEdRb1RSRWI2QkFfYnhyYUFQYk14SjVZSjd6MlNkeVBMaEw3dG9vemg5VWVnNFk2V1dIRTdHc3lvSXpRdGY3RDcxYkVEVDJkT3FoVWdrUlE?oc=5",
-   "sumber": "detikFinance",
-   "waktu": "30-12 16:46",
-   "kode": []
-  },
-  {
-   "judul": "OKX mengumumkan kesempatan terakhir untuk mengikuti acara Hold to Earn bagi saham tokenisasi - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNE90VXczblM3WmQwVmVjRXFWYTdOZXdUMFZoUHkxSEpsMF9ZNnVRSWlUT0l1Y05NSGtXUEY3WU4tdkFqQ1h4UVdHNlBfVXNQVkJhWjNpVmkzend6SWc0OXB5b0dEX2p6b2lzWVJJeTIxQXFDdzN0eHZGdnhhY0NDWlRxVjdyZ090dnc?oc=5",
-   "sumber": "Traders Union",
-   "waktu": "30-12 16:44",
-   "kode": []
-  },
-  {
-   "judul": "OJK Catat IHSG Anjlok 40,28 Persen Sepanjang 2026, Ini Penyebabnya - CNN Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNXcxc3hhV3FwekhHN1Z3dFg0VkJsSEhfeHNTLVNjOWhJVWtpTWxKdzhFSUpNd1B2eUhQeUsyeF8wTHlnM3BRT3Q5ZmVTbEhrSUdlUno4RVFfVVlyYmJBa1ZoNy11b044aGM3T1pCRE15Q015dkxQUmhielZqeGs1NkxsLWFEenh0djFNWV9oazM1ck84dTFadkdMb2Q2SEtkREhPdTF3LUxzanE0cFhPa201TWxtQnlSN1FOUGs5YW16M1BpcWfSAcsBQVVfeXFMUGRkNDZZLXhXLUlBRmVneUViNUhnMUJfaFNPX3FmS1ZMUUpMT3RXTzI4X0JpUlRCak5wWXAtX1BIc2cwWEplTlZ3QTl1SWxLUklOYjRERDRUdWMtaGFXLXNtS2N3bUJZWUFqTUFXelpmTVNKSTlfbFMzMUZlMjh5VVUwMzhKT3Q1T1g4OXBiQ1c4bDJzUFJKWlZTaWFFTXYtWkxDRDd0b3ZmclNJSE1Zdm9kd2ZrT3AwdTY2dVJJUzFwT1dFa0lWT3puMjQ?oc=5",
-   "sumber": "CNN Indonesia",
-   "waktu": "30-12 16:43",
-   "kode": []
-  },
-  {
-   "judul": "Foto : IHSG Ditutup Menguat 0,60 Persen pada Perdagangan Terakhir 2026 Halaman 1 - Kompas.com",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYVl4S19tV0R4OGdkNTJzTGVFR1VnM0JRX2k1MlRUSk5kMHhmc1lwUzcyZndxOWY2LTZ4MnpGY3dDcmdkZW9jY0ZXY1YyRmRPVkdRanFzYWcwNjhldGRnem1mNXBBNE9GWUFmM2pyWHdUeDRPU2xhNk4tbFVHSzMwdVRXQ3JPblc1bEZpcVlNaXMxbXYyem5TWEFPVmRQbjlJTjRDRmNRWHF1ZXY5WHgtTEZoQnd4b1pQNXRpOTVn?oc=5",
-   "sumber": "Kompas.com",
-   "waktu": "30-12 16:43",
-   "kode": []
-  },
-  {
-   "judul": "IHSG Tutup 2026 Melesat, Big Banks Jadi Magnet Transaksi, BBNI Anjlok - Emitennews.com",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM2R1c0dVS19uY1QtVnl0ZmNUX3ZKR1B0SmhsWWhLYW10VTkxRW9KUHpRM1lvUzF4djl4ZVJkMVd0VHY0QTJobFhteXZQSE9qdzdkX2pmZEpIV3RYSXNUMDA2RGJnVTlIQl9xSnk5VDB1WWtONzhvUmFpLWhhd1hDWnZxTjRGRkNDcmE0eDR1THVTV0JaWUNsbzZCbw?oc=5",
-   "sumber": "Emitennews.com",
-   "waktu": "30-12 16:42",
-   "kode": [
-    "BBNI"
-   ]
-  },
-  {
-   "judul": "Bursa Saham Merana Selama 2026, BEI Kebut 4 Fokus Reformasi Pasar Modal di 2027 - Katadata.co.id",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZWpSUE9kaGlJZTZfdktqY1dyY21kVDlMSjRfbmV6ZVd5ekg3eG4xdEJBTHViTUFqMDJtSzZzRHFXdXRzbnltNlFBRGdqaHV6NldPV2JJRFNFT3BHTGk0TzQwOTRfN2tqckFMeS1sMFpqbFVJeTB3RFFpS292NUZVS3E5X2RUemV2anFNRWpTM0VSSUtKVjhwS2dZOHhFYlVwcTBveHp0RzRsbTNhUUNVVzZ4bU5sLUpuMWdhVDRobmVRMmcyYlBDWUlLONIB0AFBVV95cUxQano3WngwdHpEN3ZFbWY2MENYamJQR0wzUmp4cnlZRXRmMnVCcjdhelJOSWdaRkpuQ3ZYV2NOLVFHM0VaMEZ0VU5HQ3BKbVBhelVNM3JFOTRLbEdqWlpIWXBTUDUtWmZ0NnV6RHNZOHVSN1pKTEZjZGh3NklHd3FfcWtfenRsTE5qVm1oa1FQZTZTUjU3RWdRdVlWbWFUVXdVZXJ3TGtVSWhaWE9WcEduNVZqOWtUYlhJODlFaGVfZGZ2UXl3SllMVDc0eHlNdnVG?oc=5",
-   "sumber": "Katadata.co.id",
-   "waktu": "30-12 16:42",
-   "kode": []
-  },
-  {
-   "judul": "IHSG Tutup Tahun Naik 0,6%, Pejabat Tinggi Negara Kembali Absen - Market - Bloomberg Technoz",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYWxkLURRQm9nX3FWV3dDNURVVXZwTTBES1NxLTdkbG4zaFBUdERYV2ViTmlMTW5oczM5MkdSR3JIemh0d2lUVjUwaFZmLV9GWU9jaEVtRHVKYTd4TGo2NE1qdXJPYmtmSVR6ZUVXeXZVQ2JJeUdVODJmeFpfZFpZa183TF84OXM1b3F3Ujk3NXEtUzBIczhWMW9wTldJb2ZEaFcyTVVpSkkwMGpkTFBMRENNSQ?oc=5",
-   "sumber": "Bloomberg Technoz",
-   "waktu": "30-12 16:39",
-   "kode": []
-  },
-  {
-   "judul": "IHSG 2026 Ditutup pada 5.151, Merosot 43,6% dari Level Tertingginya - InvestorTrust",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVEIwa3REZW5LYzBFRXNPU2pYcDN5Y3JqUmtlYkk3bnhxZVR5UU5XSExKX3pIS2dqNnRwMWpSeDJQVU5zcjRzYW9FeGpGNnhNWENyWjhqZ2Zwb1Z3SkNlQU0xYzBjcEtFc1NqdV9NMFd4dlk5VnFPcC1JXzVmMVpBT2NfV29OZzZsQXNuRjZscjZjODM5R2UyWktXMTF1cmhnLWlIMndB?oc=5",
-   "sumber": "InvestorTrust",
-   "waktu": "30-12 16:37",
-   "kode": []
-  },
-  {
-   "judul": "IHSG Ditutup Menguat 0,60 Persen pada Perdagangan Terakhir 2026 - Kompas.com",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRXlkM2lJMUVYcnZ2UTd3QXBzTGVuU0w3eklsWC04UWgzdHlRQ3poQk5PaUQ2bjdUWXRIekd5dnBvYy1RUlJRWVZlMGdhbk1oa1dxNEpaam94N3JyaDNGeUhjcW0yQ1Fia284UEZ5Zm94N0trdDg3NjNFNmgxbTI1UzRxOTZ3ZkFWdFd0cEdnSllSQktxNThfaThmNHRBaERZbDJGT1NwOUFRVDhaMWx2dWU1V2xBN3VMWGtMYm9taFpkN2RUZi1oUHVLbw?oc=5",
-   "sumber": "Kompas.com",
-   "waktu": "30-12 16:36",
-   "kode": []
-  },
-  {
-   "judul": "IHSG Akhir 2026 Ditutup Menguat ke 5.151, Ada 204 Saham Hijau - CNN Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSVk5bWlaeGt4dG9ERnpueFo1eVhlX3hFVUZaUEFHdnQtbzJwMzFZbHRwd21CeGNRN04wYjB2cUtodGFGYVFfLTU5Q3dSUHVIOWpETktlc0I5WlFIUHo5aW9pR20xWW5fa1ZFSFpoZXVoMkYzQ3p5SWptdHR6REZZREhtVkh4NzNVY3dycldfUXBKNDZBMlp3WmUzR2VSN3FTdEFjRXdQdmZ4YVVLalJxQjY3amJ4Ry1JQUZXN0o1UQ?oc=5",
-   "sumber": "CNN Indonesia",
-   "waktu": "30-12 16:33",
-   "kode": []
-  },
-  {
-   "judul": "IHSG Ambruk, Asing Net Buy Jumbo Rp 1,15 Triliun; Cek Saham yang Banyak Diborong - Inforiau",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN0VHcV9mTzlCTHM1Y2QxdFpiWHhEaU5aN0k1QkxpV3B4d3R6VWJYcFE1YUM1OTlBR0VQNEMwR3YyRXVNU0tsV3ZkZ2Q3M3VQTlowVzhmUm9CNlVpdF9DeXcyb2hnSm1MQlNHSDFBdHY0WHhidzNiLVNiYnFCYmJ4SktOLThHRFZRbmFYQzZSMVBjdHUwUzF1SnAwOW04NWtuM2dIU0ptaUkteTA?oc=5",
-   "sumber": "Inforiau",
-   "waktu": "30-12 16:33",
-   "kode": []
-  },
-  {
-   "judul": "Ditutup ke Level 5.151, IHSG Rabu Menguat 0,60 Persen - Pasardana",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa0F4aFhUa3NYcmwxUnEyaEgyRjFEbWJOQXdpOHg2cFIxY1UyTkJ3TGY2dlV2S0dWTXlfbW1wMXo2dkNQVXZrZ29DbmdYaU44U2xpZjBMaFRmSXRveTdPWFZzTlRfSkV2a3BObEpuYXhiMWs2WlpmVURUY3hRMExSV0NKeWVQSllJcUE0ZWVsODV2OTA?oc=5",
-   "sumber": "Pasardana",
-   "waktu": "30-12 16:33",
-   "kode": []
-  },
-  {
-   "judul": "Jelang Akhir Tahun, Investor Asing Borong Banyak Saham Ri - radarmukomuko.disway.id - Radar Mukomuko",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYVI4VFBLWG9WMHZ2NXZYMnltM2hrM2RaWndaNmhUUWlHWGVySU1aSmxBNW1PRWdvSmU2LUJQWHc3cEtxZ0lHYTgzbU5tYXk4Y1FUQWxzaXhFWHZsczZ5bDNiRkhpejVrN2dJelN4emdYWm9wdTlYVDA1cmhmX0pKLTQ5cW4wcnJEaGRVdVp4bmx3S3hQSTdDNDh3eEZWTFRvNDJFbFdidDlNYTB20gGgAUFVX3lxTE8zbHpuY0hqSENIV3RrZ2toZXVIRGZlREQtZkZhWUQ1NUdsVDBiT3RMdXpsYWRsNUxMRXV5S2xWSDVYRXBKX2syMEFpeE1wTlFWVlZHSEo2UkxHYUpJOVpwbmlLeDFNWDh5c1Z3Y1h0aTBESDNBTFpzTnkyTG5lQjE1YTg0anlEZzlTXy0tbUt4aEVLZ0hwWFVOQUpFTk1mMm4?oc=5",
-   "sumber": "Radar Mukomuko",
-   "waktu": "30-12 16:30",
-   "kode": []
-  },
-  {
-   "judul": "OJK Siapkan Relaksasi Free Float Emiten pada Awal 2027 - FORTUNE Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVzgtY2xmSnAzSXNHRHJiWVJRRFVFUXBKd0MyVUpjZktXTW53dnUzZGJXdnZkNHlfZVoyUUhXRFF6enlubjBfaTg5V01xUlJ6dUFrbTRnUTJ6YzhCOXlYR0l6aVNwNHVYeHA2MGUxM1hkNWxRZW53OXRVdDdFM1ZKZTdfdG1vZFI4WmdXMWNsbHB5alU5dXdEdFRWTFFNOHBaanRLSXhsc9IBrAFBVV95cUxNMHdYV1czcWR5MkVQVHM1MGQzLXJodlc3bFQ3elhNTldVTExhaXpJQ0VmSkZKSGY4ck5UX2R3Z0ZtLS1jeEVrSkhPMjZVaUxEWGxPc2NHQ0hzZTQ2a2ROamN6WXRVZlk2VHJUeUVCMHJHcHJkTkRvQjNBRVAxenBnbTBMQ3NkcTdpMDdDLTc2Zkh3cEZrZHl3M29KVTdobmZzbnZIUHlfTHVUREw1?oc=5",
-   "sumber": "FORTUNE Indonesia",
-   "waktu": "30-12 16:28",
-   "kode": []
-  },
-  {
-   "judul": "Grup Lippo incar Tokio Marine Life, rugi Multipolar naik 54% - IDNFinancials",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRXFsV0VzWTRTN0pDWW51QjA5d1FvZVh0M05adjNwTnpPZXVkanpOT0I0MjZHdHVTMjdWQjY0X3VjME5rRHFTbll0bmV3VGxNb3VqbG0tVVBZRlQzT3JWQU1Oazl0a3NGZFVHc1dSSjc0QW96U3hzcUwxYU9GeTRCTHkzLTAzWVpHSzMybngySFl5RzdmS2JONGkyRi1OblR1Rl9CUw?oc=5",
-   "sumber": "IDNFinancials",
-   "waktu": "30-12 16:27",
-   "kode": []
-  },
-  {
-   "judul": "IHSG Ditutup Menguat 0,60% Akhir 2026, Saham-saham Prajogo Melaju - Bisnis.com - Market",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQV1lWbTdfNUxsMDdkcXhvcXU5eU1nUk1BUDFEMFZUdjdScmY1djV0S3BLV21lTURnX2JtZUkxY3hOZlJxRGNkNFFpd0VxYWNpbHhhZGoyaDJEVkRzTmRfLVVFWmpFT2U4ZVBQMGMxSFdYdGNEQTlTSGNQMXA2UEdRUkJUak8xNDd1bWw5bl9ITHZ2bTQ3UGlwZ2VPTlM5bjNsT2hHcTNTQlljbDNTNmFKYWJ3?oc=5",
-   "sumber": "Bisnis.com - Market",
-   "waktu": "30-12 16:22",
-   "kode": []
-  },
-  {
-   "judul": "OJK Longgarkan Aturan Private Placement pada Awal 2027 - MediaKompeten",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE95YUx3bmdGZlprRFNHbHhNRkhQejR6ZGtOd3F0a1REbnZ6WXhjMzZnU0dYYVZEUGN6U3FlSW9BelZpQ25Mb2d1eVVEZTMyOTNfMFVyMXpqcFFoeHBmVFh3b0ZoQlQ3VE5nZW1Vai01Y0VWZHJ5T1luVw?oc=5",
-   "sumber": "MediaKompeten",
-   "waktu": "30-12 16:19",
-   "kode": []
-  },
-  {
-   "judul": "IHSG Ditutup Menguat 0,60% di Perdagangan Terakhir 2026 - TopBusiness.id",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN25GOGs1R3Y4LVhrRm1BYmRpMGZvZklialEwNUpDSTA1VVY0RVAtSHJIYmlnYl9kNVdIbVlhSENkVEtJOWZXd0RaS2dvOWxTMUI4Ulh1ZGxwdEF5a3loSmJqMTRuU2VUR1ZzMDhCM3hyNHpnLTJCUkhiNlVHZE1WRzJzRzdWUUJMS3Flemlqa1FaQVp2NVRF?oc=5",
-   "sumber": "TopBusiness.id",
-   "waktu": "30-12 16:19",
-   "kode": []
-  },
-  {
-   "judul": "Bareskrim Polri tetapkan 18 tersangka dugaan manipulasi saham DSSA - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVjVfVDJvb3hkZ19IdTlJZnNtbkhuVzZiQmpaVUJqanhfNzAtN1FRR2dXcVBPOEZlRTBWMWx1dWx6UEdPX2w0YmtGMTRpcVRtckw1ZjVJMENtTnhLamNQMURXakJTai1xdlNTal9GMWIwZVV6aUkweTRtbG9ZN0JNU2w0M05tR2owWmhIYkFqbnM?oc=5",
-   "sumber": "Traders Union",
-   "waktu": "30-12 16:09",
-   "kode": []
-  },
-  {
-   "judul": "IHSG Ditutup Menguat 0,60% ke 5.151 Rabu (30/12), BUMI, DEWA, ITMG Top Gainers LQ45 - kontan.co.id",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN1JteURmZmNSdmpkUjcwc2ZIXzlxazR2bUZ3Vk0xUzBlR0NoV1BJUWo3U29pSE9ETnBRMGI2SC1pRkJ5TmtITEp4T0hVWjFjM2o2a2xQaGpFeXp4UlRBOWhfOTJXaVY1eFRleWltMkp2X3c5WVF2Z2h0NmEtZTRPVVBOaVhvZjd2YlA4TFAwb2hfaVFkbUNxdGZVaWRBTFNOZVo2TUtjZEFHUzBvRGR30gGnAUFVX3lxTFBYdmlPQWdJSlBua2ZLV0oxOXFZNGszSUN5dVgtX3hTWVI3WFVXQW92TnpnRG1ySExTbHJxSTU1R3pkN0phdGgxeWtGVlMyckxYYTEyZHJZWVRWNDQ4VkQyM0xoaTVjdXFHa0dRN2tJeUk2SmJXTGJrTW1FX2ViTDEtc0I3bFJXYUI1NFF6Q24yN2tPS3lQSGVacUhTZk52emJsYWt4LXFB?oc=5",
-   "sumber": "kontan.co.id",
-   "waktu": "30-12 16:08",
-   "kode": [
-    "BUMI",
-    "ITMG"
-   ]
-  },
-  {
-   "judul": "IHSG Ditutup Menguat 0,60% ke 5.151,49 di Hari Terakhir Bursa 2026 - CNBC Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOGl2dEJ2OEpVQ2hyQWprMkowY2p2aTQ5aU9SYXJ4eFpVcklyaVgxS0xucmJUWS1vRzIwOGllR2xkdDlqOXA0TTNxUk1ULTFsVDdaSFZOY3hjRlFQaFlnbHp6RHVGTjhNb3hSekF3ZTRuWnpRYzc2ZzN3RXdUZWRXcW9OMV8zZU5QTi1SQ2tNemxHa2JRZmdJQ2ZJU0FmdzAzWUZSY0o4cEZXSmZ2SDAzekZ5M29ORVRwemRSZ3hGamROUdIBxwFBVV95cUxNZ2ZYd3ppWmtfam8zOGFkTFc3VWJXTlAza2dHdGg0eUhCM2JpS251cmFKZHdja0pBamV4LUZkeFB0Q2F6bHFZNHVMWkEzUGx1RDBBWHBoZHpVUDBwRUo1MDFBTmd0U2RjdXdBRC0zUmowNTdVaGQxeTVGSGNFYjlYQ2VjSHE5TC1aX1hISG9uVmlNVGUtOGRvVm0wNDg3cG5uM2E4b2lGVkhlTEkwVGNEUVJmMDJlNmdkdzJZdWdvYjMwUlRwOXpv?oc=5",
-   "sumber": "CNBC Indonesia",
-   "waktu": "30-12 16:04",
-   "kode": []
-  },
-  {
-   "judul": "IHSG Anjlok 1,02% ke 5.120, Cermati Saham Net Sell Terbesar Asing di Tengah Net Buy Rp1,15 Triliun - Inforiau",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOb1d1OXlkVnljb1BRN1lzOUtqZXpmeTdGcU51NXJiYnc2Ti1JbFVfMkJUYzdjWnFFanFhQlBZamExakRoNUFyaGVPSDBKajdlQURVR3VYU2g5akNhZWtqVXdpZ3hNOTFncG1KOUpCeFRMMjIyYXZ2OGlVOTROd2Q5TW1nVXB6UUlNVVIzRll3ZWFvUlN1eGFsNHpoQTduZmI1X1J5R3FVa2dCOVhFb0dpUWluSTFtSW45bnRkeGIzVXNNUQ?oc=5",
-   "sumber": "Inforiau",
-   "waktu": "30-12 16:02",
-   "kode": []
-  },
-  {
-   "judul": "Daftar Emiten yang Melakukan Akuisisi Sepanjang 2026 - FORTUNE Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUGt3N1YxRDYyRE1XTXdSdXE5UDZpZDVEZG9FT2ROUmVRa2FkdDNKU2sxdWd6dWJfd216UEY3NkZuM1VRTnBza3JIcFpQYWpidlpTRGZLSlEtRmdCOG9NRkZYY1d0N0NEREMwT1FZWWhQdWc0WmhFUlFKQWl6VGNabmR3N25tc1czcndNTkNrLTJYWGkzRUtFUmk3WVdld3NFX0EyODF5ZGQyQTYzLXow0gG0AUFVX3lxTE1xTmFjVWdOSVdqOTdESnhZTlNzSWFVQWZnOGVWNXlYY0hCSXNKMjlmSy1wM1ZiN05NZ0F0RXMtTDNUU3lmTDd5LU5TcVFRT29jMFFadk1BZ3djQTV5dnFnVmRyQ29yNkRsNWVGZmJ1cHAwbkdKbUhuSmVJSUZDYnlBMWJrc0M5UVJZbG5sSUx3WXVwVXJZMmF4ZjZ3Nld3X2FNTnVmdnUzTG5BWlA1VjAtWHVOZg?oc=5",
-   "sumber": "FORTUNE Indonesia",
-   "waktu": "30-12 16:02",
-   "kode": []
-  },
-  {
-   "judul": "OJK Longgarkan Aturan Private Placement pada Awal 2027 - cwibc.co.id",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MRHBQT3RoaXpVNWJIdm9zN3FTczNkYkdfY2wya3hwUzNjSUZlYjAtVURsRDBPZEU2TGd4ZjZkbGxqNFVSV3EwMEhsdlJxZ0tJSVZlRVUwMTV5TVlDc2dhZE1jTkFrb1FleHc?oc=5",
-   "sumber": "cwibc.co.id",
-   "waktu": "30-12 16:00",
-   "kode": []
-  },
-  {
-   "judul": "Foto : OJK Siapkan Relaksasi Private Placement Awal 2027, Bantu Emiten Penuhi Free Float Halaman 1 - Kompas.com",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeXBLbWlNYm84aG9vaElUS2xTTEtHN2RlcWQ1S3RrcFZxTkVLWlpwWE5hSDZOWmY3dXEzYkk0eXJtZGRTeE9CNHl5Y3lJWU9Uc2NoNFZlTndoaFYtQXByYmdnWFJkSHVfZWsySFE4ajBoVEwwRnNhS05rMWt0cmRaWjF3eHlpRFRlRTcwaHlUMUJvRTBtdFVEYTdxT0RFQlBmRnZYSzJBU2szc19UXzhyZElyZUFnem4zOW9ZMEpXSEhjN3hWbElSTzl4V3hpUQ?oc=5",
-   "sumber": "Kompas.com",
-   "waktu": "30-12 15:56",
-   "kode": []
-  },
-  {
-   "judul": "OJK Longgarkan Aturan Private Placement Mulai Awal 2027 - BeritaJejaring.co.id",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sa2hOcnRXbER6SGZ5WUs4ek1sVVpXNnVpam11a2ZrMDBqR2x6X1N1NllkUTZBOXZ0a0hLSWRRTUdqSTdKVFl1LUZoTFRES1R3YkxNUng5WHJxMTZSalM1YkN1OWxkYXFKUWhUaDZjX09INTI1emc?oc=5",
-   "sumber": "BeritaJejaring.co.id",
-   "waktu": "30-12 15:51",
-   "kode": []
-  },
-  {
-   "judul": "Sarana Menara (TOWR) Perluas Bisnis ke Serat Optik, Simak Rekomendasi Sahamnya - kontan.co.id",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQlVvTHZZa3hiaVAyTmpIOUVrV3Ytc3hxakkyQ2FXS0xZZENXX1IxOGozVno2Ni1pbi1hUTF1dHpJME0zUW0zOHVxUGFURmRQdTMyN0JidGZ5cDhwV210RzR0dlBXNkRWVmxZMUhNb0Q5SkxJcXhMeVhiRUZiQTJHaVZ5elp1QXNRQzBoUHF6MjNGV3ZlX1dkYmR5b3o2NVJ1RXY2eXd0NkNyc1lZTmczSdIBqAFBVV95cUxPdWRSRlpDTkpwZ3hSN3pDSDB5dUMtVHNlT1ZidnFfNDFrQThUbmdvSUVxWXdxVFg5dHY1M1BMOW8zX3FYTGJVQTBQNXhaell2NXlkVjBYWU11QUF5eFNENVZRRzczVi1PeXcta241dUNCVC12M0k0Ql9KTklJLXdXUXk5Y3VUanFzVldYTm5tN3JDa2U5TWFIYkFVRmUzUi1HRHB5bGtlZWM?oc=5",
-   "sumber": "kontan.co.id",
-   "waktu": "30-12 15:51",
-   "kode": [
-    "TOWR"
-   ]
-  },
-  {
-   "judul": "OJK Longgarkan Aturan Private Placement Mulai Awal 2027 - Limapagi",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NcC1WNTRHRTlOaklmclFodlRPZzZ6WVJVbjU1ekg1eTNHZE8zZlRDOVdBRUZzTkZtWXFGeXVsY1RTcFNIQ0dBRXRmbkFaV1lTTU5VOUtRdmZ6M0NYaXZCT0dBVFd1UXg3WGM0aVdKRU8?oc=5",
-   "sumber": "Limapagi",
-   "waktu": "30-12 15:47",
-   "kode": []
-  },
-  {
-   "judul": "OJK Siapkan Relaksasi Private Placement Awal 2027 Untuk Kejar Free Float - gadget.qoo10.co.id",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSlBlaVl4THIyVGJGYlJXTlcwM04wWlhKUVV4ek9iOGpjMVVfb0Fsd3IyTXB2Z3Rra0NkSVBKcHVRaE9RZkozV0tkNXA4cHhkSjlvOThvMXI1cVM5RlJIM1R2UzgyUUdGWVNzeUphbTgwY3o2S1o2WjZaN19ZTFhpclFQZGVMY3FCREZJcExCV28?oc=5",
-   "sumber": "gadget.qoo10.co.id",
-   "waktu": "30-12 15:46",
-   "kode": []
-  },
-  {
-   "judul": "IHSG Anjlok 40% dan Dana Asing Keluar Rp 104 Triliun, OJK Ungkap Penyebabnya - kontan.co.id",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdVNrWHA3d2plUUw5NGtaWFhlaTJmLU5mLVlPVXJrcDYzeFhNaVF0SmlTakU5dWxGQlItYmFwSlVrQkpjUUJZdWdMb1JHWmFIbWg2Wlc3RmRQNWFGVHN1MFNobkctbHNiaVZPeXcxMHlZdjBQN1N0UG9yZ3FtN0pjTGhKNHRPSHhSdFV1Zkd6UEJBMnlfd2pST3kwM2JsZ2pDeDBhWlJKU29oelpCZmZJ0gGnAUFVX3lxTE5KSV9URmFDV2JIOUlreUlQUTVqU1h3M2llUTFaV011M3lfd1NlXy11ajVhbVZsZzRUb1M1MnFFem5oUW1lRk55ZXU1RUx3RzJrNm5oTmx4aS1DRzZJbXhsOF9DUzVhNlBnM3BJc2FhUFpSaklQU2ZGSXMwRUVwOC1kTkJBdlJQcGZFcXowTjEybUQ1UVNING1jU3pVYWRodGd5a2xrZWdz?oc=5",
-   "sumber": "kontan.co.id",
-   "waktu": "30-12 15:45",
-   "kode": []
-  },
-  {
-   "judul": "Mengapa harga Zcash naik 16,3% hari ini? - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNmJZWENLMHg2elRMNXBTenJiSC1hTElDZDZFQnAtaXFKcDlIR2ltbGVvR0FucEN1cnRBbDBPRjlRMEFmdkh4ckd2aEpvSGh4c1JSc2tzODlhS3QyVkRvWTUxYXlDUnZpSDRLRFEtQ1FLcURxaFVZR1E1RWV0LVJSMWRoOU9TREl0dm1nUFRkeGpWUkd3ODJWS3FWQkVPQXRnejlUUkFpdEI?oc=5",
-   "sumber": "Traders Union",
-   "waktu": "30-12 15:30",
-   "kode": []
-  },
-  {
-   "judul": "BEI Catat Sembilan IPO Sepanjang 2026 - www.suaralandak.co.id",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1b2ZJdUlZTU9pQkJUMnlXMm82Q0EzNU14MlhsZEpQVXo0VHdTT3oyazJ3b3ZaWnZtc3lUaHlBVnZPYnlLRlpfWHpRblBwa2x0NUhrMXVtY0ZfMnRKa01kT09Yc1h6VVRo?oc=5",
-   "sumber": "www.suaralandak.co.id",
-   "waktu": "30-12 15:30",
-   "kode": []
-  },
-  {
-   "judul": "IPO Seret di Tahun 2026, BEI Hanya Mampu Catat 9 Perusahaan - Suara.com",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUFpsazZGekZyelFkUU9PVmZDRjFNR0t2RmdoWm03VTE2cldkdnJBdGhnOWRoUU5xcG1BWU1tZTg5R2dNUk5HUkVEZi1ZbTZmSVdBaENhM3MtNFBmRHVVOW5MYWJ0elluY1Q5Z3ZqTVIzc2ZlRFl0VmloYVNBS25aTlNJbkZjTmlmbjJZVUhvN2Jac2xGcTFRYk1vOWE3Vm56OVBhQTJyVVjSAagBQVVfeXFMT0NSTTFpR1V6X29qNHhvVzkzc0ZhOGUyNklJbWVlUENQVTVYc3Vrd0FRZ09iSXZnUXNSSXJiQ3IySVR6d2ZZMEtJMXpkN3Q2Y1lNbVM1UE9DaVpwdGlVX3Z1cW1EdmtNWmJlOWpkQVdpS3d1UDdNZWpaRVBBQWVQX2RnUll0UUUyMEtaSWFNQ3J1OTMtSWNmbVZCWkV5NE1XUjJ5YmpzdS1S?oc=5",
-   "sumber": "Suara.com",
-   "waktu": "30-12 15:27",
-   "kode": []
-  },
-  {
-   "judul": "DPR Minta Bank Himbara Perkuat Keamanan Siber Saat Libur Tahun Baru - Kabar24",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSVJnN1VXTktFV01wazFxUm56cGcxbTZEenI2b25xVC1MdUhQUWRZRDlFZnRSNUtrSFdidDd4NkJGTU1LX01oT2ZLSDJ3TUVnaDlnYkNSYXdMMHBOUkp4Q1NsamFMdkZBcXNUUHRETmhOazNYU0U5QUFReVZMUzIwVTVmZDZxcjNIYm1EOV9VN2F0THl2b3NTMHNHOHhiQV82UGsyaGZKOFFUMF84U3c?oc=5",
-   "sumber": "Kabar24",
-   "waktu": "30-12 15:17",
-   "kode": []
-  },
-  {
-   "judul": "Investor Ritel Kuasai 50,7 Persen Transaksi Harian BEI - Demokratis.co.id",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1kMHdMMUdHQkZnaWZ0bGdQOXRyZFJJNHNva3dQV3pRdUoxWjQwT2JVUDlQbm1abkxCNnc2eDM5NzVvR2paZGpIYWVuZFJBU1ozSFV5THduaUNnbmxFYlgxNVd4aDNuMTY1NDBVQU5DNA?oc=5",
-   "sumber": "Demokratis.co.id",
-   "waktu": "30-12 15:17",
-   "kode": []
-  },
-  {
-   "judul": "BEI Catat 9 IPO dan Pertahankan Transaksi Rp 18,9 Triliun - cwibc.co.id",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE44bExTekU1eG5YanFyY3VZenBYZ2NlZkJnVG83Vm14ZjJ3RDFxU2FCWTF1ZkJOZEJEVmtFN3pkNFNDLWdZbl9IUTktb0VENWRqYVlGeG8wc1c?oc=5",
-   "sumber": "cwibc.co.id",
-   "waktu": "30-12 15:14",
-   "kode": []
-  },
-  {
-   "judul": "Mengapa harga Core turun 9,3% hari ini? - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ0ZPcnNqUk5OZWg4cnJfM1dhcGc1bG5fd0FvdFZmMkdUUTN0U3REQndqVFNCcU1yQTBoQUdmb0trcTk5UUtONV9SZFllM0ZxY1I0cEltZ3dTR29RMjR0LUlBRmVuZnpYOHduRDA2Rnl6eTJ0Q2lWaTlsUTlLalJhQ1hNTVpEaTNLNDFLcjFrMlQtOGZJaGx1UHM2bG1idldtc0E?oc=5",
-   "sumber": "Traders Union",
-   "waktu": "30-12 15:09",
-   "kode": []
-  },
-  {
-   "judul": "OJK dan BEI Perkuat Reformasi Pasar Modal, Denda Pelanggaran Capai Rp2,63 Triliun - StockWatch.id",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTEszRjZlZmE1ZVZhQkFFbW1GRGJQcFo0clpBNmJCWFgwenNtODgxUldhZk5PQk5kWU1icGY4UGhFUk1GXzg3WEhyeG5NUU5ZNDhMZEJEWUJHWHdOSlkzWFUydWtXNDM4ejFaR0FERHRHUkUzR3hpbDJwdWhXc0p3OFNPNjBSdk1rWm9EU05CSlBHeVJFaGlDTExPWmVJX0RZU2szMg?oc=5",
-   "sumber": "StockWatch.id",
-   "waktu": "30-12 15:01",
-   "kode": []
-  },
-  {
-   "judul": "IPO 2026 Tak Capai Target, BEI: RNTH Tetap Positif Rp18,9 T - Validnews.id",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUTVPOVNZLTZnTHhRNkhFajF3Zl9DTU81aUhJTHRYbTFwM1FQanpUNER4R0V3dGVDcmFlbDJENjVIWjdDTVJZZWtQU0RsOTlwVy1WejUwUFFGMWs5UWtNXy0xb0FjU2hSTVdmcWhjc2k0OWtpOUdacnBZWG1QRjdIclVHT2hpZ01ISExqOHJuQmJER1REUk1vMzJERVNTS013UHhIbHNoYW1sdw?oc=5",
-   "sumber": "Validnews.id",
-   "waktu": "30-12 14:55",
-   "kode": []
-  },
-  {
-   "judul": "Dolar AS berpeluang mencatat kenaikan tahunan terbesar sejak 2015 - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZjVJanJoS3JFU2ZpeWxGRFJOUW5velEwby1EWlYxRjBRYzkwQWhNM1pMZ1VCcWVlYzlCb1RKbjlJM3JFLTQteTc3MGQxbnd0RW1OeU5zQkNnV0pIU1JKSl9HRWV4TXRaaHZNUEtnR2NHcENZbS1zeHViY2hHNk5zSzhIdVp6NnF2MWotWndR?oc=5",
-   "sumber": "Traders Union",
-   "waktu": "30-12 14:49",
-   "kode": []
-  },
-  {
-   "judul": "30 Jalan di Jakarta akan Ditutup Besok 31 Desember 2026 Pukul 17.00 WIB, Sambut Tahun Baru 2026 - Kabar24",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQV0pJSWpVbkh4Y0lzZjFLdjJIb1g4dFpHS2VPZTVrUzZ2aXQ1aWJ6eDRhMjZlMVJJS0Z6TE05cG9XU2xlS0RXXzNGNUJSUE9jVmNTU2Y0U18xU2Vna2x5cXFOZjBYUWRZb0l3UVVHalFJZGxYdmJjaXhCV2dDY0Q5azJGdzdBb1E5Ui1hZ2dCRmlVNjVYeW5sMUV1MGI2ZHowdzVac3Y2ZTRWR1VaaUJQb2FNT1R4VENRWmhsb05pQkFRNjlrYjhzQnVGYmZmX1FiSW55X2dTeXE0c1JuUnc?oc=5",
-   "sumber": "Kabar24",
-   "waktu": "30-12 14:45",
-   "kode": []
-  },
-  {
-   "judul": "BEI Siapkan Satgas Awasi Saham Publik, Lima Emiten Telah Disanksi - VOI.ID",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdlBhbUxJWm9KYUVqLTdFc0lEOTRlRU1UWG1icjZWX3dLVnRzMldnTm95RlZWTVFBX0htZVBqRDJQMkFpVmVvcS1KcndGY0VFdW9Cd2tUMXBIdDY0TGRzdzkwSkhZTks0MTVSQlBEdTZ1YlNFa3B4MjRYYWhnUk9qejZwZl9ZUjJCQnMyRWxUbXhTX0kxX1dqQ3d3?oc=5",
-   "sumber": "VOI.ID",
-   "waktu": "30-12 14:45",
-   "kode": []
-  },
-  {
-   "judul": "OJK Periksa 49 Emiten dan 40 Manajer Investasi di 2026, Ada Apa? - CNBC Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOS1VuRXFkd2tMZnpuY3ZvWUxUNWcybXVLaTQwY0xmdk1vRkJpX1pUbDZvbHZZbUVmU0JWUk96WWlqSHgwbldZdzhKTnRaSDVudHM4eEpQTDNvWEtXdFpqWV9lOXNENXdWT0tyQUl4ckZtLWVZcGFsRnRBd016RkNJd0UwMnA2UXVSUkhnMTM0ZF9iV3p2NmVpUEVXVF9sZXBRU0xRQ2RDaUV2cTZXT0xPcTQ5VjFBbFN1OHpYaDZIV29fQdIBxwFBVV95cUxPdEZSTURaWE1FcnZsNC1OVDV0b25pdDZmZ3VhRTdzQkxVd0EzR2ktZjJpWHdPdWp6ZTRyRll6M3Zac2Q0aUlRckx4ZDNKYjdXUEJnV3czdGhlMm10WERhZWhBdlV6eG1EdzBXZTdXNHJWd1h2d1ZoaWhWS0tIN3V6XzZtaU84c0g3STNLcUZvYWlJRm9oaUkwWFlMdWVNQXdiNW05MGVOZ2FSWDBrOHlyM1JmUFJhRkJJSlU2N2F2TlZvRTkyck9z?oc=5",
-   "sumber": "CNBC Indonesia",
-   "waktu": "30-12 14:35",
-   "kode": []
-  },
-  {
-   "judul": "Tak Capai Target, IPO Bursa Cuma 9 Emiten Sepanjang 2026 - Bursa Efek Indonesia | Ipo 2026 Berita - Head Topics",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQWNMYUpkcHRQYTY0eVhhMjNyaDBmbEpwRm5QTmZqSlFOV2RGdW9KWmUzTkRBa1FCcVhJbl9yMmV1aGZ6QmdFcFZ0dUZaU2NTOXZIdjltaDFfV1NwU2FHQ0VDOXZmSExjM1E2TnpielBaVGxldkt5NlNESUF2NlJZaFQ0OGFjNDRJazdZWEI5UjBBNDVFdkhpWmcyRQ?oc=5",
-   "sumber": "Head Topics",
-   "waktu": "30-12 14:23",
-   "kode": []
-  },
-  {
-   "judul": "IHSG Hari Ini Rabu 30 Desember 2026 Sesi I Naik 0,52% ke 5.147, Sektor Transportasi dan Energi Memimpin - Ajaib",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5JcktLaGVqN3hhZnhQRDdXSzBKQWFVcjlOdlNKZnBGamtJTHJNaWFsV1B3dEMyQUNpdnlRMHZnRmtnbmFVcDdMTWhSRWFLMlNPMnRGTDVsUXBEcjNTMl9hTFgxMGFHZGItNnFmZ0xFbGNqUU1RVXVIY2ttZw?oc=5",
-   "sumber": "Ajaib",
-   "waktu": "30-12 14:22",
-   "kode": []
-  },
-  {
-   "judul": "Daftar Emiten Gelar Rights Issue Sepanjang 2026, Ada FORU, BNBR, hingga GIAA - Bisnis.com - Market",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTnJtRUtvaDhlZU9tVG52a3ZfRF9iZi15Vm9reXVoX3QyNUstZXJObEtyOHlGLWhIdmJrTGxuUlpoRDlnOFdSbFlrcXZDeHppdjRxWFZjaHk1Si1jQksyMnhGQm5POVFYTEJOcGVobVhjSUJ2cDdZdTVza3F6aFh2czd2Q2F2OXhnLVBtcFFaaG1JaGV0TmFWWG01X0hiMTYtdmVqcVktQjVyczhnRnpZNmlER1NLd3I5a3F4cHc1cktfR0U?oc=5",
-   "sumber": "Bisnis.com - Market",
-   "waktu": "30-12 14:20",
-   "kode": []
-  },
-  {
-   "judul": "Rombak Fondasi Pasar Modal, BEI Fokus Benahi Transparansi dan Tata Kelola di 2027 - TIMES Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTkFYcF94TWxGdGJmcFRpMXZFNlhpSzFCOWtJT1hDTkRQNWZpNFZrZDhEcE5uOTVxNkpMVDJpWklUdjBIaWNBYlVENERZVVkzQWRIM20wTFJvdWUwcnVwTmtLXzdqSEc3aXV5Uk5iRjBmNFJIMTlHSkg4b3YwQzJtcTlJOWs3UWkyM0ltbFo1anFwQ3I4X2xTS3lZbEpsOFFESFFsV0NyWGg5SHhqc3VWWTBpNHAyQnd6alVPRk04V3pSQQ?oc=5",
-   "sumber": "TIMES Indonesia",
-   "waktu": "30-12 14:17",
-   "kode": []
-  },
-  {
-   "judul": "Tak Capai Target, IPO Bursa Cuma 9 Emiten Sepanjang 2026 - CNBC Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWVJEbVdGcTBaN1NEU0I0X3ByVzJORU5KMl82NmtvcWpoZUJ2ZFIwZ19ieF9NTTA2OGd5TklyWEtiaXdtR3Q3NDIwZTc4elR2Q0wxTk9rdzRpZTlOcTVzY2IweFBoX1dmRGZKNVpHNmV3cUJHaHJaZTVYYWpsbUdmcENpUHJQS0J0MVdqZDBtTVFtTE1fem8xQ3gyaUI0OHJ3V093ZUR1SXdxNHNIbjRaWjIwOXNRY3JH0gG-AUFVX3lxTE94czlKT2dzQXdnSDVyWmJMYzVUS1FkU2VPYjJvZDFwaEYwUXdkTkk4MFU0T0N1Q3lvRG5wWkR3SWxZUFhBWTVMSjh1UmhsamVmU21sOF9ocTFtSTRyWnc2N2pGaUthMHBBYTR2R21RWnJXNEhRdmxfYUxIbWY4cVVnY1AtdnRzRlJJYTYwcGtMQTBSclFoSlk0d1QwczVrUmZCWFJudldURlF0R1FTN2s5RlRMaTFzMXRZSzNNOXc?oc=5",
-   "sumber": "CNBC Indonesia",
-   "waktu": "30-12 14:15",
-   "kode": []
-  },
-  {
-   "judul": "Ultima Markets bersiap menawarkan perdagangan saham AS 24/7 - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORmxTVkVpbU1FWGNNTTkyMk53RHVad0RuTVQ1ejlsLUJIRkhBajVIUWw0OUQtemlNVVJCOTktdzJyVHVhSjEwRzY3OFlFeUh1dDczT3d1bXo1aUswWno2b0laSlBsOG9vQlBwSXNzRmI1ZTNkTzAxVnMxV2VaallaVHZ4c0luWjVrU01aeEF6NDlYeVJW?oc=5",
-   "sumber": "Traders Union",
-   "waktu": "30-12 14:03",
-   "kode": []
-  },
-  {
-   "judul": "OJK Siapkan Relaksasi Private Placement Untuk Kejar Free Float 15 Persen - gadget.qoo10.co.id",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSDZhc3ZETWJuMmZMUnZYQ3BCTjdFODI1ZVY2WkNkT1B5MEFYeFJIYWM1bnVKdUV1LVlzenBVT3BWUHpQb0FhNnB1S1NrYTlTTVZOcHJjWUYwTnBaZVF0dTF1MTV2Z0NmeVMxRWNzcUp6bmlVbG5Oa3ZBY1pfQlVFTUtIR2E5UXRoa0dYWTQ2SVI5R1k?oc=5",
-   "sumber": "gadget.qoo10.co.id",
-   "waktu": "30-12 13:55",
-   "kode": []
   }
  ],
  "sentimen": {
   "BUMI": {
    "s": 2,
-   "n": 3,
-   "katalis": "Daftar Saham LQ45 PER Terendah & Tertinggi (30 Desember 2026), BUMI Naik 3,45% - kontan.co",
+   "n": 4,
+   "katalis": "BUMI Melonjak 3,45%, Valuasi Saham LQ45 dan PBV SMGR Jadi Sorotan - Inforiau",
+   "horizon": "",
+   "metode": "kamus"
+  },
+  "SMGR": {
+   "s": 2,
+   "n": 1,
+   "katalis": "BUMI Melonjak 3,45%, Valuasi Saham LQ45 dan PBV SMGR Jadi Sorotan - Inforiau",
+   "horizon": "",
+   "metode": "kamus"
+  },
+  "BBCA": {
+   "s": 1,
+   "n": 11,
+   "katalis": "Investor asing lepas saham senilai Rp103,94 triliun, BBCA terbesar - IDNFinancials",
+   "horizon": "",
+   "metode": "kamus"
+  },
+  "GOTO": {
+   "s": 0,
+   "n": 1,
+   "katalis": "GOTO Musnahkan 32,18 Miliar Saham Treasuri Setara 2,7% Porsi Modal - Emitennews.com",
+   "horizon": "",
+   "metode": "kamus"
+  },
+  "TPIA": {
+   "s": 0,
+   "n": 4,
+   "katalis": "Prajogo Pangestu Kuasai 20,03 Persen Saham TPIA - MediaKompeten",
    "horizon": "",
    "metode": "kamus"
   },
@@ -1118,29 +1131,15 @@
   },
   "BBRI": {
    "s": 1,
-   "n": 10,
+   "n": 6,
    "katalis": "IHSG Hari Terakhir 2026, Saham AMMN jadi Beban, BBRI Penopang Terbesar - The Econopost",
-   "horizon": "",
-   "metode": "kamus"
-  },
-  "BBCA": {
-   "s": 1,
-   "n": 11,
-   "katalis": "Asing Borong Saham BBCA dan BMRI pada Penutupan BEI 2026 - Demokratis.co.id",
    "horizon": "",
    "metode": "kamus"
   },
   "BMRI": {
    "s": 1,
-   "n": 8,
+   "n": 6,
    "katalis": "Asing Borong Saham BBCA dan BMRI pada Penutupan BEI 2026 - Demokratis.co.id",
-   "horizon": "",
-   "metode": "kamus"
-  },
-  "TPIA": {
-   "s": 0,
-   "n": 4,
-   "katalis": "Prajogo Pangestu Beli 12,98 Miliar Saham TPIA Senilai Rp16,64 Triliun - SWA.co.id",
    "horizon": "",
    "metode": "kamus"
   },
@@ -1153,7 +1152,7 @@
   },
   "BRPT": {
    "s": 0,
-   "n": 3,
+   "n": 1,
    "katalis": "Sambut Perdagangan Perdana 2027, Simak Rekomendasi ADMR, BRPT dan ISAT Senin (4/1) - konta",
    "horizon": "",
    "metode": "kamus"
@@ -1173,16 +1172,23 @@
    "metode": "kamus"
   },
   "BRIS": {
-   "s": 1,
-   "n": 5,
+   "s": 2,
+   "n": 2,
    "katalis": "Asing Net Buy BBCA, BMRI, BBRI, dan BRIS Rp 960 Miliar pada Sesi II Rabu (30/12) - Trading",
    "horizon": "",
    "metode": "kamus"
   },
   "BBNI": {
    "s": 0,
-   "n": 5,
+   "n": 1,
    "katalis": "IHSG Tutup 2026 Melesat, Big Banks Jadi Magnet Transaksi, BBNI Anjlok - Emitennews.com",
+   "horizon": "",
+   "metode": "kamus"
+  },
+  "AKRA": {
+   "s": 2,
+   "n": 1,
+   "katalis": "Indeks Bisnis-27 Ditutup Menguat, Saham BUMI, DEWA hingga AKRA Tancap Gas - Bisnis.com - M",
    "horizon": "",
    "metode": "kamus"
   },
@@ -1197,62 +1203,6 @@
    "s": 0,
    "n": 1,
    "katalis": "Sarana Menara (TOWR) Perluas Bisnis ke Serat Optik, Simak Rekomendasi Sahamnya - kontan.co",
-   "horizon": "",
-   "metode": "kamus"
-  },
-  "EXCL": {
-   "s": 0,
-   "n": 1,
-   "katalis": "Rekomendasi Saham Hari Ini: BBNI, EXCL, ENRG & MYOR - Bareksa.com",
-   "horizon": "",
-   "metode": "kamus"
-  },
-  "MYOR": {
-   "s": 0,
-   "n": 2,
-   "katalis": "Rekomendasi Saham Hari Ini: BBNI, EXCL, ENRG & MYOR - Bareksa.com",
-   "horizon": "",
-   "metode": "kamus"
-  },
-  "SMGR": {
-   "s": 2,
-   "n": 1,
-   "katalis": "Saham SMGR Milik Siapa? Profil, Dividen & Harga 1 Lot - Pluang",
-   "horizon": "",
-   "metode": "kamus"
-  },
-  "ADRO": {
-   "s": 2,
-   "n": 1,
-   "katalis": "IHSG Hari Ini Bergejolak, Saham ADRO hingga BBRI Menguat - Liputan6.com",
-   "horizon": "",
-   "metode": "kamus"
-  },
-  "INDF": {
-   "s": 2,
-   "n": 1,
-   "katalis": "Saham INDF Milik Siapa? Profil, Dividen & Harga 1 Lot - Pluang",
-   "horizon": "",
-   "metode": "kamus"
-  },
-  "ICBP": {
-   "s": 0,
-   "n": 1,
-   "katalis": "Rupiah Bebani IHSG, Serok Saham BBRI, UNVR, dan ICBP - Emitennews.com",
-   "horizon": "",
-   "metode": "kamus"
-  },
-  "UNVR": {
-   "s": 0,
-   "n": 1,
-   "katalis": "Rupiah Bebani IHSG, Serok Saham BBRI, UNVR, dan ICBP - Emitennews.com",
-   "horizon": "",
-   "metode": "kamus"
-  },
-  "AKRA": {
-   "s": -2,
-   "n": 1,
-   "katalis": "IHSG Tertekan ke 5.120, Rekomendasi BRI Danareksa Sekuritas: Beli AKRA Cs, Jual INET - Sto",
    "horizon": "",
    "metode": "kamus"
   }
